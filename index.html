@@ -1,0 +1,1852 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>BRICS WOMEN FUTURE · Социальные лифты 1927–2027–2035 и женское лидерство</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --surface-alt: #eef2f8;
+      --surface-gold: #fdf8ec;
+      --fg: #0f172a;
+      --muted: #475569;
+      --line: #cbd5e1;
+      --line-soft: #e2e8f0;
+      --accent: #0f766e;
+      --accent-strong: #115e59;
+      --accent-soft: rgba(15, 118, 110, 0.1);
+      --gold: #b45309;
+      --gold-border: #d97706;
+      --crimson: #be123c;
+      --crimson-soft: rgba(190, 18, 60, 0.09);
+      --royal: #1d4ed8;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      --radius: 18px;
+    }
+
+    html[data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-alt: #1e293b;
+      --surface-gold: #221c11;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --line: #334155;
+      --line-soft: #1e293b;
+      --accent: #2dd4bf;
+      --accent-strong: #5eead4;
+      --accent-soft: rgba(45, 212, 191, 0.13);
+      --gold: #fbbf24;
+      --gold-border: #f59e0b;
+      --crimson: #fb7185;
+      --crimson-soft: rgba(251, 113, 133, 0.14);
+      --royal: #60a5fa;
+      --shadow: 0 14px 36px rgba(0, 0, 0, 0.42);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Arabic", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    svg, img {
+      display: block;
+      max-inline-size: 100%;
+    }
+
+    .shell {
+      max-inline-size: 1240px;
+      margin-inline: auto;
+      padding-block: 18px 64px;
+      padding-inline: clamp(14px, 3vw, 28px);
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+    }
+
+    /* Top bar */
+    .topbar {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding-block: 12px;
+      padding-inline: 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: safe center;
+      gap: 12px;
+      position: sticky;
+      inset-block-start: 10px;
+      z-index: 20;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-inline-size: 0;
+    }
+
+    .brand-mark {
+      inline-size: 40px;
+      block-size: 40px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #0f766e, #1d4ed8 60%, #d97706);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.95rem;
+      display: grid;
+      place-content: center;
+      flex: none;
+      letter-spacing: 0.04em;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-inline-size: 0;
+    }
+
+    .brand-title {
+      font-weight: 800;
+      font-size: 0.98rem;
+      letter-spacing: 0.02em;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-inline-start: auto;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding-block: 6px;
+      padding-inline: 10px;
+      border-radius: 10px;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      background: var(--surface-alt);
+      color: var(--fg);
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .lang-group {
+      display: inline-flex;
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      padding: 3px;
+      gap: 3px;
+    }
+
+    .btn-lang,
+    .btn-icon,
+    .btn-action {
+      font: inherit;
+      cursor: pointer;
+      border-radius: 9px;
+      border: 1px solid transparent;
+      transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .btn-lang {
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding-block: 5px;
+      padding-inline: 10px;
+      position: relative;
+    }
+
+    .btn-lang[aria-pressed="true"] {
+      background: var(--surface);
+      color: var(--accent);
+      border-color: var(--line);
+    }
+
+    .btn-lang[aria-pressed="true"]::after {
+      content: "";
+      position: absolute;
+      inset-inline: 8px;
+      inset-block-end: 2px;
+      border-block-end: 2px solid var(--accent);
+    }
+
+    .btn-icon {
+      background: var(--surface-alt);
+      color: var(--fg);
+      border-color: var(--line);
+      padding-block: 6px;
+      padding-inline: 11px;
+      font-size: 0.83rem;
+      font-weight: 600;
+    }
+
+    .btn-action {
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding-block: 9px;
+      padding-inline: 16px;
+    }
+
+    html[data-theme="dark"] .btn-action {
+      color: #071318;
+    }
+
+    .btn-action.secondary {
+      background: var(--surface-alt);
+      color: var(--fg);
+      border-color: var(--line);
+    }
+
+    .btn-action:hover,
+    .btn-icon:hover {
+      filter: brightness(1.05);
+    }
+
+    /* Cards & Hero */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding-block: clamp(20px, 3vw, 32px);
+      padding-inline: clamp(18px, 3.2vw, 34px);
+      box-shadow: var(--shadow);
+    }
+
+    .hero {
+      position: relative;
+      overflow: clip;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset-block-start: 0;
+      inset-inline: 0;
+      block-size: 6px;
+      background: linear-gradient(90deg, #0f766e 0%, #1d4ed8 28%, #d97706 58%, #be123c 82%, #059669 100%);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding-block: 5px;
+      padding-inline: 12px;
+      border-radius: 999px;
+      margin-block-end: 14px;
+    }
+
+    h1 {
+      margin-block: 0 14px;
+      font-size: clamp(1.55rem, 1.1rem + 1.9vw, 2.55rem);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      margin-block: 0 10px;
+      font-size: clamp(1.25rem, 1rem + 1vw, 1.78rem);
+      line-height: 1.25;
+    }
+
+    h3 {
+      margin-block: 0 8px;
+      font-size: 1.06rem;
+      line-height: 1.32;
+    }
+
+    .section-lead {
+      color: var(--muted);
+      margin-block: 0 22px;
+      max-inline-size: 76ch;
+      font-size: 0.98rem;
+    }
+
+    .thesis-box {
+      margin-block: 18px 22px;
+      padding-block: 18px;
+      padding-inline: 20px;
+      background: var(--surface-gold);
+      border-inline-start: 4px solid var(--gold-border);
+      border-radius: 12px;
+    }
+
+    .thesis-box blockquote {
+      margin: 0;
+      font-size: clamp(0.98rem, 0.92rem + 0.35vw, 1.12rem);
+      font-weight: 600;
+      line-height: 1.55;
+    }
+
+    .thesis-box figcaption {
+      margin-block-start: 8px;
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-block-end: 22px;
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+
+    .metric-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--line-soft);
+      border-radius: 14px;
+      padding-block: 14px;
+      padding-inline: 16px;
+    }
+
+    .metric-val {
+      font-size: 1.48rem;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1.15;
+      margin-block-end: 4px;
+    }
+
+    .metric-lbl {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* Visual SVG Bridge 1927 -> 2027 -> 2035 */
+    .diagram-frame {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px;
+      margin-block-end: 20px;
+      overflow-x: auto;
+    }
+
+    .bridge-svg {
+      inline-size: 100%;
+      min-inline-size: 680px;
+      block-size: auto;
+    }
+
+    .era-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .era-card {
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      padding: 18px;
+      background: var(--surface);
+      display: grid;
+      grid-template-rows: auto 1fr;
+      grid-template-rows: subgrid;
+      grid-row: span 2;
+      gap: 10px;
+    }
+
+    .era-card.danger {
+      border-color: var(--crimson);
+      background: var(--crimson-soft);
+    }
+
+    .era-card.future {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .era-year {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 800;
+      padding-block: 3px;
+      padding-inline: 10px;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      margin-block-end: 6px;
+    }
+
+    /* Sorokin Shaft Architecture */
+    .shaft-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .shaft-tier {
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      padding-block: 16px;
+      padding-inline: 20px;
+      background: var(--surface-alt);
+      position: relative;
+    }
+
+    .shaft-tier.highlight-sieve {
+      background: var(--surface-gold);
+      border-color: var(--gold-border);
+    }
+
+    .shaft-tier.highlight-engine {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+    }
+
+    .tier-badge {
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-block-end: 4px;
+    }
+
+    .shaft-tier.highlight-sieve .tier-badge {
+      color: var(--gold);
+    }
+
+    .channels-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+      margin-block-start: 10px;
+    }
+
+    .channel-pill {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    /* 6 Elevators of 2035 & 5 Facets of Leadership */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+    }
+
+    .feature-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .num-chip {
+      inline-size: 32px;
+      block-size: 32px;
+      border-radius: 9px;
+      background: var(--accent);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.88rem;
+      display: grid;
+      place-content: center;
+      flex: none;
+    }
+
+    html[data-theme="dark"] .num-chip {
+      color: #061317;
+    }
+
+    .feature-head {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+
+    .feature-card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* Dual-Key & Visual Certificate Mockup */
+    .dual-key-layout {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 20px;
+      align-items: start;
+    }
+
+    .key-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .key-box {
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px 18px;
+      background: var(--surface-alt);
+    }
+
+    .cert-mockup {
+      background: linear-gradient(160deg, var(--surface) 0%, var(--surface-gold) 100%);
+      border: 2px solid var(--gold-border);
+      border-radius: 16px;
+      padding: 22px;
+      position: relative;
+      box-shadow: 0 12px 28px rgba(180, 83, 9, 0.12);
+    }
+
+    .cert-inner {
+      border: 1px dashed var(--gold-border);
+      border-radius: 11px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .cert-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-block-end: 1px solid var(--line);
+      padding-block-end: 10px;
+    }
+
+    .cert-crests {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .crest-pill {
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding-block: 3px;
+      padding-inline: 8px;
+      border-radius: 6px;
+      background: var(--surface);
+      border: 1px solid var(--gold-border);
+      color: var(--gold);
+    }
+
+    .cert-title {
+      font-size: 1.12rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: var(--fg);
+    }
+
+    .cert-meta {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .cert-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      padding-block-start: 10px;
+      border-block-start: 1px solid var(--line);
+    }
+
+    .qr-badge {
+      inline-size: 56px;
+      block-size: 56px;
+      border: 1px solid var(--fg);
+      border-radius: 8px;
+      padding: 5px;
+      background: #ffffff;
+      color: #0f172a;
+      flex: none;
+    }
+
+    /* Curriculum Table */
+    .table-wrap {
+      overflow-x: auto;
+      margin-block-start: 18px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+
+    table {
+      inline-size: 100%;
+      border-collapse: collapse;
+      text-align: start;
+      font-size: 0.91rem;
+    }
+
+    th, td {
+      padding-block: 12px;
+      padding-inline: 15px;
+      border-block-end: 1px solid var(--line-soft);
+    }
+
+    th {
+      background: var(--surface-alt);
+      font-weight: 700;
+      font-size: 0.83rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    tr:last-child td {
+      border-block-end: none;
+    }
+
+    /* Consortium & Governance */
+    .consortium-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin-block-start: 14px;
+    }
+
+    .partner-card {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px;
+    }
+
+    .partner-role {
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin-block-end: 5px;
+    }
+
+    /* Modal Dialog for LOI & Chat Copy */
+    dialog {
+      max-inline-size: 740px;
+      inline-size: calc(100% - 28px);
+      background: var(--surface);
+      color: var(--fg);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 0;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    dialog::backdrop {
+      background: rgba(15, 23, 42, 0.62);
+      backdrop-filter: blur(3px);
+    }
+
+    .dialog-inner {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .dialog-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-block-end: 1px solid var(--line);
+      padding-block-end: 12px;
+    }
+
+    .loi-pre {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px;
+      max-block-size: 52dvh;
+      overflow-y: auto;
+      white-space: pre-wrap;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.85rem;
+      line-height: 1.55;
+      margin: 0;
+    }
+
+    .dialog-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .toast-status {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-inline-end: auto;
+      align-self: center;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.84rem;
+      padding-block: 12px;
+    }
+
+    @media (max-width: 780px) {
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media print {
+      .topbar, .hero-actions {
+        display: none;
+      }
+      .card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">B+</div>
+        <div class="brand-text">
+          <span class="brand-title">BRICS WOMEN FUTURE</span>
+          <span class="brand-sub" data-i18n="brandSub">Команда №1 · Мастерская управления «Сенеж» · 1927–2027–2035</span>
+        </div>
+      </div>
+
+      <nav class="nav-links" aria-label="Разделы концепции">
+        <a href="#bridge" data-i18n="navBridge">Мост 1927–2035</a>
+        <a href="#architecture" data-i18n="navArch">Механика лифта</a>
+        <a href="#elevators2035" data-i18n="nav2035">Лифты 2035</a>
+        <a href="#leadership" data-i18n="navLead">5 граней лидерства</a>
+        <a href="#credential" data-i18n="navCert">Сертификат вузов</a>
+      </nav>
+
+      <div class="controls">
+        <div class="lang-group" role="group" aria-label="Language selector">
+          <button type="button" class="btn-lang" data-lang="ru" aria-pressed="true">RU</button>
+          <button type="button" class="btn-lang" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="btn-lang" data-lang="fa" aria-pressed="false">فارسی</button>
+        </div>
+        <button type="button" class="btn-icon" id="theme-toggle" aria-label="Переключить тему">◐</button>
+      </div>
+    </header>
+
+    <main class="shell" style="padding:0; max-inline-size:none;">
+      <!-- HERO -->
+      <section class="card hero">
+        <div class="eyebrow" data-i18n="heroEyebrow">100 лет теории социальных лифтов П. А. Сорокина (1927–2027) → Горизонт 2035</div>
+        <h1 data-i18n="heroTitle">Упреждающие социальные лифты и женское технологическое лидерство стран БРИКС+</h1>
+
+        <figure class="thesis-box">
+          <blockquote>
+            <p id="hero-quote" data-i18n="heroQuote">«Классическим социальным лифтам Питирима Сорокина в 2027 году исполняется 100 лет. К 2035 году автономный ИИ закроет старые офисные лестницы снизу, где сегодня работает большинство женщин. Наш проект BRICS WOMEN FUTURE строит для женщин стран БРИКС+ новую шахту лифта заранее — чтобы к 2035 году они вошли в новую экономику оркестраторами ИИ, учёными и владелицами трансграничных бизнесов с крепкой семьёй за спиной».</p>
+          </blockquote>
+          <figcaption data-i18n="heroCaption">Ключевой стратегический тезис Команды №1 международного потока «Женщина-лидер. БРИКС» к защите в Мастерской управления «Сенеж» (февраль 2027)</figcaption>
+        </figure>
+
+        <div class="hero-actions">
+          <button type="button" class="btn-action" id="open-loi-btn" data-i18n="btnOpenLoi">Открыть бланк Письма о намерениях для вуза (LOI)</button>
+          <button type="button" class="btn-action secondary" id="open-pitch-btn" data-i18n="btnOpenPitch">Тезисы женского лидерства для чата и защиты</button>
+          <a class="btn-action secondary" href="atlas.html" style="text-decoration:none; display:inline-flex; align-items:center;" data-i18n="btnAtlas">Интерактивный атлас стран БРИКС+ (7 языков)</a>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-val" data-i18n="m1Val">1927 → 2027</div>
+            <div class="metric-lbl" data-i18n="m1Lbl">100 лет труду Питирима Сорокина «Социальная мобильность»: научный фундамент проекта</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val" data-i18n="m2Val">до 70%</div>
+            <div class="metric-lbl" data-i18n="m2Lbl">стартовых офисных, аналитических и переводческих задач перейдут автономным ИИ-агентам к 2035 году</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val" data-i18n="m3Val">72 ч. / 8 нед.</div>
+            <div class="metric-lbl" data-i18n="m3Lbl">модель «Двойного ключа»: госудостоверение ДПО + международный сертификат консорциума вузов БРИКС+</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val" data-i18n="m4Val">RU · EN · FA</div>
+            <div class="metric-lbl" data-i18n="m4Lbl">живой многоязычный ИИ-тьютор Люси уже сопровождает команду на русском, английском и фарси</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 1: STRATEGIC BRIDGE 1927 -> 2027 -> 2035 -->
+      <section class="card" id="bridge">
+        <h2 data-i18n="s1Title">1. Стратегический мост: 1927 → 2027 → 2035</h2>
+        <p class="section-lead" data-i18n="s1Lead">Все прошлые волны автоматизации заменяли физический труд на заводах, а офисный сектор рос и поднимал миллионы образованных женщин. Волна автономного ИИ 2027–2035 годов впервые выбивает нижние ступени самой офисной лестницы.</p>
+
+        <div class="diagram-frame" role="region" aria-label="Схема стратегического моста 1927–2027–2035">
+          <svg class="bridge-svg" viewBox="0 0 960 320" role="img" aria-labelledby="svg-bridge-title">
+            <title id="svg-bridge-title">Схема перехода от линейной лестницы XX века через провал автоматизации 2035 года к упреждающему мосту BRICS WOMEN FUTURE</title>
+            <defs>
+              <linearGradient id="archGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#0f766e"/>
+                <stop offset="50%" stop-color="#1d4ed8"/>
+                <stop offset="100%" stop-color="#d97706"/>
+              </linearGradient>
+            </defs>
+
+            <!-- Column 1: 1927 -->
+            <rect x="24" y="42" width="265" height="252" rx="16" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,4"/>
+            <text x="44" y="72" font-size="15" font-weight="800" fill="currentColor" id="svg-c1-head">1927 · Классический лифт</text>
+            <rect x="44" y="92" width="225" height="40" rx="8" fill="#0f766e" opacity="0.16"/>
+            <text x="56" y="117" font-size="13" font-weight="700" fill="currentColor" id="svg-c1-top">Этаж 4: Руководитель (через 12 лет)</text>
+            <rect x="44" y="144" width="225" height="72" rx="8" fill="#64748b" opacity="0.15"/>
+            <text x="56" y="172" font-size="12.5" font-weight="600" fill="currentColor" id="svg-c1-mid1">Этажи 2–3: Младший специалист</text>
+            <text x="56" y="194" font-size="11.5" fill="#64748b" id="svg-c1-mid2">5–7 лет офисной рутины без пауз</text>
+            <rect x="44" y="228" width="225" height="46" rx="8" fill="#1d4ed8" opacity="0.16"/>
+            <text x="56" y="256" font-size="13" font-weight="700" fill="currentColor" id="svg-c1-bot">Этаж 1: Базовый диплом вуза</text>
+
+            <!-- Column 2: 2027-2035 Chasm -->
+            <rect x="336" y="42" width="276" height="252" rx="16" fill="#be123c" fill-opacity="0.07" stroke="#be123c" stroke-width="1.6"/>
+            <text x="356" y="72" font-size="15" font-weight="800" fill="#be123c" id="svg-c2-head">2027–2035 · Слом лестницы</text>
+            <rect x="356" y="92" width="236" height="40" rx="8" fill="#0f766e" opacity="0.16"/>
+            <text x="368" y="117" font-size="12.5" font-weight="700" fill="currentColor" id="svg-c2-top">Этаж 4: Управление и стратегия</text>
+
+            <rect x="356" y="144" width="236" height="72" rx="8" fill="#be123c" fill-opacity="0.14" stroke="#be123c" stroke-dasharray="4,4"/>
+            <text x="368" y="172" font-size="12.5" font-weight="800" fill="#be123c" id="svg-c2-gap1">✕ ПРОВАЛ НИЖНИХ ЭТАЖЕЙ</text>
+            <text x="368" y="194" font-size="11.5" fill="#be123c" id="svg-c2-gap2">До 70% рутины уходит ИИ-агентам</text>
+
+            <rect x="356" y="228" width="236" height="46" rx="8" fill="#1d4ed8" opacity="0.16"/>
+            <text x="368" y="256" font-size="12.5" font-weight="700" fill="currentColor" id="svg-c2-bot">Этаж 1: Диплом есть — входа нет</text>
+
+            <!-- Column 3: BRICS WOMEN FUTURE 2027 -> 2035 -->
+            <rect x="658" y="42" width="278" height="252" rx="16" fill="#0f766e" fill-opacity="0.09" stroke="#0f766e" stroke-width="2"/>
+            <text x="678" y="72" font-size="15" font-weight="800" fill="#0f766e" id="svg-c3-head">BRICS WOMEN FUTURE · 2027</text>
+            <rect x="678" y="92" width="238" height="52" rx="10" fill="#d97706" fill-opacity="0.22" stroke="#d97706" stroke-width="1.5"/>
+            <text x="690" y="114" font-size="12.5" font-weight="800" fill="currentColor" id="svg-c3-top1">Оркестратор ИИ · Учёный · Бизнес</text>
+            <text x="690" y="133" font-size="11.5" fill="currentColor" id="svg-c3-top2">Сертификат консорциума вузов БРИКС+</text>
+
+            <rect x="678" y="156" width="238" height="60" rx="10" fill="#0f766e" fill-opacity="0.18"/>
+            <text x="690" y="180" font-size="12.5" font-weight="700" fill="currentColor" id="svg-c3-mid1">Упреждающий лифт (8 недель)</text>
+            <text x="690" y="199" font-size="11.5" fill="currentColor" id="svg-c3-mid2">ИИ-агенты + защита дела + коридор БРИКС+</text>
+
+            <rect x="678" y="228" width="238" height="46" rx="10" fill="#1d4ed8" fill-opacity="0.18"/>
+            <text x="690" y="255" font-size="12.5" font-weight="700" fill="currentColor" id="svg-c3-bot">Опора: Семья + сервисы заботы</text>
+
+            <!-- Express Arch Bridge from Chasm Bottom to Column 3 Top -->
+            <path d="M 474 228 C 510 30, 620 28, 676 114" fill="none" stroke="url(#archGrad)" stroke-width="4.5"/>
+            <circle cx="676" cy="114" r="6" fill="#d97706"/>
+          </svg>
+        </div>
+
+        <div class="era-grid">
+          <article class="era-card">
+            <div>
+              <span class="era-year">1927 → 2027</span>
+              <h3 data-i18n="era1Title">Столетний цикл модели П. А. Сорокина</h3>
+            </div>
+            <p data-i18n="era1Body">Индустриальный лифт XX века требовал 5 лет вуза и 10 лет непрерывной службы снизу вверх. Женщины в странах БРИКС+ взяли университетскую ступень (более половины выпускников вузов), но теряют темп на втором этапе: знания устаревают за 2–3 года, а перерыв на материнство сбрасывает с линейной корпоративной гонки.</p>
+          </article>
+
+          <article class="era-card danger">
+            <div>
+              <span class="era-year">2027 → 2035</span>
+              <h3 data-i18n="era2Title">Феномен «выбитых нижних ступеней»</h3>
+            </div>
+            <p data-i18n="era2Body">Автономные ИИ-агенты берут на себя первичный учёт, типовые договоры, переводы, отчёты и аналитику. Исчезает сам «учебный полигон» младших должностей, на котором вчерашние выпускницы вырастали в руководителей. Между дипломом и уровнем управления возникает провал в три этажа.</p>
+          </article>
+
+          <article class="era-card future">
+            <div>
+              <span class="era-year">2027 → 2030 → 2035</span>
+              <h3 data-i18n="era3Title">Упреждающая шахта BRICS WOMEN FUTURE</h3>
+            </div>
+            <p data-i18n="era3Body">Вместо подготовки офисных исполнителей программа за 8 недель переводит женщину с базовым образованием или ремеслом сразу в позицию над алгоритмом: управление командой ИИ-агентов, защита реального бизнес- или научного кейса под печатью престижных вузов и выход на рынки БРИКС+ при поддержке семьи.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 2: SOROKIN MECHANICS ARCHITECTURE -->
+      <section class="card" id="architecture">
+        <h2 data-i18n="s2Title">2. Механика нового социального лифта (по П. А. Сорокину)</h2>
+        <p class="section-lead" data-i18n="s2Lead">По Сорокину социальный лифт работает только тогда, когда соединяет доступный вход, строгое «сито» проверки делом и признанный обществом высокий статус на выходе. В нашей архитектуре каждый элемент стоит на своём месте.</p>
+
+        <div class="shaft-stack">
+          <div class="shaft-tier highlight-sieve">
+            <div class="tier-badge" data-i18n="t4Badge">Верхний этаж и «Сито Сорокина» (проверка качества)</div>
+            <h3 data-i18n="t4Title">Защита реального проекта перед международной комиссией и двойной статус</h3>
+            <p style="margin:0; font-size:0.93rem;" data-i18n="t4Body">Сертификат выдаётся строго за работающее решение (упакованное предприятие, ИИ-контур, экспортный или научный проект), защищённое перед профессорами вузов-партнёров БРИКС+. Это защищает престиж университетских гербов и превращает сертификат в твёрдую валюту доверия.</p>
+          </div>
+
+          <div class="shaft-tier">
+            <div class="tier-badge" data-i18n="t3Badge">Три шахты вертикального и международного восхождения</div>
+            <h3 data-i18n="t3Title">Три сцепленных канала социальной мобильности</h3>
+            <div class="channels-3">
+              <div class="channel-pill">
+                <h3 data-i18n="ch1Title">Канал 1. Микроквалификации</h3>
+                <p style="margin:0; font-size:0.89rem; color:var(--muted);" data-i18n="ch1Body">Короткие прикладные модули (6–8 недель) поверх базового высшего, среднего профессионального образования или подтверждённого опыта.</p>
+              </div>
+              <div class="channel-pill">
+                <h3 data-i18n="ch2Title">Канал 2. Сетевое микродело</h3>
+                <p style="margin:0; font-size:0.89rem; color:var(--muted);" data-i18n="ch2Body">Переход от одиночной самозанятости выживания к управляемому микропредпринимательству, кооперации и лидерству в локальных проектах.</p>
+              </div>
+              <div class="channel-pill">
+                <h3 data-i18n="ch3Title">Канал 3. Коридор БРИКС+</h3>
+                <p style="margin:0; font-size:0.89rem; color:var(--muted);" data-i18n="ch3Body">Прямой выход в межуниверситетские исследования и экспортные цепочки стран БРИКС+ без эмиграции и разрыва с родиной.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="shaft-tier highlight-engine">
+            <div class="tier-badge" data-i18n="t2Badge">Двигатель системы (турбоускоритель)</div>
+            <h3 data-i18n="t2Title">Прикладной ИИ и многоязычный ИИ-навигатор Люси (Lucy · BRICS AI)</h3>
+            <p style="margin:0; font-size:0.93rem;" data-i18n="t2Body">Сжимает время обучения, снимает языковой барьер между русским, английским, персидским и другими языками БРИКС+ и даёт малой женской команде производственную мощь крупной корпорации при соблюдении национальных правил защиты данных.</p>
+          </div>
+
+          <div class="shaft-tier">
+            <div class="tier-badge" data-i18n="t1Badge">Фундамент и точка входа</div>
+            <h3 data-i18n="t1Title">Семья + инфраструктура заботы (Care Economy) + команда + новые живые истории</h3>
+            <p style="margin:0; font-size:0.93rem;" data-i18n="t1Body">Живые истории женщин-лидеров БРИКС+ снимают внутренний страх входа, а цифровые сервисы заботы разгружают женщину от «второй бытовой смены», превращая семью и ближнюю команду в надёжный ресурсный тыл.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: 6 SOCIAL ELEVATORS OF 2035 -->
+      <section class="card" id="elevators2035">
+        <h2 data-i18n="s3Title">3. Шесть социальных лифтов для женщин на горизонте 2035 года</h2>
+        <p class="section-lead" data-i18n="s3Lead">Наш проект собирает в единую систему все шесть каналов восхождения, которые станут определяющими в экономике стран БРИКС+ к 2035 году.</p>
+
+        <div class="cards-grid">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="num-chip">01</span>
+              <h3 data-i18n="e1Title">ИИ-корпорация одного основателя</h3>
+            </div>
+            <p data-i18n="e1Body">Одна женщина с глубокой отраслевой экспертизой управляет штатом из 20–50 ИИ-агентов (код, финансы, переводы, аналитика), запуская масштабный бизнес без зависимости от закрытых венчурных клубов.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="num-chip">02</span>
+              <h3 data-i18n="e2Title">Живой цифровой кошелёк компетенций</h3>
+            </div>
+            <p data-i18n="e2Body">Цепочка коротких престижных микросертификатов вузов БРИКС+ и портфолио реальных кейсов убирают «штраф за материнство»: возврат в рынок после рождения ребёнка занимает 8 недель вместо 5 лет.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="num-chip">03</span>
+              <h3 data-i18n="e3Title">Индустрия заботы и долголетия</h3>
+            </div>
+            <p data-i18n="e3Body">Детское развитие, семейный менеджмент и активное долголетие старших вырастают из неоплачиваемого домашнего труда в высокотехнологичную отрасль, где женщины выступают главными основателями и архитекторами.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="num-chip">04</span>
+              <h3 data-i18n="e4Title">Трансграничные гильдии без эмиграции</h3>
+            </div>
+            <p data-i18n="e4Body">ИИ-перевод и партнёрские шлюзы объединяют женские микропредприятия и лаборатории в отраслевые кооперативы БРИКС+, продающие продукты и знания на рынки 10+ стран прямо из родного города.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="num-chip">05</span>
+              <h3 data-i18n="e5Title">Человеческая надстройка над ИИ</h3>
+            </div>
+            <p data-i18n="e5Body">Чем дешевле алгоритмическая аналитика, тем выше ценятся кросс-культурная дипломатия, медиация, этический надзор за ИИ и живое доверие — сферы прямого управленческого преимущества женщин.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="num-chip">06</span>
+              <h3 data-i18n="e6Title">Многопоколенческая семья как команда</h3>
+            </div>
+            <p data-i18n="e6Body">При активной жизни трёх поколений женщина в странах БРИКС+ выступает главным стратегом образовательных, карьерных и деловых маршрутов всей семьи, опираясь на связь поколений.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 4: FORMULA & 5 FACETS OF WOMEN'S LEADERSHIP -->
+      <section class="card" id="leadership">
+        <h2 data-i18n="s4Title">4. Формула и 5 граней женского лидерства в BRICS WOMEN FUTURE</h2>
+        <p class="section-lead" data-i18n="s4Lead">Ответ на главный ценностный вопрос защиты: чем женское лидерство стран БРИКС+ отличается от старого шаблона XX века «скопировать мужскую иерархию ценой выгорания и отказа от семьи».</p>
+
+        <figure class="thesis-box">
+          <blockquote>
+            <p data-i18n="leadFormula">Женское лидерство в BRICS WOMEN FUTURE — это способность женщины быть автором и стратегом собственного дела, научного или общественного проекта, опираясь на ИИ-технологии, престижное непрерывное образование и международную кооперацию, когда её рост укрепляет семью и открывает социальный лифт для других людей вокруг неё.</p>
+          </blockquote>
+          <figcaption data-i18n="leadCaption">Определение женского лидерства для паспорта проекта Команды №1</figcaption>
+        </figure>
+
+        <div class="cards-grid">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="num-chip">1</span>
+              <h3 data-i18n="f1Title">Лидерство стратега и оркестратора</h3>
+            </div>
+            <p data-i18n="f1Body">Вместо «героини на износе», спящей по 5 часов: женщина-лидер отдаёт рутину ИИ-агентам, бытовую перегрузку снимает через сервисы заботы (Care Economy), а своё время направляет на стратегию, науку, сложные решения и живых людей.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="num-chip">2</span>
+              <h3 data-i18n="f2Title">Лидерство реального дела</h3>
+            </div>
+            <p data-i18n="f2Body">По Питириму Сорокину подлинный статус даёт проверенный результат, а не табличка на двери. Лидер — та, кто создаёт живую ценность любого масштаба: от локального микропредприятия и лаборатории до международной компании.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="num-chip">3</span>
+              <h3 data-i18n="f3Title">«Вместе с семьёй, а не ценой семьи»</h3>
+            </div>
+            <p data-i18n="f3Body">Ценностный код стран БРИКС+: женщина выступает стратегом развития своей семьи (образовательные маршруты детей, опора для старших, сохранение корней). Семья даёт ресурс для роста, а её масштаб даёт семье защищённость.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="num-chip">4</span>
+              <h3 data-i18n="f4Title">Мостовое лидерство и дипломатия доверия</h3>
+            </div>
+            <p data-i18n="f4Body">В многоязычном мире БРИКС+ побеждает горизонтальная сборка «равный с равным». Эмоциональный интеллект, медиация, уважение к традиции и умение соединять вузы и бизнес разных стран становятся капиталом, недоступным машинам.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="num-chip">5</span>
+              <h3 data-i18n="f5Title">Лидерство «возвращённого лифта»</h3>
+            </div>
+            <p data-i18n="f5Body">Поднялась сама — открой маршрут следующей. Через живые истории, наставничество и включение других женских микропредприятий в общие цепочки лидер открывает шахту социального лифта для десятков женщин вокруг себя.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 5: DUAL-KEY UNIVERSITY CONSORTIUM CERTIFICATE & LOI -->
+      <section class="card" id="credential">
+        <h2 data-i18n="s5Title">5. Модель «Двойного ключа»: сертификат консорциума престижных вузов БРИКС+</h2>
+        <p class="section-lead" data-i18n="s5Lead">Как за 2–3 месяца запустить престижный международный документ без пятилетней межправительственной аккредитации: автономное сетевое ДПО (72 ак. часа / 8 недель) + совместный сертификат университетов БРИКС+.</p>
+
+        <div class="dual-key-layout">
+          <div class="key-list">
+            <div class="key-box">
+              <div class="tier-badge" data-i18n="k1Badge">Ключ 1 · Государственный контур РФ и ЕАЭС</div>
+              <h3 data-i18n="k1Title">Удостоверение о повышении квалификации (72 ак. ч.)</h3>
+              <p style="margin:0; font-size:0.9rem; color:var(--muted);" data-i18n="k1Body">Выдаётся опорным российским университетом с государственной лицензией ДПО и вносится в федеральный реестр ФИС ФРДО. Утверждается решением самого вуза за 3–5 недель.</p>
+            </div>
+
+            <div class="key-box">
+              <div class="tier-badge" data-i18n="k2Badge">Ключ 2 · Международный контур БРИКС+</div>
+              <h3 data-i18n="k2Title">BRICS+ Executive Micro-Credential Certificate</h3>
+              <p style="margin:0; font-size:0.9rem; color:var(--muted);" data-i18n="k2Body">Двуязычный сертификат (EN + национальный язык) с QR-проверкой в реестре платформы и гербами вузов-соорганизаторов. По рамочному MoU каждый зарубежный вуз даёт 1 онлайн-модуль (4–6 ч.) своего профессора и 1 эксперта в комиссию финальной защиты.</p>
+            </div>
+
+            <div class="key-box">
+              <div class="tier-badge" data-i18n="k3Badge">Прозрачная экономика для ректората (Win-Win)</div>
+              <h3 data-i18n="k3Title">Готовый KPI по БРИКС+ при нулевых ИТ-затратах вуза</h3>
+              <p style="margin:0; font-size:0.9rem; color:var(--muted);" data-i18n="k3Body">Платформу, ИИ-перевод и набор берёт на себя оператор. Финансирование: грантово-стипендиальный трек + доступный платный трек ДПО (20–35 тыс. руб. / $200–$350, где 20–30% получает опорный вуз за аттестацию, а 70–80% покрывает работу платформы и наставников).</p>
+            </div>
+          </div>
+
+          <!-- Visual Certificate Mockup -->
+          <div class="cert-mockup" aria-label="Макет международного сертификата консорциума вузов БРИКС+">
+            <div class="cert-inner">
+              <div class="cert-top">
+                <div class="cert-crests">
+                  <span class="crest-pill">ANCHOR UNIVERSITY · RU</span>
+                  <span class="crest-pill">PARTNER UNIVERSITY · IR / CN / IN</span>
+                  <span class="crest-pill">BRICS WOMEN FUTURE</span>
+                </div>
+              </div>
+              <div class="tier-badge" style="color:var(--gold);">BRICS+ UNIVERSITY CONSORTIUM · CENTENARY OF P. A. SOROKIN (1927–2027)</div>
+              <div class="cert-title" data-i18n="certMockTitle">BRICS+ EXECUTIVE MICRO-CREDENTIAL CERTIFICATE</div>
+              <div class="cert-meta" data-i18n="certMockCourse">Программа: «Прикладной ИИ, женское технологическое лидерство и трансграничное микропредпринимательство в странах БРИКС+» · 72 академических часа (8 недель)</div>
+              <div class="cert-meta" style="font-weight:700; color:var(--fg);" data-i18n="certMockSieve">✓ Пройдено «Сито Сорокина»: успешная защита прикладного проекта перед международной комиссией профессоров</div>
+              <div class="cert-bottom">
+                <div style="font-size:0.77rem; color:var(--muted);">
+                  <div>Registry ID: <code>BWF-2027-001</code></div>
+                  <div data-i18n="certMockDual">Dual-Key: ФИС ФРДО (РФ) + BRICS+ Digital Ledger</div>
+                </div>
+                <svg class="qr-badge" viewBox="0 0 36 36" aria-hidden="true">
+                  <rect x="2" y="2" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.4"/>
+                  <rect x="5" y="5" width="4" height="4" fill="currentColor"/>
+                  <rect x="24" y="2" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.4"/>
+                  <rect x="27" y="5" width="4" height="4" fill="currentColor"/>
+                  <rect x="2" y="24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.4"/>
+                  <rect x="5" y="27" width="4" height="4" fill="currentColor"/>
+                  <rect x="15" y="4" width="3" height="3" fill="currentColor"/>
+                  <rect x="15" y="10" width="6" height="3" fill="currentColor"/>
+                  <rect x="14" y="16" width="8" height="4" fill="currentColor"/>
+                  <rect x="4" y="16" width="7" height="3" fill="currentColor"/>
+                  <rect x="25" y="16" width="9" height="3" fill="currentColor"/>
+                  <rect x="16" y="24" width="4" height="9" fill="currentColor"/>
+                  <rect x="24" y="24" width="4" height="4" fill="currentColor"/>
+                  <rect x="30" y="28" width="4" height="6" fill="currentColor"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 72h Curriculum Table -->
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th data-i18n="thMod">Модуль пилотной программы (8 недель)</th>
+                <th data-i18n="thHours">Объём</th>
+                <th data-i18n="thOut">Защищаемый практический результат</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-i18n="mRow1Col1">1. Прикладной ИИ и оркестровка ИИ-агентов</td>
+                <td data-i18n="mRow1Col2">24 ак. ч.</td>
+                <td data-i18n="mRow1Col3">Настроенный рабочий контур ИИ-инструментов под своё предприятие, исследование или образовательный сервис</td>
+              </tr>
+              <tr>
+                <td data-i18n="mRow2Col1">2. Упаковка компетенции и сетевого микропредприятия</td>
+                <td data-i18n="mRow2Col2">24 ак. ч.</td>
+                <td data-i18n="mRow2Col3">Финансовая и продуктовая модель масштабируемого дела, готовая к партнёрской интеграции</td>
+              </tr>
+              <tr>
+                <td data-i18n="mRow3Col1">3. Коридор БРИКС+ и защита кейса («Сито Сорокина»)</td>
+                <td data-i18n="mRow3Col2">24 ак. ч.</td>
+                <td data-i18n="mRow3Col3">План кооперации в 2+ странах БРИКС+ и живая онлайн-защита работающего кейса перед комиссией вузов</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Consortium & Team Architecture -->
+        <div class="consortium-grid">
+          <div class="partner-card">
+            <div class="partner-role" data-i18n="p1Role">Институциональная площадка и модерация</div>
+            <h3 data-i18n="p1Title">Поток «Женщина-лидер. БРИКС» · «Сенеж»</h3>
+            <p style="margin:0; font-size:0.88rem; color:var(--muted);" data-i18n="p1Body">Команда №1 BRICS WOMEN FUTURE. Официальный модератор команды: Евгений Борисович Соломатин. Официальный сомодератор: д.соц.н. Ирина Эдуардовна Петрова (ННГУ им. Н. И. Лобачевского).</p>
+          </div>
+
+          <div class="partner-card">
+            <div class="partner-role" data-i18n="p2Role">Целевой академический консорциум 2027</div>
+            <h3 data-i18n="p2Title">Ведущие университеты стран БРИКС+</h3>
+            <p style="margin:0; font-size:0.88rem; color:var(--muted);" data-i18n="p2Body">Проработка пилота: ННГУ им. Н. И. Лобачевского (РФ), подразделения ДПО МГУ им. М. В. Ломоносова и МГУ-ППИ в Шэньчжэне (РФ / КНР), National Skills University (Иран, координация академического блока в команде: д-р Сепидех Юсефванд), вузы Индии, Бразилии и ЮАР из сети BRICS Network University.</p>
+          </div>
+
+          <div class="partner-card">
+            <div class="partner-role" data-i18n="p3Role">Технологический оператор и ИИ-тьютор</div>
+            <h3 data-i18n="p3Title">ООО «Юпитер Групп» и агентство «ИнКадр»</h3>
+            <p style="margin:0; font-size:0.88rem; color:var(--muted);" data-i18n="p3Body">Основатель: Зинаида Юпитер, DBA (участница Команды №1). ИИ-платформа управления и обучения, многоязычный ИИ-навигатор Люси (RU / EN / FA), индивидуальные образовательные маршруты и сервисы заботы.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span data-i18n="footerText">BRICS WOMEN FUTURE · Команда №1 · Столетие теории социальной мобильности П. А. Сорокина (1927–2027) и горизонт 2035</span>
+    </footer>
+  </div>
+
+  <!-- MODAL: LETTER OF INTENT & LEADERSHIP SUMMARY -->
+  <dialog id="doc-modal" closedby="any">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <h2 id="modal-title" style="margin:0; font-size:1.15rem;">Письмо о намерениях (LOI)</h2>
+        <form method="dialog">
+          <button type="submit" class="btn-icon" aria-label="Закрыть окно">✕</button>
+        </form>
+      </div>
+      <pre class="loi-pre" id="modal-content" tabindex="0" role="region" aria-labelledby="modal-title"></pre>
+      <div class="dialog-actions">
+        <span class="toast-status" id="copy-toast" aria-live="polite"></span>
+        <button type="button" class="btn-action" id="copy-modal-btn" data-i18n="btnCopy">Скопировать текст</button>
+        <form method="dialog">
+          <button type="submit" class="btn-action secondary" data-i18n="btnClose">Закрыть</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    const I18N = {
+      ru: {
+        dir: "ltr",
+        pageTitle: "BRICS WOMEN FUTURE · Социальные лифты 1927–2027–2035 и женское лидерство",
+        brandSub: "Команда №1 · Мастерская управления «Сенеж» · 1927–2027–2035",
+        navBridge: "Мост 1927–2035",
+        navArch: "Механика лифта",
+        nav2035: "Лифты 2035",
+        navLead: "5 граней лидерства",
+        navCert: "Сертификат вузов",
+        heroEyebrow: "100 лет теории социальных лифтов П. А. Сорокина (1927–2027) → Горизонт 2035",
+        heroTitle: "Упреждающие социальные лифты и женское технологическое лидерство стран БРИКС+",
+        heroQuote: "«Классическим социальным лифтам Питирима Сорокина в 2027 году исполняется 100 лет. К 2035 году автономный ИИ закроет старые офисные лестницы снизу, где сегодня работает большинство женщин. Наш проект BRICS WOMEN FUTURE строит для женщин стран БРИКС+ новую шахту лифта заранее — чтобы к 2035 году они вошли в новую экономику оркестраторами ИИ, учёными и владелицами трансграничных бизнесов с крепкой семьёй за спиной».",
+        heroCaption: "Ключевой стратегический тезис Команды №1 международного потока «Женщина-лидер. БРИКС» к защите в Мастерской управления «Сенеж» (февраль 2027)",
+        btnOpenLoi: "Открыть бланк Письма о намерениях для вуза (LOI)",
+        btnOpenPitch: "Тезисы женского лидерства для чата и защиты",
+        btnAtlas: "Интерактивный атлас стран БРИКС+ (7 языков)",
+        m1Val: "1927 → 2027",
+        m1Lbl: "100 лет труду Питирима Сорокина «Социальная мобильность»: научный фундамент проекта",
+        m2Val: "до 70%",
+        m2Lbl: "стартовых офисных, аналитических и переводческих задач перейдут автономным ИИ-агентам к 2035 году",
+        m3Val: "72 ч. / 8 нед.",
+        m3Lbl: "модель «Двойного ключа»: госудостоверение ДПО + международный сертификат консорциума вузов БРИКС+",
+        m4Val: "RU · EN · FA",
+        m4Lbl: "живой многоязычный ИИ-тьютор Люси уже сопровождает команду на русском, английском и фарси",
+        s1Title: "1. Стратегический мост: 1927 → 2027 → 2035",
+        s1Lead: "Все прошлые волны автоматизации заменяли физический труд на заводах, а офисный сектор рос и поднимал миллионы образованных женщин. Волна автономного ИИ 2027–2035 годов впервые выбивает нижние ступени самой офисной лестницы.",
+        svgC1Head: "1927 · Классический лифт",
+        svgC1Top: "Этаж 4: Руководитель (через 12 лет)",
+        svgC1Mid1: "Этажи 2–3: Младший специалист",
+        svgC1Mid2: "5–7 лет офисной рутины без пауз",
+        svgC1Bot: "Этаж 1: Базовый диплом вуза",
+        svgC2Head: "2027–2035 · Слом лестницы",
+        svgC2Top: "Этаж 4: Управление и стратегия",
+        svgC2Gap1: "✕ ПРОВАЛ НИЖНИХ ЭТАЖЕЙ",
+        svgC2Gap2: "До 70% рутины уходит ИИ-агентам",
+        svgC2Bot: "Этаж 1: Диплом есть — входа нет",
+        svgC3Head: "BRICS WOMEN FUTURE · 2027",
+        svgC3Top1: "Оркестратор ИИ · Учёный · Бизнес",
+        svgC3Top2: "Сертификат консорциума вузов БРИКС+",
+        svgC3Mid1: "Упреждающий лифт (8 недель)",
+        svgC3Mid2: "ИИ-агенты + защита дела + коридор БРИКС+",
+        svgC3Bot: "Опора: Семья + сервисы заботы",
+        era1Title: "Столетний цикл модели П. А. Сорокина",
+        era1Body: "Индустриальный лифт XX века требовал 5 лет вуза и 10 лет непрерывной службы снизу вверх. Женщины в странах БРИКС+ взяли университетскую ступень (более половины выпускников вузов), но теряют темп на втором этапе: знания устаревают за 2–3 года, а перерыв на материнство сбрасывает с линейной корпоративной гонки.",
+        era2Title: "Феномен «выбитых нижних ступеней»",
+        era2Body: "Автономные ИИ-агенты берут на себя первичный учёт, типовые договоры, переводы, отчёты и аналитику. Исчезает сам «учебный полигон» младших должностей, на котором вчерашние выпускницы вырастали в руководителей. Между дипломом и уровнем управления возникает провал в три этажа.",
+        era3Title: "Упреждающая шахта BRICS WOMEN FUTURE",
+        era3Body: "Вместо подготовки офисных исполнителей программа за 8 недель переводит женщину с базовым образованием или ремеслом сразу в позицию над алгоритмом: управление командой ИИ-агентов, защита реального бизнес- или научного кейса под печатью престижных вузов и выход на рынки БРИКС+ при поддержке семьи.",
+        s2Title: "2. Механика нового социального лифта (по П. А. Сорокину)",
+        s2Lead: "По Сорокину социальный лифт работает только тогда, когда соединяет доступный вход, строгое «сито» проверки делом и признанный обществом высокий статус на выходе. В нашей архитектуре каждый элемент стоит на своём месте.",
+        t4Badge: "Верхний этаж и «Сито Сорокина» (проверка качества)",
+        t4Title: "Защита реального проекта перед международной комиссией и двойной статус",
+        t4Body: "Сертификат выдаётся строго за работающее решение (упакованное предприятие, ИИ-контур, экспортный или научный проект), защищённое перед профессорами вузов-партнёров БРИКС+. Это защищает престиж университетских гербов и превращает сертификат в твёрдую валюту доверия.",
+        t3Badge: "Три шахты вертикального и международного восхождения",
+        t3Title: "Три сцепленных канала социальной мобильности",
+        ch1Title: "Канал 1. Микроквалификации",
+        ch1Body: "Короткие прикладные модули (6–8 недель) поверх базового высшего, среднего профессионального образования или подтверждённого опыта.",
+        ch2Title: "Канал 2. Сетевое микродело",
+        ch2Body: "Переход от одиночной самозанятости выживания к управляемому микропредпринимательству, кооперации и лидерству в локальных проектах.",
+        ch3Title: "Канал 3. Коридор БРИКС+",
+        ch3Body: "Прямой выход в межуниверситетские исследования и экспортные цепочки стран БРИКС+ без эмиграции и разрыва с родиной.",
+        t2Badge: "Двигатель системы (турбоускоритель)",
+        t2Title: "Прикладной ИИ и многоязычный ИИ-навигатор Люси (Lucy · BRICS AI)",
+        t2Body: "Сжимает время обучения, снимает языковой барьер между русским, английским, персидским и другими языками БРИКС+ и даёт малой женской команде производственную мощь крупной корпорации при соблюдении национальных правил защиты данных.",
+        t1Badge: "Фундамент и точка входа",
+        t1Title: "Семья + инфраструктура заботы (Care Economy) + команда + новые живые истории",
+        t1Body: "Живые истории женщин-лидеров БРИКС+ снимают внутренний страх входа, а цифровые сервисы заботы разгружают женщину от «второй бытовой смены», превращая семью и ближнюю команду в надёжный ресурсный тыл.",
+        s3Title: "3. Шесть социальных лифтов для женщин на горизонте 2035 года",
+        s3Lead: "Наш проект собирает в единую систему все шесть каналов восхождения, которые станут определяющими в экономике стран БРИКС+ к 2035 году.",
+        e1Title: "ИИ-корпорация одного основателя",
+        e1Body: "Одна женщина с глубокой отраслевой экспертизой управляет штатом из 20–50 ИИ-агентов (код, финансы, переводы, аналитика), запуская масштабный бизнес без зависимости от закрытых венчурных клубов.",
+        e2Title: "Живой цифровой кошелёк компетенций",
+        e2Body: "Цепочка коротких престижных микросертификатов вузов БРИКС+ и портфолио реальных кейсов убирают «штраф за материнство»: возврат в рынок после рождения ребёнка занимает 8 недель вместо 5 лет.",
+        e3Title: "Индустрия заботы и долголетия",
+        e3Body: "Детское развитие, семейный менеджмент и активное долголетие старших вырастают из неоплачиваемого домашнего труда в высокотехнологичную отрасль, где женщины выступают главными основателями и архитекторами.",
+        e4Title: "Трансграничные гильдии без эмиграции",
+        e4Body: "ИИ-перевод и партнёрские шлюзы объединяют женские микропредприятия и лаборатории в отраслевые кооперативы БРИКС+, продающие продукты и знания на рынки 10+ стран прямо из родного города.",
+        e5Title: "Человеческая надстройка над ИИ",
+        e5Body: "Чем дешевле алгоритмическая аналитика, тем выше ценятся кросс-культурная дипломатия, медиация, этический надзор за ИИ и живое доверие — сферы прямого управленческого преимущества женщин.",
+        e6Title: "Многопоколенческая семья как команда",
+        e6Body: "При активной жизни трёх поколений женщина в странах БРИКС+ выступает главным стратегом образовательных, карьерных и деловых маршрутов всей семьи, опираясь на связь поколений.",
+        s4Title: "4. Формула и 5 граней женского лидерства в BRICS WOMEN FUTURE",
+        s4Lead: "Ответ на главный ценностный вопрос защиты: чем женское лидерство стран БРИКС+ отличается от старого шаблона XX века «скопировать мужскую иерархию ценой выгорания и отказа от семьи».",
+        leadFormula: "Женское лидерство в BRICS WOMEN FUTURE — это способность женщины быть автором и стратегом собственного дела, научного или общественного проекта, опираясь на ИИ-технологии, престижное непрерывное образование и международную кооперацию, когда её рост укрепляет семью и открывает социальный лифт для других людей вокруг неё.",
+        leadCaption: "Определение женского лидерства для паспорта проекта Команды №1",
+        f1Title: "Лидерство стратега и оркестратора",
+        f1Body: "Вместо «героини на износе», спящей по 5 часов: женщина-лидер отдаёт рутину ИИ-агентам, бытовую перегрузку снимает через сервисы заботы (Care Economy), а своё время направляет на стратегию, науку, сложные решения и живых людей.",
+        f2Title: "Лидерство реального дела",
+        f2Body: "По Питириму Сорокину подлинный статус даёт проверенный результат, а не табличка на двери. Лидер — та, кто создаёт живую ценность любого масштаба: от локального микропредприятия и лаборатории до международной компании.",
+        f3Title: "«Вместе с семьёй, а не ценой семьи»",
+        f3Body: "Ценностный код стран БРИКС+: женщина выступает стратегом развития своей семьи (образовательные маршруты детей, опора для старших, сохранение корней). Семья даёт ресурс для роста, а её масштаб даёт семье защищённость.",
+        f4Title: "Мостовое лидерство и дипломатия доверия",
+        f4Body: "В многоязычном мире БРИКС+ побеждает горизонтальная сборка «равный с равным». Эмоциональный интеллект, медиация, уважение к традиции и умение соединять вузы и бизнес разных стран становятся капиталом, недоступным машинам.",
+        f5Title: "Лидерство «возвращённого лифта»",
+        f5Body: "Поднялась сама — открой маршрут следующей. Через живые истории, наставничество и включение других женских микропредприятий в общие цепочки лидер открывает шахту социального лифта для десятков женщин вокруг себя.",
+        s5Title: "5. Модель «Двойного ключа»: сертификат консорциума престижных вузов БРИКС+",
+        s5Lead: "Как за 2–3 месяца запустить престижный международный документ без пятилетней межправительственной аккредитации: автономное сетевое ДПО (72 ак. часа / 8 недель) + совместный сертификат университетов БРИКС+.",
+        k1Badge: "Ключ 1 · Государственный контур РФ и ЕАЭС",
+        k1Title: "Удостоверение о повышении квалификации (72 ак. ч.)",
+        k1Body: "Выдаётся опорным российским университетом с государственной лицензией ДПО и вносится в федеральный реестр ФИС ФРДО. Утверждается решением самого вуза за 3–5 недель.",
+        k2Badge: "Ключ 2 · Международный контур БРИКС+",
+        k2Title: "BRICS+ Executive Micro-Credential Certificate",
+        k2Body: "Двуязычный сертификат (EN + национальный язык) с QR-проверкой в реестре платформы и гербами вузов-соорганизаторов. По рамочному MoU каждый зарубежный вуз даёт 1 онлайн-модуль (4–6 ч.) своего профессора и 1 эксперта в комиссию финальной защиты.",
+        k3Badge: "Прозрачная экономика для ректората (Win-Win)",
+        k3Title: "Готовый KPI по БРИКС+ при нулевых ИТ-затратах вуза",
+        k3Body: "Платформу, ИИ-перевод и набор берёт на себя оператор. Финансирование: грантово-стипендиальный трек + доступный платный трек ДПО (20–35 тыс. руб. / $200–$350, где 20–30% получает опорный вуз за аттестацию, а 70–80% покрывает работу платформы и наставников).",
+        certMockTitle: "BRICS+ EXECUTIVE MICRO-CREDENTIAL CERTIFICATE",
+        certMockCourse: "Программа: «Прикладной ИИ, женское технологическое лидерство и трансграничное микропредпринимательство в странах БРИКС+» · 72 академических часа (8 недель)",
+        certMockSieve: "✓ Пройдено «Сито Сорокина»: успешная защита прикладного проекта перед международной комиссией профессоров",
+        certMockDual: "Dual-Key: ФИС ФРДО (РФ) + BRICS+ Digital Ledger",
+        thMod: "Модуль пилотной программы (8 недель)",
+        thHours: "Объём",
+        thOut: "Защищаемый практический результат",
+        mRow1Col1: "1. Прикладной ИИ и оркестровка ИИ-агентов",
+        mRow1Col2: "24 ак. ч.",
+        mRow1Col3: "Настроенный рабочий контур ИИ-инструментов под своё предприятие, исследование или образовательный сервис",
+        mRow2Col1: "2. Упаковка компетенции и сетевого микропредприятия",
+        mRow2Col2: "24 ак. ч.",
+        mRow2Col3: "Финансовая и продуктовая модель масштабируемого дела, готовая к партнёрской интеграции",
+        mRow3Col1: "3. Коридор БРИКС+ и защита кейса («Сито Сорокина»)",
+        mRow3Col2: "24 ак. ч.",
+        mRow3Col3: "План кооперации в 2+ странах БРИКС+ и живая онлайн-защита работающего кейса перед комиссией вузов",
+        p1Role: "Институциональная площадка и модерация",
+        p1Title: "Поток «Женщина-лидер. БРИКС» · «Сенеж»",
+        p1Body: "Команда №1 BRICS WOMEN FUTURE. Официальный модератор команды: Евгений Борисович Соломатин. Официальный сомодератор: д.соц.н. Ирина Эдуардовна Петрова (ННГУ им. Н. И. Лобачевского).",
+        p2Role: "Целевой академический консорциум 2027",
+        p2Title: "Ведущие университеты стран БРИКС+",
+        p2Body: "Проработка пилота: ННГУ им. Н. И. Лобачевского (РФ), подразделения ДПО МГУ им. М. В. Ломоносова и МГУ-ППИ в Шэньчжэне (РФ / КНР), National Skills University (Иран, координация академического блока в команде: д-р Сепидех Юсефванд), вузы Индии, Бразилии и ЮАР из сети BRICS Network University.",
+        p3Role: "Технологический оператор и ИИ-тьютор",
+        p3Title: "ООО «Юпитер Групп» и агентство «ИнКадр»",
+        p3Body: "Основатель: Зинаида Юпитер, DBA (участница Команды №1). ИИ-платформа управления и обучения, многоязычный ИИ-навигатор Люси (RU / EN / FA), индивидуальные образовательные маршруты и сервисы заботы.",
+        footerText: "BRICS WOMEN FUTURE · Команда №1 · Столетие теории социальной мобильности П. А. Сорокина (1927–2027) и горизонт 2035",
+        btnCopy: "Скопировать текст",
+        btnClose: "Закрыть",
+        copiedMsg: "Скопировано в буфер обмена ✓",
+        loiModalTitle: "Шаблон Письма о намерениях для университета (LOI)",
+        pitchModalTitle: "Формула и 5 граней женского лидерства (для чата и защиты)",
+        loiText: `На бланке университета / института ДПО / факультета
+Исх. № ______ от «___» ____________ 2027 г.
+
+В проектную группу международного проекта BRICS WOMEN FUTURE
+(Команда №1 международной программы «Женщина-лидер. БРИКС», Мастерская управления «Сенеж»)
+
+ПИСЬМО О НАМЕРЕНИЯХ
+о вхождении в академический консорциум пилотной международной программы микроквалификаций BRICS+ Executive Micro-Credential
+
+[Полное наименование университета / института ДПО / факультета, страна] подтверждает интерес к вхождению в академический консорциум пилотной программы повышения квалификации. Программа «Прикладной ИИ, женское технологическое лидерство и трансграничное микропредпринимательство в странах БРИКС+» (72 академических часа, онлайн) готовится командой BRICS WOMEN FUTURE к 100-летию труда П. А. Сорокина «Социальная мобильность» (1927–2027).
+
+При запуске пилотного потока в 2027 году наша сторона готова рассмотреть участие в следующих форматах:
+1. Проведение одного авторского экспертно-академического онлайн-модуля (от 4 до 6 академических часов) силами профильного преподавателя нашего университета.
+2. Участие представителя университета в международной аттестационной комиссии на финальной онлайн-защите прикладных проектов слушательниц.
+3. Согласование формата совместного международного сертификата консорциума BRICS+ Executive Micro-Credential Certificate (а для опорного российского вуза при заключении отдельного договора сетевого ДПО: выдачу удостоверения о повышении квалификации установленного образца).
+
+Контактным лицом для рабочей координации программы от нашего подразделения назначается: [ФИО, учёная степень, должность, контакты].
+
+Письмо подтверждает академическую поддержку проекта для очной защиты в Мастерской управления «Сенеж» в феврале 2027 года. Документ не создаёт финансовых обязательств до подписания отдельного договора о запуске программы.
+
+С уважением,
+[Должность руководителя: Проректор / Директор института ДПО / Декан факультета]
+[Подпись, печать] / [ФИО]`,
+        pitchText: `Женское лидерство в BRICS WOMEN FUTURE — это способность женщины быть автором и стратегом собственного дела, научного или общественного проекта, опираясь на ИИ-технологии, престижное непрерывное образование и международную кооперацию, когда её рост укрепляет семью и открывает социальный лифт для других людей вокруг неё.
+
+5 граней женского лидерства в нашей модели:
+
+1. Лидерство стратега и оркестратора (вместо «героини на износе»)
+К 2035 году женщина-лидер отдаёт рутинные задачи ИИ-агентам, бытовую нагрузку снимает через сервисы заботы (Care Economy), а своё время направляет на стратегию, науку, сложные решения и живых людей.
+
+2. Лидерство реального дела, а не таблички на двери
+По Питириму Сорокину подлинный статус даёт проверенный результат, а не формальное кресло. Лидер создаёт живую ценность любого масштаба: от локального микропредприятия и университетской лаборатории до международной компании.
+
+3. Целостное лидерство: «Вместе с семьёй, а не ценой семьи»
+Главный ценностный код стран БРИКС+: женщина выступает стратегом развития своей семьи (образовательные маршруты детей, опора для старших, сохранение корней). Семья даёт ресурс для роста, а её масштаб даёт семье защищённость.
+
+4. Мостовое лидерство и дипломатия доверия
+В многоязычном мире БРИКС+ побеждает горизонтальная сборка «равный с равным». Эмоциональный интеллект, медиация и умение соединять университеты и малый бизнес разных стран становятся твёрдым капиталом, недоступным алгоритмам.
+
+5. Лидерство «возвращённого лифта» (поднялась сама — открой маршрут следующей)
+Через живые истории, наставничество и включение других женских микропредприятий в общие цепочки женщина-лидер открывает шахту социального лифта для десятков других женщин в своём регионе и странах БРИКС+.`
+      },
+
+      en: {
+        dir: "ltr",
+        pageTitle: "BRICS WOMEN FUTURE · Social Mobility 1927-2027-2035 & Women's Leadership",
+        brandSub: "Team 1 · Senezh Management Workshop · 1927-2027-2035",
+        navBridge: "1927-2035 Bridge",
+        navArch: "Elevator Mechanics",
+        nav2035: "2035 Elevators",
+        navLead: "5 Leadership Facets",
+        navCert: "University Certificate",
+        heroEyebrow: "Centenary of Pitirim Sorokin's Social Mobility (1927-2027) → 2035 Horizon",
+        heroTitle: "Pre-emptive Social Mobility Channels & Women's Tech Leadership Across BRICS+",
+        heroQuote: "\"In 2027, Pitirim Sorokin's classic theory of social elevators turns 100. By 2035, autonomous AI will close the lower rungs of traditional office ladders where most educated women work today. BRICS WOMEN FUTURE builds a new mobility shaft ahead of time so women across BRICS+ enter the 2035 economy as AI orchestrators, scholars, and cross-border founders backed by strong families.\"",
+        heroCaption: "Core strategic thesis of Team 1 ('Woman Leader. BRICS' international program) for the February 2027 defense at Senezh Management Workshop",
+        btnOpenLoi: "Open University Letter of Intent (LOI Template)",
+        btnOpenPitch: "5 Facets of Women's Leadership (Summary)",
+        btnAtlas: "Interactive BRICS+ Country Atlas (7 Languages)",
+        m1Val: "1927 → 2027",
+        m1Lbl: "100 years of Pitirim Sorokin's Social Mobility treatise: our classical academic foundation",
+        m2Val: "Up to 70%",
+        m2Lbl: "of entry-level office, analytical, and translation tasks will shift to autonomous AI agents by 2035",
+        m3Val: "72 h / 8 wks",
+        m3Lbl: "Dual-Key model: state continuing-education diploma + joint BRICS+ University Consortium Certificate",
+        m4Val: "RU · EN · FA",
+        m4Lbl: "live multilingual AI tutor Lucy already supports Team 1 in Russian, English, and Persian",
+        s1Title: "1. The Strategic Bridge: 1927 → 2027 → 2035",
+        s1Lead: "Earlier automation waves replaced manual factory labor while office jobs expanded and lifted millions of educated women. The 2027-2035 autonomous AI wave removes the bottom rungs of the white-collar ladder itself.",
+        svgC1Head: "1927 · Classic Ladder",
+        svgC1Top: "Floor 4: Executive (after 12 yrs)",
+        svgC1Mid1: "Floors 2-3: Junior Specialist",
+        svgC1Mid2: "5-7 yrs of unbroken office routine",
+        svgC1Bot: "Floor 1: University Degree",
+        svgC2Head: "2027-2035 · Broken Rungs",
+        svgC2Top: "Floor 4: Strategy & Governance",
+        svgC2Gap1: "✕ MISSING LOWER FLOORS",
+        svgC2Gap2: "Up to 70% routine done by AI agents",
+        svgC2Bot: "Floor 1: Degree held, entry closed",
+        svgC3Head: "BRICS WOMEN FUTURE · 2027",
+        svgC3Top1: "AI Orchestrator · Scholar · Founder",
+        svgC3Top2: "BRICS+ University Consortium Seal",
+        svgC3Mid1: "Express Mobility Shaft (8 weeks)",
+        svgC3Mid2: "AI agents + live case + BRICS+ corridor",
+        svgC3Bot: "Base: Family + Care Infrastructure",
+        era1Title: "100-Year Cycle of Sorokin's Model",
+        era1Body: "Twentieth-century ladders required a 5-year degree followed by 10 years of uninterrupted junior office service. Women across BRICS+ mastered university entry (over half of graduates), yet stall mid-way as skills expire in 2-3 years and caregiving pauses penalize linear careers.",
+        era2Title: "The 'Broken Bottom Rung' of 2035",
+        era2Body: "Autonomous AI agents absorb primary accounting, standard contracts, translation, reporting, and market research. The junior training ground where graduates grew into executives disappears, leaving a three-floor gap above university graduation.",
+        era3Title: "Pre-emptive BRICS WOMEN FUTURE Shaft",
+        era3Body: "Within 8 weeks, our program moves women with foundational education or proven craft directly above the algorithm: orchestrating AI agent teams, defending a real enterprise or research case before top BRICS+ universities, and scaling across borders with family backing.",
+        s2Title: "2. Mechanics of the New Social Elevator (Sorokin Architecture)",
+        s2Lead: "In Sorokin's sociology, an elevator works only when it pairs accessible entry with a strict merit sieve and recognized institutional status at exit.",
+        t4Badge: "Top Floor & 'Sorokin Merit Sieve' (Quality Gate)",
+        t4Title: "Live Case Defense Before an International University Board",
+        t4Body: "Credentials are awarded strictly for a working deliverable (packaged firm, AI workflow, export or research project) defended before professors from BRICS+ partner universities. Merit verification protects university prestige.",
+        t3Badge: "Three Channels of Vertical & Cross-Border Mobility",
+        t3Title: "Three Interlocked Mobility Shafts",
+        ch1Title: "Channel 1. Micro-Credentials",
+        ch1Body: "Short 6 to 8 week applied modules stacked onto an existing university degree, vocational diploma, or verified craft.",
+        ch2Title: "Channel 2. Networked Enterprise",
+        ch2Body: "Transition from isolated survival self-employment to structured micro-enterprises, co-operatives, and local project leadership.",
+        ch3Title: "Channel 3. BRICS+ Corridor",
+        ch3Body: "Direct entry into inter-university research and cross-border value chains across BRICS+ without emigration.",
+        t2Badge: "System Engine (Accelerator)",
+        t2Title: "Applied AI & Live Multilingual Tutor Lucy (Lucy · BRICS AI)",
+        t2Body: "Compresses learning cycles, removes language barriers across Russian, English, Persian, and other BRICS+ languages, and equips a small team with enterprise-grade capacity under national data-protection rules.",
+        t1Badge: "Launch Foundation",
+        t1Title: "Family + Care Economy Infrastructure + Peer Team + Role-Model Stories",
+        t1Body: "Real stories of BRICS+ women leaders remove entry hesitation, while modern care services relieve domestic overload so family and community work as a resilient launchpad.",
+        s3Title: "3. Six Social Elevators for Women on the 2035 Horizon",
+        s3Lead: "Our architecture integrates all six upward mobility channels projected to define BRICS+ economies by 2035.",
+        e1Title: "One-Founder AI Enterprise",
+        e1Body: "A domain expert directs 20 to 50 specialized AI agents across code, finance, translation, and analytics, scaling a business without gatekeeping from venture clubs.",
+        e2Title: "Living Digital Skills Wallet",
+        e2Body: "Stackable micro-credentials from prestigious BRICS+ universities plus verified project portfolios eliminate the motherhood penalty: re-entry takes 8 weeks.",
+        e3Title: "Care & Longevity Tech Industry",
+        e3Body: "Child development, family navigation, and active longevity shift from unpaid domestic duty into a high-tech sector led by women founders.",
+        e4Title: "Cross-Border Guilds Without Emigration",
+        e4Body: "Real-time AI translation and trade corridors unite women-led micro-firms and labs into BRICS+ guilds exporting to 10+ countries from their home cities.",
+        e5Title: "Human Governance Above Algorithms",
+        e5Body: "As routine analytics approaches zero cost, cross-cultural diplomacy, mediation, ethical AI oversight, and trust leadership command top executive value.",
+        e6Title: "Multi-Generational Family Strategy",
+        e6Body: "With three active generations, women across BRICS+ act as chief architects of their families' educational, health, and enterprise trajectories.",
+        s4Title: "4. Formula & 5 Facets of Women's Leadership in BRICS WOMEN FUTURE",
+        s4Lead: "How BRICS+ women's leadership differs from the outdated 20th-century slogan of copying rigid corporate hierarchies at the expense of family.",
+        leadFormula: "Women's leadership in BRICS WOMEN FUTURE is a woman's capacity to author and direct her own enterprise, research, or civic project through AI, prestigious continuous education, and international cooperation—where her growth strengthens her family and opens upward mobility for others around her.",
+        leadCaption: "Core definition of women's leadership for the Team 1 Project Passport",
+        f1Title: "Strategist & AI Orchestrator",
+        f1Body: "Replacing burnout heroism: a woman leader delegates routine to AI agents, relieves domestic overload via Care Economy services, and devotes her energy to strategy, science, key decisions, and people.",
+        f2Title: "Leadership of Real Creation",
+        f2Body: "Following Pitirim Sorokin, true status comes from verified results rather than an office nameplate. Leadership lives wherever a woman builds real value, from a local lab or small firm to a cross-border enterprise.",
+        f3Title: "'With Family, Never at Family's Expense'",
+        f3Body: "The shared cultural code of BRICS+: a woman guides her family's educational tracks, elders' wellbeing, and cultural roots. Family fuels her resilience, while her growth gives the family security and horizon.",
+        f4Title: "Bridge Leadership & Trust Diplomacy",
+        f4Body: "In a multilingual BRICS+ world, horizontal peer-to-peer coalition building wins. Emotional intelligence, mediation, cultural respect, and linking universities with business form capital no algorithm can replicate.",
+        f5Title: "Leadership of the 'Returned Elevator'",
+        f5Body: "Once you rise, send the elevator back down. Through role-model stories, mentorship, and bringing peer women's firms into shared value chains, each leader opens the mobility shaft for dozens more.",
+        s5Title: "5. The 'Dual-Key' Model: BRICS+ University Consortium Certificate",
+        s5Lead: "Launching a high-prestige international credential in 2-3 months without five-year ministry treaties: autonomous continuing education (72 hours / 8 weeks) paired with a joint BRICS+ university certificate.",
+        k1Badge: "Key 1 · State Registry Track (Russia & EAEU)",
+        k1Title: "Official Continuing Education Diploma (72 hours)",
+        k1Body: "Issued by the licensed Russian anchor university and logged in the federal state registry. Approved autonomously by the university senate within 3 to 5 weeks.",
+        k2Badge: "Key 2 · International BRICS+ Consortium Track",
+        k2Title: "BRICS+ Executive Micro-Credential Certificate",
+        k2Body: "Bilingual certificate (EN + national language) with QR ledger verification and seals of all partner universities. Under a short MoU, each partner school contributes one 4-6 hour online module and one professor on the final defense board.",
+        k3Badge: "Transparent University Economics (Win-Win)",
+        k3Title: "BRICS+ Internationalization KPI at Zero IT Cost",
+        k3Body: "The platform operator covers IT, AI translation, and cohort recruitment. Funding blends scholarship grants with an accessible $200-$350 executive track (20-30% to the certifying anchor university; 70-80% to platform, faculty, and coaching).",
+        certMockTitle: "BRICS+ EXECUTIVE MICRO-CREDENTIAL CERTIFICATE",
+        certMockCourse: "Program: Applied AI, Women's Tech Leadership & Cross-Border Micro-Enterprise in BRICS+ · 72 Academic Hours (8 Weeks)",
+        certMockSieve: "✓ Sorokin Merit Sieve Passed: Applied project defended before the international university board",
+        certMockDual: "Dual-Key: State Continuing Education Registry + BRICS+ Digital Ledger",
+        thMod: "8-Week Pilot Curriculum Module",
+        thHours: "Hours",
+        thOut: "Verified Graduate Output",
+        mRow1Col1: "1. Applied AI & AI-Agent Orchestration",
+        mRow1Col2: "24 h",
+        mRow1Col3: "Configured AI workflow tailored to the participant's firm, research, or educational service",
+        mRow2Col1: "2. Competency & Networked Micro-Enterprise Packaging",
+        mRow2Col2: "24 h",
+        mRow2Col3: "Financial model and scalable product blueprint ready for partner integration",
+        mRow3Col1: "3. BRICS+ Corridor & Final Case Defense ('Sorokin Sieve')",
+        mRow3Col2: "24 h",
+        mRow3Col3: "Cross-border cooperation plan across 2+ BRICS+ countries defended live before the university board",
+        p1Role: "Institutional Host & Team Moderation",
+        p1Title: "'Woman Leader. BRICS' · Senezh Workshop",
+        p1Body: "Team 1 BRICS WOMEN FUTURE. Official team moderator: Evgeny Solomatin. Official co-moderator: Prof. Irina Petrova, Doctor of Sociology (Lobachevsky State University of Nizhny Novgorod).",
+        p2Role: "Target 2027 Academic Consortium",
+        p2Title: "Leading Universities Across BRICS+",
+        p2Body: "Pilot outreach: Lobachevsky University (Russia), continuing-education units of Lomonosov MSU and Shenzhen MSU-BIT University (Russia / China), National Skills University (Iran; Team 1 academic lead: Dr. Sepideh Yousefvand), plus partner faculties in India, Brazil, and South Africa via BRICS Network University.",
+        p3Role: "Technology Operator & Multilingual AI Tutor",
+        p3Title: "Jupiter Group LLC & InKadr Educational Agency",
+        p3Body: "Founder: Zinaida Jupiter, DBA (Team 1 participant). AI management & learning platform, live multilingual AI tutor Lucy (RU / EN / FA), personalized educational tracks, and care-economy services.",
+        footerText: "BRICS WOMEN FUTURE · Team 1 · Centenary of P. A. Sorokin's Social Mobility (1927-2027) & 2035 Horizon",
+        btnCopy: "Copy Text",
+        btnClose: "Close",
+        copiedMsg: "Copied to clipboard ✓",
+        loiModalTitle: "University Letter of Intent (LOI Template)",
+        pitchModalTitle: "Formula & 5 Facets of Women's Leadership",
+        loiText: `On Official University or Faculty Letterhead
+Ref. No. ______ | Date: ____________, 2027
+
+To the Project Board of BRICS WOMEN FUTURE
+Team 1, International "Woman Leader. BRICS" Program, Senezh Management Workshop
+
+LETTER OF INTENT
+Academic partnership for the pilot BRICS+ Executive Micro-Credential course
+
+[University or Faculty Name, Country] states its interest in joining the university group for the 72-hour online course "Applied AI, Women's Tech Leadership, and Cross-Border Small Business in BRICS+". The BRICS WOMEN FUTURE team built this pilot marking the 100th year of Pitirim Sorokin's Social Mobility (1927-2027).
+
+For the 2027 pilot cohort, our school is ready to discuss three steps:
+1. Teaching one online module of 4 to 6 academic hours led by one of our professors.
+2. Naming one faculty member to sit on the international online board for final project defenses.
+3. Approving the layout of the joint BRICS+ Executive Micro-Credential Certificate awarded to graduates who pass the project defense.
+
+Our contact person for course planning is [Full Name, Degree, Title, Contact Details].
+
+This letter confirms our academic support for the Senezh Workshop presentation in February 2027. It creates no financial duty until the parties sign a separate course agreement.
+
+Sincerely,
+[Title: Vice-Rector / Dean / Director of Executive Education]
+[Signature and Official Seal] / [Full Name]`,
+        pitchText: `Women's leadership in BRICS WOMEN FUTURE is a woman's capacity to author and direct her own enterprise, research, or civic project through AI, prestigious continuous education, and international cooperation—where her growth strengthens her family and opens upward mobility for others around her.
+
+5 facets of women's leadership in our model:
+
+1. Strategist & AI Orchestrator (replacing burnout heroism)
+By 2035, a woman leader delegates routine tasks to AI agents, relieves domestic overload through Care Economy services, and directs her time to strategy, science, complex decisions, and people.
+
+2. Leadership of Real Creation over Office Nameplates
+Following Pitirim Sorokin, true status comes from verified results. A leader builds real value at any scale—from a local micro-enterprise or university lab to a cross-border company.
+
+3. Holistic Leadership: "With Family, Never at Family's Expense"
+The shared cultural code of BRICS+: a woman acts as chief strategist of her family's development (children's educational tracks, elders' wellbeing, cultural roots). Family provides resilience, while her growth gives the family security and horizon.
+
+4. Bridge Leadership & Trust Diplomacy
+In a multilingual BRICS+ economy, peer-to-peer coalition building wins. Emotional intelligence, mediation, and connecting universities with small businesses across countries form capital inaccessible to algorithms.
+
+5. Leadership of the "Returned Elevator"
+Through real role-model stories, mentorship, and integrating peer women-led micro-enterprises into shared value chains, each leader opens the social mobility shaft for dozens of women across her region and BRICS+.`
+      },
+
+      fa: {
+        dir: "rtl",
+        pageTitle: "آینده زنان بریکس · آسانسورهای اجتماعی ۱۹۲۷ تا ۲۰۳۵ و رهبری زنان",
+        brandSub: "تیم ۱ · کارگاه مدیریت «سنژ» · ۱۹۲۷–۲۰۲۷–۲۰۳۵",
+        navBridge: "پل ۱۹۲۷–۲۰۳۵",
+        navArch: "معماری آسانسور",
+        nav2035: "آسانسورهای ۲۰۳۵",
+        navLead: "۵ بُعد رهبری زنان",
+        navCert: "گواهینامه دانشگاهی",
+        heroEyebrow: "صدمین سالگرد نظریه تحرک اجتماعی پیتیریم سوروکین (۱۹۲۷–۲۰۲۷) ← افق ۲۰۳۵",
+        heroTitle: "آسانسورهای اجتماعی پیش‌دستانه و رهبری فناورانه زنان در کشورهای بریکس‌پلاس",
+        heroQuote: "«در سال ۲۰۲۷ صد سال از نظریه کلاسیک آسانسورهای اجتماعی پیتیریم سوروکین می‌گذرد. تا سال ۲۰۳۵ هوش مصنوعی خودمختار پله‌های پایینی نردبان‌های اداری سنتی را که امروز اکثر زنان تحصیل‌کرده در آن مشغول‌اند، حذف خواهد کرد. پروژه BRICS WOMEN FUTURE از هم‌اکنون مسیر صعود جدیدی می‌سازد تا زنان بریکس‌پلاس در اقتصاد ۲۰۳۵ به عنوان راهبران هوش مصنوعی، پژوهشگران و بنیان‌گذاران کسب‌وکارهای فراملی با تکیه بر خانواده‌ای استوار وارد شوند.»",
+        heroCaption: "تز راهبردی تیم ۱ برنامه بین‌المللی «زن رهبر. بریکس» برای دفاع نهایی در کارگاه مدیریت سنژ (فوریه ۲۰۲۷)",
+        btnOpenLoi: "مشاهده الگوی تفاهم‌نامه همکاری دانشگاهی (LOI)",
+        btnOpenPitch: "فرمول و ۵ بُعد رهبری زنان (خلاصه اجرایی)",
+        btnAtlas: "اطلس تعاملی کشورهای بریکس‌پلاس (۷ زبان)",
+        m1Val: "۱۹۲۷ ← ۲۰۲۷",
+        m1Lbl: "صدمین سالگرد کتاب «تحرک اجتماعی» پیتیریم سوروکین؛ شالوده علمی پروژه",
+        m2Val: "تا ۷۰٪",
+        m2Lbl: "از وظایف اداری، تحلیلی و ترجمه سطح پایه تا سال ۲۰۳۵ به عامل‌های هوش مصنوعی واگذار می‌شود",
+        m3Val: "۷۲ ساعت / ۸ هفته",
+        m3Lbl: "مدل «دو کلیده»: گواهی رسمی آموزش عالی تکمیلی + گواهینامه مشترک کنسرسیوم دانشگاه‌های بریکس‌پلاس",
+        m4Val: "RU · EN · FA",
+        m4Lbl: "دستیار هوشمند چندزبانه «لوسی» هم‌اکنون به زبان‌های فارسی، روسی و انگلیسی فعال است",
+        s1Title: "۱. پل راهبردی: ۱۹۲۷ ← ۲۰۲۷ ← ۲۰۳۵",
+        s1Lead: "موج‌های پیشین اتوماسیون کار فیزیکی کارخانه‌ها را جایگزین کرد، اما بخش اداری رشد یافت و میلیون‌ها زن تحصیل‌کرده را بالا برد. موج هوش مصنوعی خودمختار در سال‌های ۲۰۲۷ تا ۲۰۳۵ پله‌های آغازین خودِ نردبان اداری را برمی‌دارد.",
+        svgC1Head: "۱۹۲۷ · نردبان سنتی",
+        svgC1Top: "طبقه ۴: مدیریت (پس از ۱۲ سال)",
+        svgC1Mid1: "طبقات ۲–۳: کارشناس پایه",
+        svgC1Mid2: "۵ تا ۷ سال کار روتین اداری بی‌وقفه",
+        svgC1Bot: "طبقه ۱: مدرک دانشگاهی پایه",
+        svgC2Head: "۲۰۲۷–۲۰۳۵ · حذف پله‌های پایه",
+        svgC2Top: "طبقه ۴: راهبرد و حکمرانی",
+        svgC2Gap1: "✕ شکاف طبقات آغازین",
+        svgC2Gap2: "واگذاری تا ۷۰٪ کار روتین به هوش مصنوعی",
+        svgC2Bot: "طبقه ۱: مدرک هست، ورودی بسته است",
+        svgC3Head: "BRICS WOMEN FUTURE · ۲۰۲۷",
+        svgC3Top1: "راهبر هوش مصنوعی · پژوهشگر · کارآفرین",
+        svgC3Top2: "گواهینامه کنسرسیوم دانشگاه‌های بریکس+",
+        svgC3Mid1: "مسیر صعود پیش‌دستانه (۸ هفته)",
+        svgC3Mid2: "هوش مصنوعی + دفاع پروژه واقعی + بازار بریکس+",
+        svgC3Bot: "پشتیبان: خانواده + اقتصاد مراقبت",
+        era1Title: "چرخه صدساله الگوی سوروکین",
+        era1Body: "آسانسور صنعتی قرن بیستم نیازمند ۵ سال دانشگاه و ۱۰ سال خدمت پیوسته از رده‌های پایین بود. زنان بریکس‌پلاس مرحله دانشگاه را فتح کرده‌اند، اما به دلیل کهنگی سریع مهارت‌ها (۲ تا ۳ سال) و وقفه‌های مادری در میانه مسیر متوقف می‌شوند.",
+        era2Title: "پدیده «حذف پله‌های نخستین» تا ۲۰۳۵",
+        era2Body: "عامل‌های هوش مصنوعی حسابداری مقدماتی، قراردادهای تیپ، ترجمه، گزارش‌نویسی و تحلیل پایه را بر عهده می‌گیرند. میدان کارآموزی که فارغ‌التحصیلان را به مدیر تبدیل می‌کرد از میان می‌رود و شکافی سه‌طبقه ایجاد می‌شود.",
+        era3Title: "مسیر پیش‌دستانه BRICS WOMEN FUTURE",
+        era3Body: "برنامه ما ظرف ۸ هفته زنان دارای تحصیلات یا مهارت پایه را مستقیماً به جایگاه «فراتر از الگوریتم» منتقل می‌کند: مدیریت تیمی از عامل‌های هوش مصنوعی، دفاع از پروژه واقعی در برابر دانشگاه‌های تراز اول و ورود به زنجیره صادراتی بریکس‌پلاس.",
+        s2Title: "۲. سازوکار آسانسور اجتماعی نسل جدید (بر پایه نظریه سوروکین)",
+        s2Lead: "در جامعه‌شناسی سوروکین، آسانسور اجتماعی زمانی کارآمد است که ورودی در دسترس، «غربال» سنجش واقعی و جایگاه رسمی معتبر در خروجی را هم‌زمان فراهم کند.",
+        t4Badge: "طبقه بالایی و «غربال شایستگی سوروکین»",
+        t4Title: "دفاع از پروژه عملی در برابر هیئت داوران دانشگاهی بین‌المللی",
+        t4Body: "گواهینامه صرفاً در ازای ارائه و دفاع از یک خروجی واقعی (کسب‌وکار بسته‌بندی‌شده، سامانه هوش مصنوعی، طرح پژوهشی یا صادراتی) صادر می‌شود تا اعتبار علمی مهر دانشگاه‌های همکار کاملاً حفظ شود.",
+        t3Badge: "سه کانال به‌هم‌پیوسته صعود عمودی و فراملی",
+        t3Title: "سه مسیر مکمل تحرک اجتماعی",
+        ch1Title: "کانال ۱. خُرده‌مهارت‌های کاربردی",
+        ch1Body: "ماژول‌های فشرده ۶ تا ۸ هفته‌ای بر فراز تحصیلات دانشگاهی، مهارتی یا تجربه حرفه‌ای اثبات‌شده.",
+        ch2Title: "کانال ۲. کارآفرینی خرد شبکه‌ای",
+        ch2Body: "گذار از خوداشتغالیِ معیشتیِ منفرد به کسب‌وکارهای خرد شبکه‌ای، تعاونی‌ها و رهبری پروژه‌های محلی.",
+        ch3Title: "کانال ۳. کریدور بریکس‌پلاس",
+        ch3Body: "اتصال مستقیم به شبکه‌های پژوهشی دانشگاهی و زنجیره‌های ارزش صادراتی بریکس‌پلاس بدون نیاز به مهاجرت.",
+        t2Badge: "موتور پیشران سامانه",
+        t2Title: "هوش مصنوعی کاربردی و دستیار چندزبانه لوسی (Lucy · BRICS AI)",
+        t2Body: "زمان یادگیری را فشرده می‌سازد، مانع زبانی میان فارسی، روسی، انگلیسی و سایر زبان‌های بریکس‌پلاس را برمی‌دارد و با رعایت قوانین ملی حفاظت از داده‌ها توان یک شرکت بزرگ را به تیم‌های کوچک می‌دهد.",
+        t1Badge: "شالوده و نقطه ورود",
+        t1Title: "خانواده + زیرساخت اقتصاد مراقبت (Care Economy) + تیم + روایت‌های الهام‌بخش",
+        t1Body: "روایت‌های واقعی زنان پیشرو بریکس‌پلاس تردید ورود را می‌شکند و خدمات هوشمند مراقبت بار مضاعف خانگی را کاهش می‌دهد تا خانواده به پشتوانه اصلی رشد تبدیل شود.",
+        s3Title: "۳. شش آسانسور اجتماعی زنان در افق ۲۰۳۵",
+        s3Lead: "معماری پروژه هر شش کانال صعودی را که تا سال ۲۰۳۵ اقتصاد کشورهای بریکس‌پلاس را شکل می‌دهند، یکپارچه می‌سازد.",
+        e1Title: "بنگاه هوش مصنوعی تک‌بنیان‌گذار",
+        e1Body: "یک زن متخصص با هدایت ۲۰ تا ۵۰ عامل هوش مصنوعی در حوزه‌های کدنویسی، مالی، ترجمه و تحلیل، کسب‌وکاری مقیاس‌پذیر را بدون وابستگی به سرمایه‌گذاران سنتی راهبری می‌کند.",
+        e2Title: "کیف پول دیجیتال زنده مهارت‌ها",
+        e2Body: "زنجیره گواهینامه‌های معتبر دانشگاه‌های بریکس‌پلاس و کارنامه پروژه‌های واقعی «جریمه مادری» را حذف می‌کند و بازگشت به بازار کار را به ۸ هفته می‌رساند.",
+        e3Title: "صنعت فناوری مراقبت و طول عمر سالم",
+        e3Body: "رشد کودک، مدیریت خانواده و سالمندی پویا از کار خانگی بی‌مزد به صنعتی فناورانه با راهبری زنان کارآفرین تبدیل می‌شود.",
+        e4Title: "اصناف دیجیتال فراملی بدون مهاجرت",
+        e4Body: "ترجمه هم‌زمان هوشمند و درگاه‌های مشترک، کسب‌وکارهای خرد و آزمایشگاه‌های زنان را به بازار بیش از ۱۰ کشور بریکس‌پلاس متصل می‌کند.",
+        e5Title: "حکمرانی انسانی فراتر از الگوریتم",
+        e5Body: "با ارزان شدن تحلیل ماشینی، دیپلماسی میان‌فرهنگی، میانجی‌گری، نظارت اخلاقی بر هوش مصنوعی و اعتمادسازی انسانی به ارزشمندترین سرمایه مدیریتی بدل می‌شود.",
+        e6Title: "خانواده چندنسلی به مثابه تیم راهبردی",
+        e6Body: "با فعالیت هم‌زمان سه نسل، زنان در فرهنگ بریکس‌پلاس معماران اصلی مسیرهای آموزشی، سلامت و کارآفرینی خانواده خود هستند.",
+        s4Title: "۴. فرمول و ۵ بُعد رهبری زنان در BRICS WOMEN FUTURE",
+        s4Lead: "تفاوت بنیادین الگوی رهبری زنان بریکس‌پلاس با کلیشه قرن بیستم مبتنی بر فرسودگی شغلی و تقابل با خانواده.",
+        leadFormula: "رهبری زنان در BRICS WOMEN FUTURE توانایی زن برای آفرینش و راهبری کسب‌وکار، پژوهش یا طرح اجتماعی خویش با تکیه بر هوش مصنوعی، آموزش مستمر معتبر و هم‌افزایی بین‌المللی است؛ به‌گونه‌ای که رشد او خانواده را استوارتر سازد و آسانسور اجتماعی را به روی دیگران بگشاید.",
+        leadCaption: "تعریف رسمی رهبری زنان در شناسنامه پروژه تیم ۱",
+        f1Title: "رهبری راهبردگر و هماهنگ‌کننده هوش مصنوعی",
+        f1Body: "به‌جای فرسودگی شبانه‌روزی، زن رهبر کارهای تکراری را به عامل‌های هوش مصنوعی می‌سپارد و بار خانگی را با خدمات اقتصاد مراقبت مدیریت می‌کند تا بر راهبرد، دانش و انسان‌ها تمرکز کند.",
+        f2Title: "رهبریِ آفرینش واقعی، نه عنوان اداری",
+        f2Body: "بر اساس دیدگاه سوروکین، جایگاه اصیل از خروجیِ آزمون‌پس‌داده برمی‌خیزد؛ از یک کسب‌وکار خرد محلی یا آزمایشگاه دانشگاهی تا یک شرکت فراملی.",
+        f3Title: "رهبری یکپارچه: «همراه با خانواده، نه به بهای خانواده»",
+        f3Body: "رمز ارزشی مشترک کشورهای بریکس‌پلاس: زن معمار مسیر آموزشی فرزندان، حامی بزرگان و نگهبان ریشه‌های فرهنگی است. خانواده منبع انرژی اوست و رشد او امنیت و افق خانواده را گسترش می‌دهد.",
+        f4Title: "رهبریِ پیونددهنده و دیپلماسی اعتماد",
+        f4Body: "در جهان چندزبانه بریکس‌پلاس، ائتلاف افقی «برابر با برابر»، هوش هیجانی و پیوند دادن دانشگاه‌ها و کسب‌وکارهای کشورها سرمایه‌ای است که هیچ ماشینی جایگزین آن نمی‌شود.",
+        f5Title: "رهبری «آسانسور بازگردانده‌شده»",
+        f5Body: "پس از صعود، آسانسور را برای نفر بعدی پایین بفرست. از رهگذر روایت‌های واقعی، منتورینگ و اتصال کسب‌وکارهای خرد زنان به زنجیره‌های مشترک، هر رهبر مسیر صعود ده‌ها زن دیگر را هموار می‌کند.",
+        s5Title: "۵. مدل «دو کلیده»: گواهینامه کنسرسیوم دانشگاه‌های تراز اول بریکس‌پلاس",
+        s5Lead: "راه‌اندازی گواهینامه معتبر بین‌المللی ظرف ۲ تا ۳ ماه بدون بروکراسی چندساله: دوره رسمی آموزش عالی تکمیلی (۷۲ ساعت / ۸ هفته) هم‌زمان با گواهینامه مشترک کنسرسیوم دانشگاهی.",
+        k1Badge: "کلید ۱ · گواهی رسمی دولتی (روسیه و اوراسیا)",
+        k1Title: "گواهینامه رسمی ارتقای مهارت (۷۲ ساعت آموزشی)",
+        k1Body: "صادرشده توسط دانشگاه معین دارای مجوز رسمی در روسیه با ثبت در سامانه دولتی که ظرف ۳ تا ۵ هفته در شورای دانشگاه تصویب می‌شود.",
+        k2Badge: "کلید ۲ · گواهینامه مشترک بین‌المللی بریکس‌پلاس",
+        k2Title: "BRICS+ Executive Micro-Credential Certificate",
+        k2Body: "گواهینامه دوزبانه دارای کد QR استعلام دیجیتال و نشان تمام دانشگاه‌های همکار. بر پایه تفاهم‌نامه (MoU)، هر دانشگاه همکار ۱ ماژول آنلاین (۴ تا ۶ ساعت) و ۱ استاد داور در جلسه دفاع نهایی ارائه می‌دهد.",
+        k3Badge: "مدل اقتصادی شفاف برای دانشگاه‌ها (برد-برد)",
+        k3Title: "تحقق شاخص‌های بین‌المللی بریکس‌پلاس بدون هزینه فناوری برای دانشگاه",
+        k3Body: "زیرساخت پلتفرم، ترجمه هوشمند و جذب فراگیران بر عهده اپراتور است. تأمین مالی ترکیبی از بورسیه‌های حمایتی و مسیر شهریه دسترس‌پذیر (۲۰۰ تا ۳۵۰ دلار؛ ۲۰ تا ۳۰٪ سهم دانشگاه گواهی‌دهنده و ۷۰ تا ۸۰٪ سهم پلتفرم و اساتید) است.",
+        certMockTitle: "BRICS+ EXECUTIVE MICRO-CREDENTIAL CERTIFICATE",
+        certMockCourse: "دوره: هوش مصنوعی کاربردی، رهبری فناورانه زنان و کارآفرینی خرد فراملی در بریکس‌پلاس · ۷۲ ساعت آموزشی (۸ هفته)",
+        certMockSieve: "✓ گذر از «غربال سوروکین»: دفاع موفق از پروژه کاربردی در برابر هیئت داوران دانشگاهی بین‌المللی",
+        certMockDual: "دو کلیده: ثبت دولتی آموزش تکمیلی + دفتر کل دیجیتال بریکس‌پلاس",
+        thMod: "ماژول‌های دوره پایلوت ۸ هفته‌ای",
+        thHours: "ساعت",
+        thOut: "خروجی عملی قابل دفاع فراگیر",
+        mRow1Col1: "۱. هوش مصنوعی کاربردی و راهبری عامل‌های هوشمند",
+        mRow1Col2: "۲۴ ساعت",
+        mRow1Col3: "استقرار چرخه کاری هوش مصنوعی متناسب با کسب‌وکار، پژوهش یا خدمت آموزشی فراگیر",
+        mRow2Col1: "۲. بسته‌بندی مهارت و کسب‌وکار خرد شبکه‌ای",
+        mRow2Col2: "۲۴ ساعت",
+        mRow2Col3: "مدل مالی و محصول مقیاس‌پذیر آماده اتصال به شبکه‌های شریک",
+        mRow3Col1: "۳. کریدور بریکس‌پلاس و دفاع نهایی («غربال سوروکین»)",
+        mRow3Col2: "۲۴ ساعت",
+        mRow3Col3: "برنامه همکاری در حداقل ۲ کشور بریکس‌پلاس و دفاع زنده پروژه در برابر هیئت اساتید",
+        p1Role: "بستر نهادی و راهبری تیم",
+        p1Title: "برنامه «زن رهبر. بریکس» · کارگاه مدیریت سنژ",
+        p1Body: "تیم ۱ BRICS WOMEN FUTURE. تسهیل‌گر رسمی تیم: یوگنی سولوماتین. هم‌تسهیل‌گر رسمی: پروفسور ایرینا پترووا، دکترای جامعه‌شناسی (دانشگاه دولتی لوباچفسکی نیژنی نووگورود).",
+        p2Role: "کنسرسیوم دانشگاهی هدف ۲۰۲۷",
+        p2Title: "دانشگاه‌های پیشرو کشورهای بریکس‌پلاس",
+        p2Body: "دانشگاه لوباچفسکی (روسیه)، بخش‌های آموزش تکمیلی دانشگاه دولتی مسکو و دانشگاه مشترک MSU-BIT شنژن (روسیه / چین)، دانشگاه ملی مهارت ایران (راهبری بخش دانشگاهی در تیم ۱: دکتر سپیده یوسف‌وند) و دانشکده‌های همکار هند، برزیل و آفریقای جنوبی.",
+        p3Role: "اپراتور فناوری و دستیار هوشمند چندزبانه",
+        p3Title: "شرکت «ژوپیتر گروپ» و آژانس آموزشی «این‌کادر»",
+        p3Body: "بنیان‌گذار: زینائیدا ژوپیتر، DBA (عضو تیم ۱). پلتفرم هوشمند مدیریت و آموزش، دستیار چندزبانه لوسی (فارسی / روسی / انگلیسی)، مسیرهای آموزشی خانواده و خدمات اقتصاد مراقبت.",
+        footerText: "BRICS WOMEN FUTURE · تیم ۱ · صدمین سالگرد نظریه تحرک اجتماعی سوروکین (۱۹۲۷–۲۰۲۷) و افق ۲۰۳۵",
+        btnCopy: "کپی متن",
+        btnClose: "بستن",
+        copiedMsg: "در حافظه کپی شد ✓",
+        loiModalTitle: "الگوی نامه اعلام علاقه‌مندی دانشگاهی (LOI)",
+        pitchModalTitle: "فرمول و ۵ بُعد رهبری زنان در BRICS WOMEN FUTURE",
+        loiText: `روی سربرگ رسمی دانشگاه / دانشکده / پژوهشکده
+شماره: ______ | تاریخ: ____________ ۲۰۲۷
+
+به هیئت راهبری پروژه بین‌المللی BRICS WOMEN FUTURE
+(تیم ۱ برنامه بین‌المللی «زن رهبر. بریکس»، کارگاه مدیریت سنژ)
+
+نامه اعلام علاقه‌مندی (LETTER OF INTENT)
+مشارکت علمی در کنسرسیوم دوره پایلوت گواهینامه BRICS+ Executive Micro-Credential
+
+بدین‌وسیله [نام کامل دانشگاه / دانشکده، کشور] علاقه‌مندی خود را جهت پیوستن به کنسرسیوم علمی دوره آنلاین ۷۲ ساعته «هوش مصنوعی کاربردی، رهبری فناورانه زنان و کارآفرینی خرد فراملی در بریکس‌پلاس» که به مناسبت صدمین سالگرد اثر کلاسیک پیتیریم سوروکین «تحرک اجتماعی» (۱۹۲۷–۲۰۲۷) طراحی شده است، اعلام می‌دارد.
+
+برای اجرای دوره پایلوت در سال ۲۰۲۷، این دانشگاه آماده بررسی همکاری در سه محور زیر است:
+۱. ارائه یک ماژول تخصصی آنلاین (۴ تا ۶ ساعت آموزشی) توسط یکی از اعضای هیئت علمی دانشگاه.
+۲. معرفی یک نماینده علمی جهت عضویت در هیئت داوران بین‌المللی جلسه دفاع نهایی پروژه‌های کاربردی فراگیران.
+۳. هم‌طراحی و تأیید الگوی گواهینامه مشترک BRICS+ Executive Micro-Credential Certificate برای فارغ‌التحصیلان موفق در دفاع پروژه.
+
+نماینده هماهنگی علمی از سوی این دانشگاه: [نام و نام خانوادگی، مرتبه علمی، سمت، راه‌های ارتباطی].
+
+این نامه بیانگر حمایت علمی جهت ارائه در دفاع نهایی کارگاه مدیریت سنژ در فوریه ۲۰۲۷ بوده و تا زمان امضای توافق‌نامه اجرایی جداگانه، هیچ‌گونه تعهد مالی ایجاد نمی‌کند.
+
+با احترام،
+[سمت مقام مسئول: معاون دانشگاه / رئیس دانشکده / مدیر آموزش‌های تخصصی]
+[امضا و مهر رسمی]`,
+        pitchText: `رهبری زنان در BRICS WOMEN FUTURE توانایی زن برای آفرینش و راهبری کسب‌وکار، پژوهش یا طرح اجتماعی خویش با تکیه بر هوش مصنوعی، آموزش مستمر معتبر و هم‌افزایی بین‌المللی است؛ به‌گونه‌ای که رشد او خانواده را استوارتر سازد و آسانسور اجتماعی را به روی دیگران بگشاید.
+
+۵ بُعد رهبری زنان در الگوی ما:
+۱. رهبری راهبردگر و هماهنگ‌کننده هوش مصنوعی (واگذاری کارهای تکراری به عامل‌های هوشمند و کاهش بار خانگی با خدمات اقتصاد مراقبت).
+۲. رهبریِ آفرینش واقعی و خروجی آزمون‌پس‌داده (بر پایه غربال شایستگی سوروکین، از کسب‌وکار خرد تا شرکت فراملی).
+۳. رهبری یکپارچه: «همراه با خانواده، نه به بهای خانواده» (زن به عنوان معمار مسیر رشد و آموزش خانواده).
+۴. رهبریِ پیونددهنده و دیپلماسی اعتماد (ائتلاف برابر میان دانشگاه‌ها و کسب‌وکارهای کشورهای بریکس‌پلاس).
+۵. رهبری «آسانسور بازگردانده‌شده» (گشودن مسیر صعود برای ده‌ها زن دیگر از طریق روایت‌های واقعی، منتورینگ و زنجیره‌های ارزش مشترک).`
+      }
+    };
+
+    const SVG_MAP = {
+      "svg-c1-head": "svgC1Head",
+      "svg-c1-top": "svgC1Top",
+      "svg-c1-mid1": "svgC1Mid1",
+      "svg-c1-mid2": "svgC1Mid2",
+      "svg-c1-bot": "svgC1Bot",
+      "svg-c2-head": "svgC2Head",
+      "svg-c2-top": "svgC2Top",
+      "svg-c2-gap1": "svgC2Gap1",
+      "svg-c2-gap2": "svgC2Gap2",
+      "svg-c2-bot": "svgC2Bot",
+      "svg-c3-head": "svgC3Head",
+      "svg-c3-top1": "svgC3Top1",
+      "svg-c3-top2": "svgC3Top2",
+      "svg-c3-mid1": "svgC3Mid1",
+      "svg-c3-mid2": "svgC3Mid2",
+      "svg-c3-bot": "svgC3Bot"
+    };
+
+    let currentLang = "ru";
+    let activeModalMode = "loi";
+
+    function setLanguage(lang) {
+      const dict = I18N[lang] || I18N.ru;
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = dict.dir;
+      document.title = dict.pageTitle;
+
+      for (const el of document.querySelectorAll("[data-i18n]")) {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) {
+          el.textContent = dict[key];
+        }
+      }
+
+      for (const [id, key] of Object.entries(SVG_MAP)) {
+        const node = document.getElementById(id);
+        if (node && dict[key]) {
+          node.textContent = dict[key];
+        }
+      }
+
+      for (const btn of document.querySelectorAll(".btn-lang")) {
+        btn.setAttribute("aria-pressed", String(btn.getAttribute("data-lang") === lang));
+      }
+
+      const modal = document.getElementById("doc-modal");
+      if (modal && modal.open) {
+        populateModal(activeModalMode);
+      }
+    }
+
+    function populateModal(mode) {
+      activeModalMode = mode;
+      const dict = I18N[currentLang] || I18N.ru;
+      const titleEl = document.getElementById("modal-title");
+      const contentEl = document.getElementById("modal-content");
+      const toastEl = document.getElementById("copy-toast");
+      toastEl.textContent = "";
+      if (mode === "pitch") {
+        titleEl.textContent = dict.pitchModalTitle;
+        contentEl.textContent = dict.pitchText;
+      } else {
+        titleEl.textContent = dict.loiModalTitle;
+        contentEl.textContent = dict.loiText;
+      }
+    }
+
+    for (const btn of document.querySelectorAll(".btn-lang")) {
+      btn.addEventListener("click", () => setLanguage(btn.getAttribute("data-lang")));
+    }
+
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+      const html = document.documentElement;
+      html.setAttribute("data-theme", html.getAttribute("data-theme") === "dark" ? "light" : "dark");
+    });
+
+    const modal = document.getElementById("doc-modal");
+    document.getElementById("open-loi-btn").addEventListener("click", () => {
+      populateModal("loi");
+      modal.showModal();
+    });
+
+    document.getElementById("open-pitch-btn").addEventListener("click", () => {
+      populateModal("pitch");
+      modal.showModal();
+    });
+
+    document.getElementById("copy-modal-btn").addEventListener("click", async () => {
+      const text = document.getElementById("modal-content").textContent;
+      const dict = I18N[currentLang] || I18N.ru;
+      try {
+        await navigator.clipboard.writeText(text);
+        document.getElementById("copy-toast").textContent = dict.copiedMsg;
+      } catch {
+        document.getElementById("copy-toast").textContent = "Ctrl+C / Cmd+C";
+      }
+    });
+  </script>
+</body>
+</html>
