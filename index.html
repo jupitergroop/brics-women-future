@@ -1,45 +1,53 @@
 <!DOCTYPE html>
-<html lang="ru" dir="ltr" data-theme="dark">
+<html lang="ru" dir="ltr" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>BRICS+ SOCIAL MOBILITY 2035 · 5 новых шахт социальных лифтов (1927–2027–2035)</title>
+  <title>BRICS WOMEN FUTURE · 3D-Архитектура 5 новых шахт социальных лифтов (1927–2027–2035)</title>
   <style>
     :root {
-      --bg: #070b14;
-      --bg-grad: radial-gradient(1200px 620px at 22% 6%, #11213d 0%, #070b14 64%);
-      --panel: rgba(15, 23, 42, 0.88);
-      --panel-solid: #0f172a;
-      --panel-elev: #16213a;
-      --fg: #f8fafc;
-      --muted: #94a3b8;
-      --line: rgba(148, 163, 184, 0.2);
-      --line-strong: rgba(229, 169, 60, 0.48);
-      --gold: #e5a93c;
-      --gold-soft: rgba(229, 169, 60, 0.14);
-      --emerald: #10b981;
-      --emerald-soft: rgba(16, 185, 129, 0.14);
-      --crimson: #f43f5e;
-      --shadow: 0 22px 55px rgba(0, 0, 0, 0.52);
-    }
-
-    html[data-theme="light"] {
-      --bg: #f3f5f9;
-      --bg-grad: radial-gradient(1200px 620px at 22% 4%, #e3eaf5 0%, #f3f5f9 65%);
+      --bg: #f6f4ef;
+      --bg-grad: radial-gradient(1300px 680px at 20% 0%, #ffffff 0%, #f4f1ea 58%, #eae6dc 100%);
       --panel: rgba(255, 255, 255, 0.94);
       --panel-solid: #ffffff;
-      --panel-elev: #edf1f7;
-      --fg: #0b1324;
-      --muted: #475569;
-      --line: rgba(15, 23, 42, 0.13);
-      --line-strong: rgba(180, 114, 14, 0.45);
-      --gold: #b4690e;
-      --gold-soft: rgba(180, 105, 14, 0.1);
-      --emerald: #0d9488;
-      --emerald-soft: rgba(13, 148, 136, 0.1);
-      --crimson: #e11d48;
-      --shadow: 0 18px 42px rgba(15, 23, 42, 0.08);
+      --panel-elev: #f5f2eb;
+      --panel-tint: #eef6f4;
+      --fg: #142033;
+      --muted: #526075;
+      --line: rgba(20, 32, 51, 0.12);
+      --line-strong: rgba(180, 120, 24, 0.42);
+      --gold: #a96d12;
+      --gold-bright: #d4942a;
+      --gold-soft: rgba(212, 148, 42, 0.13);
+      --emerald: #0d7a68;
+      --emerald-soft: rgba(13, 122, 104, 0.11);
+      --crimson: #c81e45;
+      --crimson-soft: rgba(200, 30, 69, 0.09);
+      --royal: #1d4ed8;
+      --shadow: 0 16px 40px rgba(20, 32, 51, 0.07);
+    }
+
+    html[data-theme="dark"] {
+      --bg: #0c1322;
+      --bg-grad: radial-gradient(1300px 680px at 20% 0%, #172847 0%, #0c1322 65%);
+      --panel: rgba(19, 29, 49, 0.92);
+      --panel-solid: #131d31;
+      --panel-elev: #1b2944;
+      --panel-tint: #132a2c;
+      --fg: #f8fafc;
+      --muted: #9eb0c7;
+      --line: rgba(148, 163, 184, 0.22);
+      --line-strong: rgba(235, 179, 76, 0.5);
+      --gold: #ebb34c;
+      --gold-bright: #f5c463;
+      --gold-soft: rgba(235, 179, 76, 0.15);
+      --emerald: #2dd4bf;
+      --emerald-soft: rgba(45, 212, 191, 0.13);
+      --crimson: #fb7185;
+      --crimson-soft: rgba(251, 113, 133, 0.14);
+      --royal: #60a5fa;
+      --shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
     }
 
     *, *::before, *::after {
@@ -56,35 +64,36 @@
       background-image: var(--bg-grad);
       color: var(--fg);
       font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Arabic", sans-serif;
-      line-height: 1.55;
+      line-height: 1.56;
       -webkit-font-smoothing: antialiased;
     }
 
+    /* Subtle architectural drafting grid */
     body::before {
       content: "";
       position: fixed;
       inset: 0;
       pointer-events: none;
       background-image:
-        linear-gradient(to right, rgba(148, 163, 184, 0.035) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(148, 163, 184, 0.035) 1px, transparent 1px);
-      background-size: 56px 56px;
+        linear-gradient(to right, rgba(20, 32, 51, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(20, 32, 51, 0.03) 1px, transparent 1px);
+      background-size: 48px 48px;
       z-index: 0;
     }
 
     .page {
       position: relative;
       z-index: 1;
-      max-inline-size: 1380px;
+      max-inline-size: 1400px;
       margin-inline: auto;
       padding-block: 16px 72px;
-      padding-inline: clamp(14px, 2.5vw, 32px);
+      padding-inline: clamp(14px, 2.4vw, 32px);
       display: flex;
       flex-direction: column;
-      gap: 34px;
+      gap: 32px;
     }
 
-    /* Header Bar */
+    /* Top Bar */
     .header-bar {
       display: flex;
       flex-wrap: nowrap;
@@ -98,11 +107,11 @@
       border-radius: 16px;
       box-shadow: var(--shadow);
       position: sticky;
-      inset-block-start: 12px;
+      inset-block-start: 10px;
       z-index: 40;
     }
 
-    @media (max-width: 1080px) {
+    @media (max-width: 1100px) {
       .header-bar {
         flex-wrap: wrap;
       }
@@ -111,30 +120,31 @@
     .logo-lockup {
       display: flex;
       align-items: center;
-      gap: 11px;
+      gap: 12px;
     }
 
     .logo-cube {
-      inline-size: 38px;
-      block-size: 38px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, #e5a93c 0%, #0d9488 100%);
-      color: #070b14;
+      inline-size: 40px;
+      block-size: 40px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #d4942a 0%, #0d7a68 100%);
+      color: #ffffff;
       font-weight: 900;
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       display: grid;
       place-content: center;
+      box-shadow: 0 6px 16px rgba(169, 109, 18, 0.25);
       flex: none;
     }
 
     .logo-title {
       font-weight: 800;
-      font-size: 0.95rem;
-      letter-spacing: 0.04em;
+      font-size: 0.96rem;
+      letter-spacing: 0.03em;
     }
 
     .logo-sub {
-      font-size: 0.74rem;
+      font-size: 0.75rem;
       color: var(--muted);
       display: block;
     }
@@ -149,11 +159,11 @@
     .top-nav a {
       color: var(--muted);
       text-decoration: none;
-      font-size: 0.81rem;
+      font-size: 0.82rem;
       font-weight: 600;
-      padding: 6px 10px;
-      border-radius: 8px;
-      transition: color 0.18s, background 0.18s;
+      padding: 6px 11px;
+      border-radius: 9px;
+      transition: color 0.16s, background 0.16s;
     }
 
     .top-nav a:hover {
@@ -217,85 +227,93 @@
       padding: 6px 11px;
       font-size: 0.82rem;
       font-weight: 700;
+      white-space: nowrap;
     }
 
     /* Masthead */
     .masthead {
       display: grid;
-      grid-template-columns: 1.3fr 1fr;
+      grid-template-columns: 1.28fr 1fr;
       gap: 24px;
-      align-items: end;
-      border-block-end: 1px solid var(--line);
-      padding-block-end: 22px;
+      align-items: center;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: clamp(20px, 2.6vw, 30px);
+      box-shadow: var(--shadow);
     }
 
     .kicker {
       display: inline-block;
       font-size: 0.74rem;
       font-weight: 800;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.11em;
       text-transform: uppercase;
-      color: var(--gold);
-      margin-block-end: 8px;
+      color: var(--emerald);
+      background: var(--emerald-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-block-end: 10px;
     }
 
     h1 {
       margin: 0;
-      font-size: clamp(1.6rem, 1.15rem + 1.9vw, 2.55rem);
-      line-height: 1.14;
-      letter-spacing: -0.025em;
+      font-size: clamp(1.55rem, 1.15rem + 1.8vw, 2.4rem);
+      line-height: 1.16;
+      letter-spacing: -0.02em;
       font-weight: 800;
     }
 
     .quote-card {
       margin: 0;
-      padding: 16px 20px;
-      background: var(--panel);
+      padding: 18px 20px;
+      background: var(--panel-elev);
       border: 1px solid var(--line-strong);
-      border-inline-start: 4px solid var(--gold);
+      border-inline-start: 4px solid var(--gold-bright);
       border-radius: 14px;
     }
 
     .quote-card blockquote {
       margin: 0;
-      font-size: 0.89rem;
-      line-height: 1.54;
+      font-size: 0.9rem;
+      line-height: 1.56;
       color: var(--fg);
+      font-weight: 500;
     }
 
     .quote-card figcaption {
       margin-block-start: 8px;
-      font-size: 0.75rem;
+      font-size: 0.76rem;
       color: var(--gold);
       font-weight: 700;
     }
 
-    /* === ZONE 1: 3D BUILDING WITH 5 ELEVATOR SHAFTS === */
+    /* === ZONE 1: SUNLIT HIGH-DETAIL 3D ARCHITECTURAL PAVILION === */
     .studio-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1.68fr) minmax(330px, 0.92fr);
+      grid-template-columns: minmax(0, 1.65fr) minmax(350px, 0.95fr);
       gap: 20px;
       align-items: stretch;
     }
 
     .viewport-wrap {
       position: relative;
-      min-block-size: 590px;
-      border-radius: 20px;
-      border: 1px solid var(--line);
-      background: radial-gradient(circle at 52% 40%, #16284a 0%, #060a12 86%);
+      min-block-size: 630px;
+      border-radius: 22px;
+      border: 1px solid var(--line-strong);
+      background: linear-gradient(180deg, #dbeafe 0%, #eff6ff 38%, #f7f4ec 75%, #ebe5d8 100%);
       overflow: clip;
       box-shadow: var(--shadow);
     }
 
-    html[data-theme="light"] .viewport-wrap {
-      background: radial-gradient(circle at 52% 40%, #1b3159 0%, #09101f 90%);
+    html[data-theme="dark"] .viewport-wrap {
+      background: linear-gradient(180deg, #1d3357 0%, #162642 48%, #101a2e 100%);
     }
 
     #webgl-canvas {
       inline-size: 100%;
       block-size: 100%;
-      min-block-size: 590px;
+      min-block-size: 630px;
       display: block;
       cursor: grab;
       touch-action: none;
@@ -305,7 +323,7 @@
       cursor: grabbing;
     }
 
-    /* Top Selector Bar over 3D Building */
+    /* Camera Bar */
     .camera-bar {
       position: absolute;
       inset-block-start: 14px;
@@ -322,29 +340,30 @@
       font: inherit;
       font-size: 0.76rem;
       font-weight: 700;
-      padding: 7px 11px;
-      border-radius: 9px;
-      background: rgba(9, 14, 26, 0.82);
+      padding: 7px 12px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.88);
       backdrop-filter: blur(10px);
-      color: #cbd5e1;
-      border: 1px solid rgba(148, 163, 184, 0.28);
+      color: #1e293b;
+      border: 1px solid rgba(20, 32, 51, 0.16);
+      box-shadow: 0 4px 12px rgba(20, 32, 51, 0.08);
       cursor: pointer;
       transition: all 0.16s ease;
     }
 
     .cam-btn:hover {
-      color: #ffffff;
-      border-color: #e5a93c;
+      border-color: #a96d12;
+      background: #ffffff;
     }
 
     .cam-btn[aria-pressed="true"] {
-      background: rgba(229, 169, 60, 0.24);
+      background: #142033;
       color: #fde68a;
-      border-color: #e5a93c;
-      box-shadow: 0 0 16px rgba(229, 169, 60, 0.28);
+      border-color: #d4942a;
+      box-shadow: 0 6px 16px rgba(20, 32, 51, 0.22);
     }
 
-    /* Spatial 3D Labels */
+    /* Spatial 3D Labels (Crisp Architectural Callouts) */
     .pins-layer {
       position: absolute;
       inset: 0;
@@ -358,61 +377,74 @@
       transform: translate(-50%, -50%);
       pointer-events: auto;
       cursor: pointer;
-      padding: 4px 9px;
-      border-radius: 7px;
-      background: rgba(7, 11, 22, 0.86);
-      border: 1px solid rgba(56, 189, 248, 0.55);
-      color: #f8fafc;
-      font-size: 0.71rem;
-      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.93);
+      border: 1.5px solid rgba(13, 122, 104, 0.55);
+      color: #142033;
+      font-size: 0.72rem;
+      font-weight: 800;
       white-space: nowrap;
       backdrop-filter: blur(6px);
-      box-shadow: 0 5px 14px rgba(0, 0, 0, 0.48);
+      box-shadow: 0 6px 16px rgba(20, 32, 51, 0.14);
       transition: all 0.15s ease;
     }
 
     .pin-3d.pin-danger {
-      border-color: rgba(244, 63, 94, 0.8);
-      color: #fecdd3;
+      border-color: #c81e45;
+      color: #9f1239;
+      background: rgba(255, 241, 242, 0.95);
     }
 
     .pin-3d.pin-gold {
-      border-color: rgba(229, 169, 60, 0.82);
-      color: #fde68a;
-    }
-
-    .pin-3d.pin-emerald {
-      border-color: rgba(16, 185, 129, 0.8);
-      color: #a7f3d0;
+      border-color: #b4690e;
+      color: #78350f;
+      background: rgba(254, 249, 235, 0.96);
     }
 
     .pin-3d:hover,
     .pin-3d.active {
-      background: #e5a93c;
-      color: #070b14;
-      border-color: #fef08a;
-      z-index: 9;
+      background: #142033;
+      color: #fde68a;
+      border-color: #d4942a;
+      z-index: 12;
     }
 
-    .viewport-hint {
+    .viewport-footer {
       position: absolute;
       inset-block-end: 12px;
-      inset-inline: 16px;
+      inset-inline: 14px;
       display: flex;
+      flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 10px;
-      font-size: 0.74rem;
-      color: rgba(203, 213, 225, 0.84);
-      pointer-events: none;
+      gap: 8px;
       z-index: 10;
+      pointer-events: none;
     }
 
-    /* Right Inspector */
+    .hint-pill {
+      background: rgba(255, 255, 255, 0.88);
+      color: #1e293b;
+      border: 1px solid rgba(20, 32, 51, 0.14);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      backdrop-filter: blur(8px);
+    }
+
+    .zoom-group {
+      display: flex;
+      gap: 6px;
+      pointer-events: auto;
+    }
+
+    /* Right Detailed Passport Inspector */
     .inspector {
       background: var(--panel);
       border: 1px solid var(--line);
-      border-radius: 20px;
+      border-radius: 22px;
       padding: 24px;
       box-shadow: var(--shadow);
       display: flex;
@@ -426,7 +458,7 @@
       font-size: 0.71rem;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.09em;
       padding: 4px 10px;
       border-radius: 6px;
       background: var(--gold-soft);
@@ -435,22 +467,28 @@
     }
 
     .insp-title {
-      margin: 0 0 8px;
+      margin: 0 0 6px;
       font-size: 1.28rem;
       line-height: 1.24;
+    }
+
+    .insp-example {
+      font-size: 0.81rem;
+      color: var(--emerald);
+      font-weight: 700;
+      margin-block: 0 10px;
     }
 
     .insp-route {
       display: grid;
       grid-template-columns: 1fr;
       gap: 9px;
-      margin-block: 12px;
     }
 
     .route-step {
       background: var(--panel-elev);
       border: 1px solid var(--line);
-      border-radius: 11px;
+      border-radius: 12px;
       padding: 10px 13px;
     }
 
@@ -461,7 +499,12 @@
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--emerald);
-      margin-block-end: 2px;
+      margin-block-end: 3px;
+    }
+
+    .route-step.gold {
+      background: var(--gold-soft);
+      border-color: var(--line-strong);
     }
 
     .route-step.gold small {
@@ -472,7 +515,7 @@
       margin: 0;
       font-size: 0.84rem;
       color: var(--fg);
-      line-height: 1.45;
+      line-height: 1.46;
     }
 
     .node-pills {
@@ -485,7 +528,7 @@
 
     .node-pill {
       font: inherit;
-      font-size: 0.73rem;
+      font-size: 0.72rem;
       font-weight: 700;
       padding: 5px 9px;
       border-radius: 7px;
@@ -497,16 +540,16 @@
 
     .node-pill[aria-pressed="true"] {
       color: var(--fg);
-      border-color: var(--gold);
+      border-color: var(--gold-bright);
       background: var(--gold-soft);
     }
 
-    /* === STRUCTURED SECTIONS === */
+    /* === STRUCTURED DETAILED SECTIONS === */
     .section-block {
       background: var(--panel);
       border: 1px solid var(--line);
       border-radius: 22px;
-      padding: clamp(22px, 3vw, 34px);
+      padding: clamp(22px, 3vw, 36px);
       box-shadow: var(--shadow);
     }
 
@@ -524,7 +567,7 @@
     .section-num {
       font-size: 0.73rem;
       font-weight: 800;
-      letter-spacing: 0.13em;
+      letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--gold);
       display: block;
@@ -533,40 +576,158 @@
 
     h2 {
       margin: 0;
-      font-size: clamp(1.3rem, 1.05rem + 1vw, 1.8rem);
+      font-size: clamp(1.3rem, 1.05rem + 1vw, 1.82rem);
       line-height: 1.2;
     }
 
-    .foundation-banner {
-      background: linear-gradient(135deg, var(--emerald-soft), var(--gold-soft));
-      border: 1px solid var(--line-strong);
-      border-radius: 15px;
-      padding: 18px 22px;
-      margin-block-end: 20px;
+    /* Detailed Foundation 3-Column Strip */
+    .foundation-card {
+      background: var(--panel-tint);
+      border: 1.5px solid rgba(13, 122, 104, 0.3);
+      border-radius: 18px;
+      padding: 20px 24px;
+      margin-block-end: 24px;
+    }
+
+    .foundation-top {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      align-items: center;
-      gap: 12px;
+      align-items: baseline;
+      gap: 10px;
+      margin-block-end: 14px;
     }
 
-    .foundation-banner strong {
-      font-size: 1.06rem;
+    .foundation-top h3 {
+      margin: 0;
+      font-size: 1.14rem;
+      color: var(--emerald);
+    }
+
+    .foundation-3col {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .found-item {
+      background: var(--panel-solid);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 13px 15px;
+    }
+
+    .found-item strong {
+      display: block;
+      font-size: 0.85rem;
+      margin-block-end: 4px;
+      color: var(--fg);
+    }
+
+    .found-item p {
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Detailed 5 Shafts Engineering Passports */
+    .shafts-detailed-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 14px;
+      perspective: 1100px;
+    }
+
+    @media (max-width: 1220px) {
+      .shafts-detailed-grid {
+        grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+      }
+    }
+
+    @media (max-width: 960px) {
+      .masthead,
+      .studio-grid,
+      .foundation-3col {
+        grid-template-columns: 1fr;
+      }
+      .top-nav {
+        display: none;
+      }
+    }
+
+    .shaft-passport {
+      background: var(--panel-solid);
+      border: 1px solid var(--line);
+      border-block-start: 4px solid var(--emerald);
+      border-radius: 16px;
+      padding: 18px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      cursor: pointer;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .shaft-passport:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold-bright);
+      box-shadow: 0 16px 32px rgba(20, 32, 51, 0.11);
+    }
+
+    .sh-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.73rem;
+      font-weight: 900;
+      letter-spacing: 0.1em;
+      color: var(--emerald);
+    }
+
+    .shaft-passport h3 {
+      margin: 0;
+      font-size: 1.02rem;
+      line-height: 1.28;
+    }
+
+    .sh-specs {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      border-block-start: 1px solid var(--line);
+      padding-block-start: 10px;
+      font-size: 0.8rem;
+    }
+
+    .sh-spec-row b {
+      display: block;
+      font-size: 0.69rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
       color: var(--gold);
     }
 
-    .foundation-banner span {
-      font-size: 0.9rem;
-      color: var(--fg);
-      max-inline-size: 74ch;
+    .sh-spec-row span {
+      color: var(--muted);
+      line-height: 1.44;
     }
 
-    /* 5 Shafts & 5 Leadership Facets Grids */
+    /* 5 Leadership Facets */
+    .formula-banner {
+      background: linear-gradient(135deg, var(--gold-soft), var(--emerald-soft));
+      border: 1px solid var(--line-strong);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-block-end: 22px;
+      font-size: clamp(0.96rem, 0.9rem + 0.25vw, 1.08rem);
+      font-weight: 600;
+      line-height: 1.55;
+    }
+
     .pillars-5 {
       display: grid;
       grid-template-columns: repeat(5, minmax(0, 1fr));
-      gap: 13px;
-      perspective: 1100px;
+      gap: 14px;
     }
 
     @media (max-width: 1140px) {
@@ -575,80 +736,41 @@
       }
     }
 
-    @media (max-width: 960px) {
-      .masthead,
-      .studio-grid {
-        grid-template-columns: 1fr;
-      }
-      .top-nav {
-        display: none;
-      }
-    }
-
-    .pillar-3d {
+    .pillar-card {
       background: var(--panel-elev);
       border: 1px solid var(--line);
-      border-block-start: 3px solid var(--emerald);
+      border-block-start: 3px solid var(--gold-bright);
       border-radius: 14px;
       padding: 18px 16px;
-      transform-style: preserve-3d;
-      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
       display: flex;
       flex-direction: column;
-      gap: 9px;
-      cursor: pointer;
-    }
-
-    .pillar-3d.gold-top {
-      border-block-start-color: var(--gold);
-      cursor: default;
-    }
-
-    .pillar-3d:hover {
-      transform: translateY(-5px) rotateX(3.5deg);
-      border-color: var(--gold);
-      box-shadow: 0 16px 30px rgba(0, 0, 0, 0.34);
+      gap: 8px;
     }
 
     .roman {
       font-size: 0.74rem;
       font-weight: 900;
       letter-spacing: 0.12em;
-      color: var(--emerald);
-    }
-
-    .pillar-3d.gold-top .roman {
       color: var(--gold);
     }
 
-    .pillar-3d h3 {
+    .pillar-card h3 {
       margin: 0;
       font-size: 0.97rem;
       line-height: 1.28;
     }
 
-    .pillar-3d p {
+    .pillar-card p {
       margin: 0;
       font-size: 0.84rem;
       color: var(--muted);
       line-height: 1.48;
     }
 
-    .formula-banner {
-      background: linear-gradient(135deg, var(--gold-soft), var(--emerald-soft));
-      border: 1px solid var(--line-strong);
-      border-radius: 15px;
-      padding: 18px 22px;
-      margin-block-end: 20px;
-      font-size: clamp(0.95rem, 0.9rem + 0.25vw, 1.08rem);
-      font-weight: 600;
-      line-height: 1.54;
-    }
-
-    /* 3D Certificate & Spec */
+    /* Ivory & 24K Gold Embossed 3D Certificate */
     .cert-showcase {
       display: grid;
-      grid-template-columns: minmax(300px, 1fr) minmax(0, 1.25fr);
+      grid-template-columns: minmax(310px, 1fr) minmax(0, 1.25fr);
       gap: 28px;
       align-items: center;
     }
@@ -668,13 +790,15 @@
       position: relative;
       border-radius: 18px;
       padding: 24px;
-      background: linear-gradient(145deg, #162038 0%, #0b1120 55%, #231b0e 100%);
-      color: #f8fafc;
-      border: 1.5px solid #e5a93c;
+      background: linear-gradient(150deg, #fffdf7 0%, #fbf5e6 58%, #f3e6c8 100%);
+      color: #1c2434;
+      border: 2px solid #c98a22;
       transform-style: preserve-3d;
-      transform: rotateY(9deg) rotateX(4deg);
+      transform: rotateY(8deg) rotateX(3.5deg);
       transition: transform 0.18s ease-out;
-      box-shadow: -16px 22px 44px rgba(0, 0, 0, 0.52);
+      box-shadow:
+        -16px 22px 42px rgba(20, 32, 51, 0.16),
+        inset 0 0 0 1px rgba(201, 138, 34, 0.3);
     }
 
     .cert-plate::after {
@@ -683,14 +807,14 @@
       inset: 0;
       border-radius: 18px;
       pointer-events: none;
-      background: radial-gradient(420px circle at var(--glare-x, 30%) var(--glare-y, 25%), rgba(253, 230, 138, 0.18), transparent 60%);
+      background: radial-gradient(400px circle at var(--glare-x, 30%) var(--glare-y, 25%), rgba(255, 255, 255, 0.72), transparent 60%);
     }
 
     .cert-frame {
-      border: 1px solid rgba(229, 169, 60, 0.45);
+      border: 1.5px double rgba(180, 114, 14, 0.55);
       border-radius: 12px;
-      padding: 18px;
-      transform: translateZ(20px);
+      padding: 20px;
+      transform: translateZ(18px);
       display: flex;
       flex-direction: column;
       gap: 12px;
@@ -708,29 +832,29 @@
       letter-spacing: 0.05em;
       padding: 4px 8px;
       border-radius: 5px;
-      background: rgba(229, 169, 60, 0.16);
-      border: 1px solid rgba(229, 169, 60, 0.6);
-      color: #fde68a;
+      background: #fff9eb;
+      border: 1px solid #c98a22;
+      color: #8c5308;
     }
 
     .cert-h {
-      font-size: 1.12rem;
-      font-weight: 800;
-      letter-spacing: 0.04em;
-      color: #fef3c7;
+      font-size: 1.14rem;
+      font-weight: 900;
+      letter-spacing: 0.03em;
+      color: #142033;
     }
 
     .cert-sub {
-      font-size: 0.82rem;
-      color: #cbd5e1;
+      font-size: 0.83rem;
+      color: #334155;
     }
 
     .cert-verify {
       font-size: 0.79rem;
       font-weight: 700;
-      color: #6ee7b7;
-      background: rgba(16, 185, 129, 0.13);
-      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: #065f46;
+      background: #ecfdf5;
+      border: 1px solid #6ee7b7;
       padding: 8px 11px;
       border-radius: 8px;
     }
@@ -739,19 +863,35 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-block-start: 1px solid rgba(229, 169, 60, 0.28);
+      border-block-start: 1px solid rgba(180, 114, 14, 0.3);
       padding-block-start: 10px;
       font-size: 0.73rem;
-      color: #94a3b8;
+      color: #475569;
+    }
+
+    .wax-seal {
+      inline-size: 46px;
+      block-size: 46px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 32% 30%, #f5c463, #b4690e 72%, #78350f 100%);
+      color: #fffbeb;
+      font-weight: 900;
+      font-size: 0.68rem;
+      display: grid;
+      place-content: center;
+      box-shadow: 0 4px 10px rgba(120, 53, 15, 0.32);
+      border: 2px dashed rgba(255, 251, 235, 0.7);
+      flex: none;
     }
 
     .qr-box {
-      inline-size: 50px;
-      block-size: 50px;
+      inline-size: 48px;
+      block-size: 48px;
       background: #ffffff;
-      color: #0b1120;
-      padding: 5px;
-      border-radius: 7px;
+      color: #142033;
+      padding: 4px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
       flex: none;
     }
 
@@ -818,16 +958,21 @@
     }
 
     .cta-btn {
-      background: var(--gold);
-      color: #070b14;
+      background: #142033;
+      color: #fde68a;
       font-weight: 800;
       font-size: 0.83rem;
-      padding: 9px 15px;
+      padding: 10px 16px;
       border-radius: 10px;
       text-decoration: none;
       display: inline-flex;
       align-items: center;
       gap: 6px;
+    }
+
+    html[data-theme="dark"] .cta-btn {
+      background: var(--gold-bright);
+      color: #0c1322;
     }
 
     .cta-btn.ghost {
@@ -856,7 +1001,7 @@
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: var(--gold);
+      color: var(--emerald);
       margin-block-end: 3px;
     }
 
@@ -874,11 +1019,11 @@
       border: 1px solid var(--line-strong);
       border-radius: 18px;
       padding: 0;
-      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.65);
+      box-shadow: 0 28px 70px rgba(20, 32, 51, 0.25);
     }
 
     dialog::backdrop {
-      background: rgba(5, 8, 17, 0.74);
+      background: rgba(20, 32, 51, 0.45);
       backdrop-filter: blur(4px);
     }
 
@@ -934,15 +1079,15 @@
         <div class="logo-cube" aria-hidden="true">3D</div>
         <div>
           <span class="logo-title">BRICS WOMEN FUTURE · 2035</span>
-          <span class="logo-sub" data-i18n="brandSub">Команда №1 · Мастерская управления «Сенеж» · 5 новых шахт социальных лифтов для всех</span>
+          <span class="logo-sub" data-i18n="brandSub">Команда №1 · Мастерская управления «Сенеж» · Архитектурный 3D-макет 5 новых шахт лифтов</span>
         </div>
       </div>
 
       <nav class="top-nav" aria-label="Навигация">
-        <a href="#building3d" data-i18n="nav3d">3D-Здание лифтов</a>
-        <a href="#shafts5" data-i18n="navShafts">5 новых шахт</a>
+        <a href="#building3d" data-i18n="nav3d">3D-Макет здания</a>
+        <a href="#shafts5" data-i18n="navShafts">Паспорта 5 шахт</a>
         <a href="#leadership" data-i18n="navLead">5 граней лидерства</a>
-        <a href="#certificate" data-i18n="navCert">3D-Сертификат вузов</a>
+        <a href="#certificate" data-i18n="navCert">Сертификат вузов</a>
       </nav>
 
       <div class="toolbar">
@@ -951,7 +1096,7 @@
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
           <button type="button" class="lang-btn" data-lang="fa" aria-pressed="false">فارسی</button>
         </div>
-        <button type="button" class="icon-btn" id="theme-btn" aria-label="Переключить тему">◐</button>
+        <button type="button" class="icon-btn" id="theme-btn" aria-label="Светлая / тёмная тема">☀ / ☾</button>
       </div>
     </header>
 
@@ -959,94 +1104,143 @@
       <!-- MASTHEAD -->
       <section class="masthead">
         <div>
-          <span class="kicker" data-i18n="kicker">100 ЛЕТ ТЕОРИИ П. А. СОРОКИНА (1927–2027) → АРХИТЕКТУРА СОЦИАЛЬНЫХ ЛИФТОВ 2035 ДЛЯ ВСЕХ</span>
+          <span class="kicker" data-i18n="kicker">100 ЛЕТ ТЕОРИИ П. А. СОРОКИНА (1927–2027) · МОДЕЛЬ РАСШИРЕНА ДЛЯ ВСЕХ</span>
           <h1 data-i18n="h1Title">Пять новых шахт социальных лифтов на фундаменте «Семья как команда, команда как семья»</h1>
         </div>
         <figure class="quote-card">
-          <blockquote data-i18n="heroThesis">«Классическим социальным лифтам Питирима Сорокина в 2027 году исполняется 100 лет. К 2035 году алгоритмы закроют нижние этажи старых офисных лестниц. Мы строим универсальную архитектуру из 5 новых шахт восхождения на фундаменте "Семья как команда, команда как семья" — где женское лидерство выступает точкой сборки для человека, семьи и команд стран БРИКС+».</blockquote>
-          <figcaption data-i18n="heroThesisSub">Ключевой стратегический тезис Команды №1 · Февраль 2027</figcaption>
+          <blockquote data-i18n="heroThesis">«Классическим социальным лифтам Питирима Сорокина в 2027 году исполняется 100 лет. К 2035 году автоматизация закроет нижние этажи старых офисных лестниц. Мы строим светлую универсальную архитектуру из 5 новых шахт восхождения на фундаменте "Семья как команда, команда как семья" — для каждого человека, семьи и команды стран БРИКС+».</blockquote>
+          <figcaption data-i18n="heroThesisSub">Стратегический тезис защиты Команды №1 · Февраль 2027</figcaption>
         </figure>
       </section>
 
-      <!-- ZONE 1: 3D TRANSPARENT 4-FLOOR BUILDING WITH BROKEN STAIRS & 5 REAL ELEVATOR SHAFTS -->
-      <section class="studio-grid" id="building3d" aria-label="Интерактивное 3D-здание социальных лифтов">
+      <!-- ZONE 1: SUNLIT HIGH-DETAIL 3D ARCHITECTURAL PAVILION -->
+      <section class="studio-grid" id="building3d" aria-label="Светлый детализированный 3D-макет здания социальных лифтов">
         <div class="viewport-wrap">
-          <div class="camera-bar" role="group" aria-label="Выбор вида 3D-здания">
-            <button type="button" class="cam-btn" data-focus="all" aria-pressed="true" data-i18n="btnAll">Всё здание (1927 vs 5 шахт)</button>
-            <button type="button" class="cam-btn" data-focus="oldStairs" aria-pressed="false" data-i18n="btnOld">Обрыв старой лестницы</button>
-            <button type="button" class="cam-btn" data-focus="sh1" aria-pressed="false" data-i18n="btnS1">Шахта 1 · Образование</button>
-            <button type="button" class="cam-btn" data-focus="sh2" aria-pressed="false" data-i18n="btnS2">Шахта 2 · Предпринимательство</button>
-            <button type="button" class="cam-btn" data-focus="sh3" aria-pressed="false" data-i18n="btnS3">Шахта 3 · ИИ</button>
-            <button type="button" class="cam-btn" data-focus="sh4" aria-pressed="false" data-i18n="btnS4">Шахта 4 · Международность</button>
-            <button type="button" class="cam-btn" data-focus="sh5" aria-pressed="false" data-i18n="btnS5">Шахта 5 · Экономика заботы</button>
+          <div class="camera-bar" role="group" aria-label="Камеры 3D-макета">
+            <button type="button" class="cam-btn" data-focus="all" aria-pressed="true" data-i18n="btnAll">Общий 3D-план павильона</button>
+            <button type="button" class="cam-btn" data-focus="foundation" aria-pressed="false" data-i18n="btnFound">Фундамент и колоннада</button>
+            <button type="button" class="cam-btn" data-focus="oldStairs" aria-pressed="false" data-i18n="btnOld">Обрыв лестницы 1927</button>
+            <button type="button" class="cam-btn" data-focus="sh1" aria-pressed="false" data-i18n="btnS1">01 · Образование</button>
+            <button type="button" class="cam-btn" data-focus="sh2" aria-pressed="false" data-i18n="btnS2">02 · Предпринимательство</button>
+            <button type="button" class="cam-btn" data-focus="sh3" aria-pressed="false" data-i18n="btnS3">03 · Управление ИИ</button>
+            <button type="button" class="cam-btn" data-focus="sh4" aria-pressed="false" data-i18n="btnS4">04 · Международность</button>
+            <button type="button" class="cam-btn" data-focus="sh5" aria-pressed="false" data-i18n="btnS5">05 · Экономика заботы</button>
           </div>
 
           <canvas id="webgl-canvas"></canvas>
           <div class="pins-layer" id="pins-layer"></div>
 
-          <div class="viewport-hint">
-            <span data-i18n="hint3d">Крутите 3D-здание мышью или пальцем · Нажимайте на любую из 5 прозрачных шахт лифтов</span>
-            <button type="button" class="cam-btn" id="auto-spin-btn" aria-pressed="false" style="pointer-events:auto;" data-i18n="btnSpin">⟳ Вращение</button>
+          <div class="viewport-footer">
+            <span class="hint-pill" data-i18n="hint3d">Крутите 3D-макет мышью/пальцем · Колесо мыши или +/− для приближения деталей (шкивы, тросы, двери, люди)</span>
+            <div class="zoom-group">
+              <button type="button" class="cam-btn" id="zoom-in-btn" aria-label="Приблизить">＋</button>
+              <button type="button" class="cam-btn" id="zoom-out-btn" aria-label="Отдалить">－</button>
+              <button type="button" class="cam-btn" id="auto-spin-btn" aria-pressed="false" data-i18n="btnSpin">⟳ Облёт</button>
+            </div>
           </div>
         </div>
 
-        <!-- RIGHT MECHANICS INSPECTOR -->
+        <!-- DETAILED PASSPORT INSPECTOR -->
         <aside class="inspector" aria-live="polite">
           <div>
-            <span class="insp-tag" id="insp-tag">АРХИТЕКТУРА ЗДАНИЯ · 4 ЭТАЖА И 5 ШАХТ</span>
-            <h2 class="insp-title" id="insp-title">Единое здание социальной мобильности 2027–2035</h2>
+            <span class="insp-tag" id="insp-tag">АРХИТЕКТУРНЫЙ ПАСПОРТ ЗДАНИЯ</span>
+            <h2 class="insp-title" id="insp-title">Павильон социальной мобильности 2035</h2>
+            <p class="insp-example" id="insp-example">4 этажа · парадная колоннада · 5 стеклянных лифтов с шкивами и кабинами</p>
 
             <div class="insp-route" id="insp-route"></div>
           </div>
 
-          <div class="node-pills" id="node-pills" aria-label="Элементы здания"></div>
+          <div class="node-pills" id="node-pills" aria-label="Быстрый переход по узлам"></div>
         </aside>
       </section>
 
-      <!-- ZONE 2: THE FOUNDATION & 5 NEW ELEVATOR SHAFTS (FOR EVERYONE) -->
+      <!-- ZONE 2: DETAILED ENGINEERING PASSPORTS OF FOUNDATION & ALL 5 SHAFTS -->
       <section class="section-block" id="shafts5">
         <div class="section-header">
           <div>
-            <span class="section-num" data-i18n="secShaftsNum">АРХИТЕКТУРНЫЙ УРОВЕНЬ I · УНИВЕРСАЛЬНАЯ МОДЕЛЬ ДЛЯ ВСЕХ</span>
-            <h2 data-i18n="secShaftsTitle">Фундамент и 5 новых шахт социальных лифтов (2027 → 2035)</h2>
+            <span class="section-num" data-i18n="secShaftsNum">УРОВЕНЬ I · ПОЛНАЯ ДЕТАЛИЗАЦИЯ МЕХАНИК ДЛЯ ВСЕХ</span>
+            <h2 data-i18n="secShaftsTitle">Инженерные паспорта фундамента и 5 новых шахт восхождения</h2>
           </div>
-          <a class="cta-btn ghost" href="atlas.html" data-i18n="btnAtlas">Интерактивный атлас стран БРИКС+ (7 языков) →</a>
+          <a class="cta-btn ghost" href="atlas.html" data-i18n="btnAtlas">Атлас потребностей стран БРИКС+ (7 языков) →</a>
         </div>
 
-        <div class="foundation-banner">
-          <strong data-i18n="foundHead">НЕСУЩИЙ ФУНДАМЕНТ: «Семья как команда, команда как семья»</strong>
-          <span data-i18n="foundText">Базовый культурный код стран БРИКС+: многопоколенческая семья работает как стратегическая команда развития, а деловая и проектная команда строится на взаимной опоре и долгосрочном доверии, без выжимания людей и без кумовства (наверху каждую шахту проверяет «Сито Сорокина» — реальный результат).</span>
+        <!-- Detailed Foundation 3-Part Breakdown -->
+        <div class="foundation-card">
+          <div class="foundation-top">
+            <h3 data-i18n="foundHead">Несущий фундамент здания: «Семья как команда, команда как семья»</h3>
+            <span style="font-size:0.78rem; font-weight:700; color:var(--gold);" data-i18n="foundTag">ЕДИНАЯ ПЛИТА ОПОРЫ ПОД ВСЕМИ 5 ШАХТАМИ</span>
+          </div>
+          <div class="foundation-3col">
+            <div class="found-item">
+              <strong data-i18n="fd1Title">1. Семья как стратегическая команда</strong>
+              <p data-i18n="fd1Body">Три поколения семьи совместно планируют образовательные треки детей, здоровье и долголетие старших и устойчивость семейного бюджета.</p>
+            </div>
+            <div class="found-item">
+              <strong data-i18n="fd2Title">2. Команда как семья (уклад доверия)</strong>
+              <p data-i18n="fd2Body">Проектные и деловые команды строятся на взаимном плече и долгосрочном партнёрстве, исключая культуру выжимания и одиночного выгорания.</p>
+            </div>
+            <div class="found-item">
+              <strong data-i18n="fd3Title">3. Защита от кумовства («Сито Сорокина»)</strong>
+              <p data-i18n="fd3Body">Семья и команда дают энергию и тыл на входе, но на верхний этаж выпускает только объективная проверка реального дела наверху шахты.</p>
+            </div>
+          </div>
         </div>
 
-        <div class="pillars-5">
-          <article class="pillar-3d" data-jump="sh1">
-            <span class="roman" data-i18n="sh1Num">ШАХТА 01</span>
+        <!-- 5 Detailed 4-Step Shaft Passports -->
+        <div class="shafts-detailed-grid">
+          <article class="shaft-passport" data-jump="sh1">
+            <div class="sh-badge"><span>ШАХТА 01</span><span>6–8 НЕДЕЛЬ</span></div>
             <h3 data-i18n="sh1Title">Прикладное образование</h3>
-            <p data-i18n="sh1Body">Короткие рабочие микроквалификации (6–8 недель) поверх базового диплома или профессии под печатью престижных университетов — для специалистов, учёных, врачей, инженеров и управленцев.</p>
+            <div class="sh-specs">
+              <div class="sh-spec-row"><b data-i18n="lblWho">Кто заходит (1 этаж)</b><span data-i18n="sh1Who">Врачи, инженеры, педагоги, учёные, управленцы с базовым дипломом (85–90% общества).</span></div>
+              <div class="sh-spec-row"><b data-i18n="lblMech">Механика подъёма</b><span data-i18n="sh1Mech">Короткие модули поверх базовой профессии без потери 4 лет; снимают «штраф за декрет».</span></div>
+              <div class="sh-spec-row"><b data-i18n="lblSieve">Сито Сорокина</b><span data-i18n="sh1Sieve">Живая защита прикладного проекта перед международной комиссией профессоров.</span></div>
+              <div class="sh-spec-row"><b data-i18n="lblOut">Выход на 4 этаж</b><span data-i18n="sh1Out">Двойной ключ: госудостоверение ДПО + сертификат консорциума престижных вузов БРИКС+.</span></div>
+            </div>
           </article>
 
-          <article class="pillar-3d" data-jump="sh2">
-            <span class="roman" data-i18n="sh2Num">ШАХТА 02</span>
+          <article class="shaft-passport" data-jump="sh2">
+            <div class="sh-badge"><span>ШАХТА 02</span><span>КООПЕРАЦИЯ</span></div>
             <h3 data-i18n="sh2Title">Новое бизнес-мышление и предпринимательство</h3>
-            <p data-i18n="sh2Body">Переход от психологии наёмного исполнителя и одиночного выживания к авторству продуктов, кооперации и управляемому сетевому предпринимательству.</p>
+            <div class="sh-specs">
+              <div class="sh-spec-row"><b data-i18n="lblWho">Кто заходит (1 этаж)</b><span data-i18n="sh2Who">Самозанятые, ремесленники, авторы локальных сервисов и специалисты из найма.</span></div>
+              <div class="sh-spec-row"><b data-i18n="lblMech">Механика подъёма</b><span data-i18n="sh2Mech">Переход от одиночного выживания к продуктовой упаковке, расчёту юнит-экономики и сетевым гильдиям.</span></div>
+              <div class="sh-spec-row"><b data-i18n="lblSieve">Сито Сорокина</b><span data-i18n="sh2Sieve">Подтверждённые продажи, работающая финмодель и стандарт качества продукта.</span></div>
+              <div class="sh-spec-row"><b data-i18n="lblOut">Выход на 4 этаж</b><span data-i18n="sh2Out">Устойчивое масштабируемое предприятие, встроенное в партнёрские цепочки сбыта.</span></div>
+            </div>
           </article>
 
-          <article class="pillar-3d" data-jump="sh3">
-            <span class="roman" data-i18n="sh3Num">ШАХТА 03</span>
+          <article class="shaft-passport" data-jump="sh3">
+            <div class="sh-badge"><span>ШАХТА 03</span><span>×10 МОЩНОСТЬ</span></div>
             <h3 data-i18n="sh3Title">Управление ИИ</h3>
-            <p data-i18n="sh3Body">Единственная технологическая шахта: переход человека из ручного исполнителя рутины в архитектора и руководителя систем и команд цифровых агентов.</p>
+            <div class="sh-specs">
+              <div class="sh-spec-row"><b data-i18n="lblWho">Кто заходит (1 этаж)</b><span data-i18n="sh3Who">Специалисты любых отраслей и малые команды, чью ручную рутину заменяет автоматизация.</span></div>
+              <div class="sh-spec-row"><b data-i18n="lblMech">Механика подъёма</b><span data-i18n="sh3Mech">Единственная технологическая шахта: переход в позицию оркестратора 20–50 цифровых агентов.</span></div>
+              <div class="sh-spec-row"><b data-i18n="lblSieve">Сито Сорокина</b><span data-i18n="sh3Sieve">Внедрённый контур автоматизации процессов без утечек персональных данных.</span></div>
+              <div class="sh-spec-row"><b data-i18n="lblOut">Выход на 4 этаж</b><span data-i18n="sh3Out">Архитектор систем и основатель «компании одного лидера» с выработкой целого штата.</span></div>
+            </div>
           </article>
 
-          <article class="pillar-3d" data-jump="sh4">
-            <span class="roman" data-i18n="sh4Num">ШАХТА 04</span>
+          <article class="shaft-passport" data-jump="sh4">
+            <div class="sh-badge"><span>ШАХТА 04</span><span>10+ СТРАН</span></div>
             <h3 data-i18n="sh4Title">Международность (коридор БРИКС+)</h3>
-            <p data-i18n="sh4Body">Прямой выход специалистов, научных лабораторий и малых компаний в совместные проекты и рынки 10+ стран БРИКС+ без эмиграции и разрыва с родиной.</p>
+            <div class="sh-specs">
+              <div class="sh-spec-row"><b data-i18n="lblWho">Кто заходит (1 этаж)</b><span data-i18n="sh4Who">Региональные компании, научные лаборатории вузов, авторы образовательных программ.</span></div>
+              <div class="sh-spec-row"><b data-i18n="lblMech">Механика подъёма</b><span data-i18n="sh4Mech">Прямые мосты между вузами и бизнесом РФ, КНР, Индии, Ирана, Бразилии и ЮАР без эмиграции.</span></div>
+              <div class="sh-spec-row"><b data-i18n="lblSieve">Сито Сорокина</b><span data-i18n="sh4Sieve">Совместный межуниверситетский проект, публикация или экспортный контракт в 2+ странах.</span></div>
+              <div class="sh-spec-row"><b data-i18n="lblOut">Выход на 4 этаж</b><span data-i18n="sh4Out">Международный партнёр и экспортёр, живущий и платящий налоги у себя на родине.</span></div>
+            </div>
           </article>
 
-          <article class="pillar-3d" data-jump="sh5">
-            <span class="roman" data-i18n="sh5Num">ШАХТА 05</span>
+          <article class="shaft-passport" data-jump="sh5">
+            <div class="sh-badge"><span>ШАХТА 05</span><span>ВРЕМЯ И РЫНОК</span></div>
             <h3 data-i18n="sh5Title">Экономика заботы</h3>
-            <p data-i18n="sh5Body">Двойной лифт: освобождает жизненное время всех семей от бытовой перегрузки и одновременно создаёт быстрорастущую индустрию детского развития, здоровья и активного долголетия старших.</p>
+            <div class="sh-specs">
+              <div class="sh-spec-row"><b data-i18n="lblWho">Кто заходит (1 этаж)</b><span data-i18n="sh5Who">Все работающие семьи (как заказчики времени) + основатели сервисов здоровья и развития.</span></div>
+              <div class="sh-spec-row"><b data-i18n="lblMech">Механика подъёма</b><span data-i18n="sh5Mech">Перевод невидимого домашнего ухода в проверенные цифровые платформы помощи семье и старшим.</span></div>
+              <div class="sh-spec-row"><b data-i18n="lblSieve">Сито Сорокина</b><span data-i18n="sh5Sieve">Сертификация безопасности, стандартов качества ухода и доверия семей.</span></div>
+              <div class="sh-spec-row"><b data-i18n="lblOut">Выход на 4 этаж</b><span data-i18n="sh5Out">Освобождённое время миллионов специалистов + лидеры новой индустрии активного долголетия.</span></div>
+            </div>
           </article>
         </div>
       </section>
@@ -1055,7 +1249,7 @@
       <section class="section-block" id="leadership">
         <div class="section-header">
           <div>
-            <span class="section-num" data-i18n="secLeadNum">АРХИТЕКТУРНЫЙ УРОВЕНЬ II · ЖЕНСКОЕ ЛИДЕРСТВО КАК ТОЧКА СБОРКИ</span>
+            <span class="section-num" data-i18n="secLeadNum">УРОВЕНЬ II · ЖЕНСКОЕ ЛИДЕРСТВО КАК ТОЧКА СБОРКИ АРХИТЕКТУРЫ</span>
             <h2 data-i18n="secLeadTitle">Формула и 5 граней женского лидерства BRICS WOMEN FUTURE</h2>
           </div>
           <button type="button" class="cta-btn ghost" id="btn-copy-leadership" data-i18n="btnOpenPitch">Скопировать тезисы для чата</button>
@@ -1064,31 +1258,27 @@
         <div class="formula-banner" data-i18n="leadFormula">Женское лидерство в BRICS WOMEN FUTURE — это способность женщины быть автором и стратегом собственного дела, научного или общественного проекта, опираясь на современные технологии, престижное непрерывное образование и международную кооперацию, когда её рост укрепляет семью и открывает социальный лифт для других людей вокруг неё.</div>
 
         <div class="pillars-5">
-          <article class="pillar-3d gold-top">
+          <article class="pillar-card">
             <span class="roman">ГРАНЬ I</span>
-            <h3 data-i18n="f1Title">Лидерство стратега (без выгорания)</h3>
-            <p data-i18n="f1Body">Отказ от роли «героини на износе»: рутина делегирована системам, быт разгружен сервисами заботы, фокус направлен на стратегию, науку, сложные решения и людей.</p>
+            <h3 data-i18n="f1Title">Лидерство стратега (без износа)</h3>
+            <p data-i18n="f1Body">Рутина передана умным системам, бытовая нагрузка снята сервисами заботы, а живая энергия направлена на стратегию, науку, ключевые решения и людей.</p>
           </article>
-
-          <article class="pillar-3d gold-top">
+          <article class="pillar-card">
             <span class="roman">ГРАНЬ II</span>
             <h3 data-i18n="f2Title">Лидерство реального дела</h3>
-            <p data-i18n="f2Body">По Питириму Сорокину подлинный статус даёт проверенный результат, а не табличка на двери: от локального предприятия и лаборатории до международной компании.</p>
+            <p data-i18n="f2Body">По Питириму Сорокину статус определяет созидательный результат, а не кресло: от локального микропредприятия и лаборатории до международной компании.</p>
           </article>
-
-          <article class="pillar-3d gold-top">
+          <article class="pillar-card">
             <span class="roman">ГРАНЬ III</span>
             <h3 data-i18n="f3Title">«Вместе с семьёй, а не ценой семьи»</h3>
-            <p data-i18n="f3Body">Женщина выступает стратегом образовательных маршрутов детей, опоры старших и сохранения корней. Семья даёт ресурс, а масштаб лидера даёт семье защищённость.</p>
+            <p data-i18n="f3Body">Женщина выступает стратегом образовательных маршрутов детей, опоры старших и сохранения корней. Семья даёт ресурс, а масштаб лидера защищает семью.</p>
           </article>
-
-          <article class="pillar-3d gold-top">
+          <article class="pillar-card">
             <span class="roman">ГРАНЬ IV</span>
             <h3 data-i18n="f4Title">Мостовая дипломатия доверия</h3>
             <p data-i18n="f4Body">Горизонтальная сборка «равный с равным», эмоциональный интеллект, медиация и умение соединять университеты и бизнес разных культур стран БРИКС+.</p>
           </article>
-
-          <article class="pillar-3d gold-top">
+          <article class="pillar-card">
             <span class="roman">ГРАНЬ V</span>
             <h3 data-i18n="f5Title">Лидерство «возвращённого лифта»</h3>
             <p data-i18n="f5Body">Поднялась сама — открой маршрут следующим через живые истории, наставничество и включение малых предприятий в общие международные цепочки.</p>
@@ -1096,14 +1286,14 @@
         </div>
       </section>
 
-      <!-- ZONE 4: 3D CERTIFICATE & DUAL-KEY UNIVERSITY CONSORTIUM -->
+      <!-- ZONE 4: IVORY & GOLD 3D CERTIFICATE & UNIVERSITY CONSORTIUM -->
       <section class="section-block" id="certificate">
         <div class="section-header">
           <div>
-            <span class="section-num" data-i18n="sec3Num">АРХИТЕКТУРНЫЙ УРОВЕНЬ III · ИНСТИТУЦИОНАЛЬНОЕ «СИТО СОРОКИНА»</span>
-            <h2 data-i18n="sec3Title">Модель «Двойного ключа»: сертификат консорциума престижных вузов БРИКС+</h2>
+            <span class="section-num" data-i18n="sec3Num">УРОВЕНЬ III · ИНСТИТУЦИОНАЛЬНОЕ ПРИЗНАНИЕ («ДВОЙНОЙ КЛЮЧ»)</span>
+            <h2 data-i18n="sec3Title">Совместный сертификат консорциума престижных вузов БРИКС+ (72 ч. / 8 недель)</h2>
           </div>
-          <button type="button" class="cta-btn" id="btn-open-loi" data-i18n="btnOpenLoi">Бланк Письма о намерениях для вуза (LOI)</button>
+          <button type="button" class="cta-btn" id="btn-open-loi" data-i18n="btnOpenLoi">Открыть бланк Письма о намерениях для вуза (LOI)</button>
         </div>
 
         <div class="cert-showcase">
@@ -1115,29 +1305,32 @@
                   <span class="seal-chip">PARTNER UNIVERSITIES · IR · CN · IN</span>
                   <span class="seal-chip">SENEZH · TEAM 1</span>
                 </div>
-                <div style="font-size:0.7rem; letter-spacing:0.12em; color:#e5a93c; font-weight:800;">CENTENARY OF P. A. SOROKIN · 1927–2027</div>
+                <div style="font-size:0.7rem; letter-spacing:0.11em; color:#8c5308; font-weight:900;">CENTENARY OF P. A. SOROKIN · 1927–2027</div>
                 <div class="cert-h" data-i18n="certTitle">BRICS+ EXECUTIVE MICRO-CREDENTIAL</div>
                 <div class="cert-sub" data-i18n="certCourse">Прикладные компетенции, новое предпринимательство и трансграничная кооперация в странах БРИКС+ · 72 ак. часа (8 недель)</div>
                 <div class="cert-verify" data-i18n="certSieve">✓ Пройдено «Сито Сорокина»: успешная защита работающего проекта перед международной комиссией профессоров</div>
                 <div class="cert-foot">
                   <div>
-                    <div>ID: <code>BWF-2027-CONSORTIUM</code></div>
-                    <div data-i18n="certDual">ФИС ФРДО (РФ) + BRICS+ QR Registry</div>
+                    <div>Registry: <code>BWF-2027-CONSORTIUM</code></div>
+                    <div data-i18n="certDual">ФИС ФРДО (РФ) + BRICS+ QR Verification</div>
                   </div>
-                  <svg class="qr-box" viewBox="0 0 36 36" aria-hidden="true">
-                    <rect x="2" y="2" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.4"/>
-                    <rect x="5" y="5" width="4" height="4" fill="currentColor"/>
-                    <rect x="24" y="2" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.4"/>
-                    <rect x="27" y="5" width="4" height="4" fill="currentColor"/>
-                    <rect x="2" y="24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.4"/>
-                    <rect x="5" y="27" width="4" height="4" fill="currentColor"/>
-                    <rect x="15" y="4" width="3" height="3" fill="currentColor"/>
-                    <rect x="14" y="14" width="8" height="5" fill="currentColor"/>
-                    <rect x="4" y="16" width="7" height="3" fill="currentColor"/>
-                    <rect x="25" y="16" width="9" height="3" fill="currentColor"/>
-                    <rect x="16" y="24" width="4" height="9" fill="currentColor"/>
-                    <rect x="25" y="25" width="9" height="8" fill="currentColor"/>
-                  </svg>
+                  <div style="display:flex; align-items:center; gap:10px;">
+                    <div class="wax-seal" aria-hidden="true">BRICS+</div>
+                    <svg class="qr-box" viewBox="0 0 36 36" aria-hidden="true">
+                      <rect x="2" y="2" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.4"/>
+                      <rect x="5" y="5" width="4" height="4" fill="currentColor"/>
+                      <rect x="24" y="2" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.4"/>
+                      <rect x="27" y="5" width="4" height="4" fill="currentColor"/>
+                      <rect x="2" y="24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.4"/>
+                      <rect x="5" y="27" width="4" height="4" fill="currentColor"/>
+                      <rect x="15" y="4" width="3" height="3" fill="currentColor"/>
+                      <rect x="14" y="14" width="8" height="5" fill="currentColor"/>
+                      <rect x="4" y="16" width="7" height="3" fill="currentColor"/>
+                      <rect x="25" y="16" width="9" height="3" fill="currentColor"/>
+                      <rect x="16" y="24" width="4" height="9" fill="currentColor"/>
+                      <rect x="25" y="25" width="9" height="8" fill="currentColor"/>
+                    </svg>
+                  </div>
                 </div>
               </div>
             </div>
@@ -1147,11 +1340,11 @@
             <div class="dual-keys-row">
               <div class="key-tile">
                 <strong data-i18n="k1Title">Ключ 1 · Госудостоверение ДПО (РФ и ЕАЭС)</strong>
-                <p data-i18n="k1Body">72 ак. часа от опорного российского вуза с гослицензией и внесением в ФИС ФРДО. Утверждается учёным советом вуза за 3–5 недель.</p>
+                <p data-i18n="k1Body">72 ак. часа от опорного российского вуза с гослицензией и внесением в ФИС ФРДО. Утверждается самим вузом за 3–5 недель без межправительственной бюрократии.</p>
               </div>
               <div class="key-tile">
-                <strong data-i18n="k2Title">Ключ 2 · Международный сертификат БРИКС+</strong>
-                <p data-i18n="k2Body">По рамочному MoU каждый зарубежный вуз-партнёр даёт 1 онлайн-модуль (4–6 ч.) своего профессора и 1 эксперта в комиссию финальной защиты.</p>
+                <strong data-i18n="k2Title">Ключ 2 · Сертификат консорциума БРИКС+</strong>
+                <p data-i18n="k2Body">По рамочному MoU каждый зарубежный вуз даёт 1 онлайн-модуль (4–6 ч.) своего профессора и 1 эксперта в комиссию защиты. Финансирование: гранты + платный трек $200–$350 (20–30% опорному вузу).</p>
               </div>
             </div>
 
@@ -1160,24 +1353,24 @@
                 <tr>
                   <th data-i18n="th1">Модуль пилота (8 недель / 72 ч.)</th>
                   <th data-i18n="th2">Часы</th>
-                  <th data-i18n="th3">Защищаемый результат («Сито Сорокина»)</th>
+                  <th data-i18n="th3">Твёрдый защищаемый результат</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td data-i18n="r1c1">01 · Прикладные компетенции и управление системами</td>
+                  <td data-i18n="r1c1">01 · Прикладные компетенции и архитектура систем</td>
                   <td>24</td>
-                  <td data-i18n="r1c3">Рабочий контур инструментов под свою профессию, науку или бизнес</td>
+                  <td data-i18n="r1c3">Настроенный рабочий контур под свою профессию, научную тему или компанию</td>
                 </tr>
                 <tr>
                   <td data-i18n="r2c1">02 · Новое бизнес-мышление и упаковка продукта</td>
                   <td>24</td>
-                  <td data-i18n="r2c3">Финансовая и продуктовая модель, готовая к масштабированию</td>
+                  <td data-i18n="r2c3">Финансовая модель, стандарт качества и готовое предложение для рынка</td>
                 </tr>
                 <tr>
-                  <td data-i18n="r3c1">03 · Коридор БРИКС+ и защита перед комиссией вузов</td>
+                  <td data-i18n="r3c1">03 · Коридор БРИКС+ и комиссия профессоров</td>
                   <td>24</td>
-                  <td data-i18n="r3c3">План кооперации в 2+ странах БРИКС+ и живая защита кейса</td>
+                  <td data-i18n="r3c3">Партнёрский план в 2+ странах БРИКС+ и защита перед международным жюри вузов</td>
                 </tr>
               </tbody>
             </table>
@@ -1225,181 +1418,128 @@
   <script type="module">
     import * as THREE from "./vendor/three.module.min.js";
 
-    /* ==================== CONTENT DATA (RU / EN / FA) ==================== */
+    /* ==================== MULTILINGUAL CONTENT ==================== */
     const DATA = {
       ru: {
         dir: "ltr",
-        brandSub: "Команда №1 · Мастерская управления «Сенеж» · 5 новых шахт социальных лифтов для всех",
-        nav3d: "3D-Здание лифтов",
-        navShafts: "5 новых шахт",
+        brandSub: "Команда №1 · Мастерская управления «Сенеж» · Архитектурный 3D-макет 5 новых шахт лифтов",
+        nav3d: "3D-Макет здания",
+        navShafts: "Паспорта 5 шахт",
         navLead: "5 граней лидерства",
-        navCert: "3D-Сертификат вузов",
-        kicker: "100 ЛЕТ ТЕОРИИ П. А. СОРОКИНА (1927–2027) → АРХИТЕКТУРА СОЦИАЛЬНЫХ ЛИФТОВ 2035 ДЛЯ ВСЕХ",
+        navCert: "Сертификат вузов",
+        kicker: "100 ЛЕТ ТЕОРИИ П. А. СОРОКИНА (1927–2027) · МОДЕЛЬ РАСШИРЕНА ДЛЯ ВСЕХ",
         h1Title: "Пять новых шахт социальных лифтов на фундаменте «Семья как команда, команда как семья»",
-        heroThesis: "«Классическим социальным лифтам Питирима Сорокина в 2027 году исполняется 100 лет. К 2035 году алгоритмы закроют нижние этажи старых офисных лестниц. Мы строим универсальную архитектуру из 5 новых шахт восхождения на фундаменте \"Семья как команда, команда как семья\" — где женское лидерство выступает точкой сборки для человека, семьи и команд стран БРИКС+».",
-        heroThesisSub: "Ключевой стратегический тезис Команды №1 · Февраль 2027",
-        btnAll: "Всё здание (1927 vs 5 шахт)",
-        btnOld: "Обрыв старой лестницы",
-        btnS1: "Шахта 1 · Образование",
-        btnS2: "Шахта 2 · Предпринимательство",
-        btnS3: "Шахта 3 · ИИ",
-        btnS4: "Шахта 4 · Международность",
-        btnS5: "Шахта 5 · Экономика заботы",
-        hint3d: "Крутите 3D-здание мышью или пальцем · Нажимайте на любую из 5 прозрачных шахт лифтов",
-        btnSpin: "⟳ Вращение",
-        secShaftsNum: "АРХИТЕКТУРНЫЙ УРОВЕНЬ I · УНИВЕРСАЛЬНАЯ МОДЕЛЬ ДЛЯ ВСЕХ",
-        secShaftsTitle: "Фундамент и 5 новых шахт социальных лифтов (2027 → 2035)",
-        btnAtlas: "Интерактивный атлас стран БРИКС+ (7 языков) →",
-        foundHead: "НЕСУЩИЙ ФУНДАМЕНТ: «Семья как команда, команда как семья»",
-        foundText: "Базовый культурный код стран БРИКС+: многопоколенческая семья работает как стратегическая команда развития, а деловая и проектная команда строится на взаимной опоре и долгосрочном доверии — без выжимания людей и без кумовства (наверху каждую шахту проверяет «Сито Сорокина»).",
-        sh1Num: "ШАХТА 01",
-        sh1Title: "Прикладное образование",
-        sh1Body: "Короткие рабочие микроквалификации (6–8 недель) поверх базового диплома или профессии под печатью престижных университетов — для специалистов, учёных, врачей, инженеров и управленцев.",
-        sh2Num: "ШАХТА 02",
-        sh2Title: "Новое бизнес-мышление и предпринимательство",
-        sh2Body: "Переход от психологии наёмного исполнителя и одиночного выживания к авторству продуктов, кооперации и управляемому сетевому предпринимательству.",
-        sh3Num: "ШАХТА 03",
-        sh3Title: "Управление ИИ",
-        sh3Body: "Единственная технологическая шахта: переход человека из ручного исполнителя рутины в архитектора и руководителя систем и команд цифровых агентов.",
-        sh4Num: "ШАХТА 04",
-        sh4Title: "Международность (коридор БРИКС+)",
-        sh4Body: "Прямой выход специалистов, научных лабораторий и малых компаний в совместные проекты и рынки 10+ стран БРИКС+ без эмиграции и разрыва с родиной.",
-        sh5Num: "ШАХТА 05",
-        sh5Title: "Экономика заботы",
-        sh5Body: "Двойной лифт: освобождает жизненное время всех семей от бытовой перегрузки и одновременно создаёт быстрорастущую индустрию детского развития, здоровья и активного долголетия старших.",
-        secLeadNum: "АРХИТЕКТУРНЫЙ УРОВЕНЬ II · ЖЕНСКОЕ ЛИДЕРСТВО КАК ТОЧКА СБОРКИ",
-        secLeadTitle: "Формула и 5 граней женского лидерства BRICS WOMEN FUTURE",
-        btnOpenPitch: "Скопировать тезисы для чата",
-        leadFormula: "Женское лидерство в BRICS WOMEN FUTURE — это способность женщины быть автором и стратегом собственного дела, научного или общественного проекта, опираясь на современные технологии, престижное непрерывное образование и международную кооперацию, когда её рост укрепляет семью и открывает социальный лифт для других людей вокруг неё.",
-        f1Title: "Лидерство стратега (без выгорания)",
-        f1Body: "Отказ от роли «героини на износе»: рутина делегирована системам, быт разгружен сервисами заботы, фокус направлен на стратегию, науку, сложные решения и людей.",
-        f2Title: "Лидерство реального дела",
-        f2Body: "По Питириму Сорокину подлинный статус даёт проверенный результат, а не табличка на двери: от локального предприятия и лаборатории до международной компании.",
-        f3Title: "«Вместе с семьёй, а не ценой семьи»",
-        f3Body: "Женщина выступает стратегом образовательных маршрутов детей, опоры старших и сохранения корней. Семья даёт ресурс, а масштаб лидера даёт семье защищённость.",
-        f4Title: "Мостовая дипломатия доверия",
-        f4Body: "Горизонтальная сборка «равный с равным», эмоциональный интеллект, медиация и умение соединять университеты и бизнес разных культур стран БРИКС+.",
-        f5Title: "Лидерство «возвращённого лифта»",
-        f5Body: "Поднялась сама — открой маршрут следующим через живые истории, наставничество и включение малых предприятий в общие международные цепочки.",
-        sec3Num: "АРХИТЕКТУРНЫЙ УРОВЕНЬ III · ИНСТИТУЦИОНАЛЬНОЕ «СИТО СОРОКИНА»",
-        sec3Title: "Модель «Двойного ключа»: сертификат консорциума престижных вузов БРИКС+",
-        btnOpenLoi: "Бланк Письма о намерениях для вуза (LOI)",
-        certTitle: "BRICS+ EXECUTIVE MICRO-CREDENTIAL",
-        certCourse: "Прикладные компетенции, новое предпринимательство и трансграничная кооперация в странах БРИКС+ · 72 ак. часа (8 недель)",
-        certSieve: "✓ Пройдено «Сито Сорокина»: успешная защита работающего проекта перед международной комиссией профессоров",
-        certDual: "ФИС ФРДО (РФ) + BRICS+ QR Registry",
-        k1Title: "Ключ 1 · Госудостоверение ДПО (РФ и ЕАЭС)",
-        k1Body: "72 ак. часа от опорного российского вуза с гослицензией и внесением в ФИС ФРДО. Утверждается учёным советом вуза за 3–5 недель.",
-        k2Title: "Ключ 2 · Международный сертификат БРИКС+",
-        k2Body: "По рамочному MoU каждый зарубежный вуз-партнёр даёт 1 онлайн-модуль (4–6 ч.) своего профессора и 1 эксперта в комиссию финальной защиты.",
-        th1: "Модуль пилота (8 недель / 72 ч.)",
-        th2: "Часы",
-        th3: "Защищаемый результат («Сито Сорокина»)",
-        r1c1: "01 · Прикладные компетенции и управление системами",
-        r1c3: "Рабочий контур инструментов под свою профессию, науку или бизнес",
-        r2c1: "02 · Новое бизнес-мышление и упаковка продукта",
-        r2c3: "Финансовая и продуктовая модель, готовая к масштабированию",
-        r3c1: "03 · Коридор БРИКС+ и защита перед комиссией вузов",
-        r3c3: "План кооперации в 2+ странах БРИКС+ и живая защита кейса",
-        g1Role: "Площадка и модерация",
-        g1Text: "Поток «Женщина-лидер. БРИКС» («Сенеж»), Команда №1. Модератор: Е. Б. Соломатин. Сомодератор: д.соц.н. И. Э. Петрова (ННГУ).",
-        g2Role: "Целевой консорциум вузов",
-        g2Text: "ННГУ им. Лобачевского, ДПО МГУ и МГУ-ППИ (РФ/КНР), National Skills University (Иран, д-р Сепидех Юсефванд), вузы сети БРИКС+.",
-        g3Role: "Технологический оператор",
-        g3Text: "ООО «Юпитер Групп» и образовательное агентство «ИнКадр» (основатель Зинаида Юпитер, DBA).",
-        btnCopy: "Скопировать",
-        btnClose: "Закрыть",
-        copied: "Скопировано ✓",
+        heroThesis: "«Классическим социальным лифтам Питирима Сорокина в 2027 году исполняется 100 лет. К 2035 году автоматизация закроет нижние этажи старых офисных лестниц. Мы строим светлую универсальную архитектуру из 5 новых шахт восхождения на фундаменте \"Семья как команда, команда как семья\" — для каждого человека, семьи и команды стран БРИКС+».",
+        heroThesisSub: "Стратегический тезис защиты Команды №1 · Февраль 2027",
+        btnAll: "Общий 3D-план павильона",
+        btnFound: "Фундамент и колоннада",
+        btnOld: "Обрыв лестницы 1927",
+        btnS1: "01 · Образование",
+        btnS2: "02 · Предпринимательство",
+        btnS3: "03 · Управление ИИ",
+        btnS4: "04 · Международность",
+        btnS5: "05 · Экономика заботы",
+        hint3d: "Крутите 3D-макет мышью/пальцем · Колесо мыши или ＋/－ для приближения деталей (шкивы, тросы, двери, люди)",
+        btnSpin: "⟳ Облёт",
         pins: {
-          oldStairs: "1927→2035 · Обрыв старой лестницы (−70%)",
+          oldStairs: "Лестница 1927 · Обрыв 2–3 этажей (−70%)",
           foundation: "Фундамент · Семья как команда, команда как семья",
-          sieve: "Шлюз 4-го этажа · Сито Сорокина",
-          sh1: "1 · Прикладное образование",
-          sh2: "2 · Бизнес-мышление",
-          sh3: "3 · ИИ",
-          sh4: "4 · Международность",
-          sh5: "5 · Экономика заботы"
+          sieve: "Терраса 4 этажа · Сито Сорокина и Ротонда вузов",
+          sh1: "01 · Прикладное образование",
+          sh2: "02 · Бизнес-мышление",
+          sh3: "03 · Управление ИИ",
+          sh4: "04 · Международность",
+          sh5: "05 · Экономика заботы"
         },
         inspect: {
           all: {
-            tag: "ОБЩИЙ ПЛАН 3D-ЗДАНИЯ · 4 ЭТАЖА И 5 НОВЫХ ШАХТ",
-            title: "Здание социальных лифтов 2035 для всех",
+            tag: "АРХИТЕКТУРНЫЙ 3D-ПАВИЛЬОН · 4 ЭТАЖА И 5 ЛИФТОВ",
+            title: "Светлое здание социальной мобильности 2035",
+            ex: "Детали макета: парадная мраморная лестница · колоннада · 5 стеклянных шахт с тросами, шкивами, противовесами и людьми",
             steps: [
-              { lbl: "Фундамент здания", txt: "«Семья как команда, команда как семья» — единая опора, питающая человека на всём пути подъёма.", gold: false },
-              { lbl: "Обрыв слева (1927 → 2035)", txt: "Старая офисная лестница «10 лет младшим исполнителем» оборвана на 2–3 этажах: до 70% рутины уходит алгоритмам.", gold: false },
-              { lbl: "5 прозрачных шахт в ряд", txt: "1. Прикладное образование · 2. Новое бизнес-мышление · 3. ИИ · 4. Международность · 5. Экономика заботы.", gold: false },
-              { lbl: "Золотой шлюз наверху («Сито Сорокина»)", txt: "На 4-й этаж все 5 кабин выходят строго через проверку реальным защищённым результатом.", gold: true }
-            ]
-          },
-          oldStairs: {
-            tag: "ЛЕВОЕ КРЫЛО · КРИЗИС СТАРОЙ ЛЕСТНИЦЫ (1927 → 2035)",
-            title: "Почему пешком снизу вверх больше не дойти",
-            steps: [
-              { lbl: "Этаж 1 (Диплом есть)", txt: "Миллионы выпускников заходят на первый этаж с университетским или профессиональным дипломом.", gold: false },
-              { lbl: "Провал 2–3 этажей (−70%)", txt: "Первичный учёт, типовые договоры, переводы и сбор отчётов переходят алгоритмам — компании перестают нанимать джуниоров.", gold: false },
-              { lbl: "Потеря «учебного полигона»", txt: "Между дипломом и уровнем руководителя/автора образуется пустой пролёт, который перекрывают только 5 новых шахт.", gold: true }
+              { lbl: "Парадный подиум и колоннада (внизу)", txt: "Несущий фундамент «Семья как команда, команда как семья» с 12 колоннами и фигурками семей и команд на входе.", gold: false },
+              { lbl: "Левое крыло (старая лестница XX века)", txt: "Каменный марш с перилами обрывается на 2-м этаже перед ограждением: рутинные офисные ступени уходят в прошлое.", gold: false },
+              { lbl: "5 хрустальных лифтовых шахт", txt: "У каждой шахты — латунный каркас, раздвижные двери по этажам, машинное отделение с вращающимся шкивом, стальные тросы и кабина с пассажиром.", gold: false },
+              { lbl: "Терраса 4-го этажа и Ротонда вузов", txt: "Золотые порталы «Сито Сорокина» выпускают прошедших проверку делом на верхнюю террасу консорциума университетов БРИКС+.", gold: true }
             ]
           },
           foundation: {
-            tag: "НЕСУЩАЯ ПЛИТА ЗДАНИЯ · КУЛЬТУРНЫЙ КОД БРИКС+",
-            title: "«Семья как команда, команда как семья»",
+            tag: "ПАРАДНЫЙ СТИЛОБАТ И КОЛОННАДА · КУЛЬТУРНЫЙ КОД",
+            title: "Фундамент: «Семья как команда, команда как семья»",
+            ex: "Мраморный стилобат, 5 входных ступеней, 12 несущих колонн и скульптурные группы команд на площади",
             steps: [
-              { lbl: "Почему в фундаменте, а не сбоку", txt: "Семья и команда не подменяют компетенции «блатом», а дают человеку энергию, тыл и устойчивость для честного подъёма.", gold: false },
-              { lbl: "Семья как команда", txt: "Три активных поколения совместно строят образовательные, медицинские и деловые маршруты семьи.", gold: false },
-              { lbl: "Команда как семья", txt: "Проектные и деловые союзы строятся на взаимной опоре и долгосрочном доверии вместо выгорания.", gold: true }
+              { lbl: "Почему это именно фундамент", txt: "В отличие от «блата» (где семья везёт в обход заслуг), фундамент даёт честную опору, здоровье и доверие для входа в любую из 5 шахт.", gold: false },
+              { lbl: "Семья как команда", txt: "Старшие дают корни и мудрость, родители — стратегию и ресурсы, дети — скорость освоения новых знаний в лучших вузах.", gold: false },
+              { lbl: "Команда как семья", txt: "Рабочие и проектные коллективы строятся на взаимной выручке и уважении к жизненному циклу человека.", gold: true }
+            ]
+          },
+          oldStairs: {
+            tag: "ЛЕВОЕ КРЫЛО ПАВИЛЬОНА · ИСЧЕРПАНИЕ МОДЕЛИ 1927 ГОДА",
+            title: "Обрыв старой маршевой лестницы на 2–3 этажах",
+            ex: "На макете: фигурка выпускника на площадке 2-го этажа перед разобранным пролётом и барьером безопасности",
+            steps: [
+              { lbl: "1 этаж (Вход открыт)", txt: "Диплом вуза или колледжа по-прежнему приводит человека на 1-й этаж здания.", gold: false },
+              { lbl: "Разрыв на 2–3 этажах (−70% рутины)", txt: "Стартовые роли младшего бухгалтера, переводчика, аналитика и референта автоматизируются — пеший пролёт исчезает.", gold: false },
+              { lbl: "Переход в 5 лифтов", txt: "Вместо 10 лет выслуги человек переходит по галерее 1-го этажа в одну из 5 скоростных лифтовых шахт.", gold: true }
             ]
           },
           sieve: {
-            tag: "ВЕРХНИЙ ШЛЮЗ ПЕРЕД 4-М ЭТАЖОМ · П. А. СОРОКИН",
-            title: "«Сито Сорокина» — фильтр реального результата",
+            tag: "ЗОЛОТЫЕ ПОРТАЛЫ 4-ГО ЭТАЖА И РОТОНДА ВУЗОВ",
+            title: "«Сито Сорокина» и терраса консорциума БРИКС+",
+            ex: "На макете: золотые пропускные кольца под перекрытием 4-го этажа и купольная ротонда университетов на крыше",
             steps: [
-              { lbl: "Закон Питирима Сорокина", txt: "Социальный лифт без честного сита вырождается. Наверх должен поднимать только проверенный вклад.", gold: false },
-              { lbl: "Институциональная печать", txt: "Двойной ключ консорциума престижных вузов БРИКС+ выдаётся строго за защиту работающего проекта, продукта или исследования.", gold: true }
+              { lbl: "Механика «Сита Сорокина»", txt: "Каждая кабина проходит через верхний квалификационный шлюз: защиту реального работающего проекта, продукта или исследования.", gold: false },
+              { lbl: "Двойной ключ университетов", txt: "Прошедшие защиту выходят на террасу 4-го этажа с госудостоверением ДПО и международным сертификатом вузов БРИКС+.", gold: true }
             ]
           },
           sh1: {
-            tag: "ШАХТА 01 · ДЛЯ СПЕЦИАЛИСТОВ, УЧЁНЫХ И УПРАВЛЕНЦЕВ",
-            title: "Прикладное образование",
+            tag: "ШАХТА 01 · ГОЛУБОЙ ХРУСТАЛЬ · ДЛЯ СПЕЦИАЛИСТОВ И УЧЁНЫХ",
+            title: "Лифт 01: Прикладное образование",
+            ex: "Пример пассажира: врач, инженер, преподаватель вуза или управленец, обновляющий квалификацию за 8 недель",
             steps: [
-              { lbl: "Кто заходит на 1-м этаже", txt: "Врачи, инженеры, педагоги, исследователи, управленцы с базовым высшим или средним профобразованием (85–90% общества, не только бизнесмены).", gold: false },
-              { lbl: "Механика подъёма (6–8 недель)", txt: "Короткие прикладные модули достраивают актуальные компетенции без потери 4 лет на второй диплом и отменяют «штраф за декрет».", gold: false },
-              { lbl: "Сито и выход на 4-й этаж", txt: "Защита прикладного кейса перед комиссией профессоров → госудостоверение ДПО + международный сертификат престижных вузов БРИКС+.", gold: true }
+              { lbl: "Двери 1-го этажа (Вход)", txt: "Открыт для 85–90% образованных людей общества, которые растут как сильные профи и учёные, не уходя в частный бизнес.", gold: false },
+              { lbl: "Кабина и подъёмный механизм", txt: "Короткие интенсивные программы (72 ак. часа) поверх базового диплома с практическими наставниками.", gold: false },
+              { lbl: "Сито Сорокина и выход на 4 этаж", txt: "Защита прикладного решения перед комиссией профессоров → сертификат консорциума топ-вузов БРИКС+ и рост ранга.", gold: true }
             ]
           },
           sh2: {
-            tag: "ШАХТА 02 · ЭКОНОМИЧЕСКАЯ СУБЪЕКТНОСТЬ",
-            title: "Новое бизнес-мышление и предпринимательство",
+            tag: "ШАХТА 02 · ТЁПЛЫЙ ЯНТАРЬ · СОЗИДАНИЕ ПРОДУКТОВ",
+            title: "Лифт 02: Новое бизнес-мышление и предпринимательство",
+            ex: "Пример пассажира: мастер, самозанятый или руководитель проекта, собирающий масштабируемую компанию",
             steps: [
-              { lbl: "Кто заходит на 1-м этаже", txt: "Самозанятые, мастера, авторы локальных проектов и специалисты, упёршиеся в потолок наёмного исполнения.", gold: false },
-              { lbl: "Механика подъёма", txt: "Выход из одиночной самозанятости выживания в продуктовое мышление, сетевую кооперацию и управляемые малые компании.", gold: false },
-              { lbl: "Сито и выход на 4-й этаж", txt: "Работающая финансовая модель, первые контракты и включение предприятия в партнёрские цепочки сбыта.", gold: true }
+              { lbl: "Двери 1-го этажа (Вход)", txt: "Люди с ремеслом, локальной практикой или продуктовой идеей, запертые в одиночной самозанятости.", gold: false },
+              { lbl: "Кабина и подъёмный механизм", txt: "Сборка твёрдой продуктовой линейки, финансовой модели и объединение в сетевые отраслевые кооперативы.", gold: false },
+              { lbl: "Сито Сорокина и выход на 4 этаж", txt: "Реальная выручка, подтверждённое качество и выход на этаж собственника устойчивого бизнеса.", gold: true }
             ]
           },
           sh3: {
-            tag: "ШАХТА 03 · ТЕХНОЛОГИЧЕСКОЕ УСИЛЕНИЕ (ИИ — ОДИН РАЗ)",
-            title: "Управление ИИ-системами",
+            tag: "ШАХТА 03 · АМЕТИСТ И САПФИР · ИИ СТРОГО ОДИН РАЗ",
+            title: "Лифт 03: Управление ИИ",
+            ex: "Пример пассажира: аналитик, юрист, маркетолог или исследователь, возглавивший штат из 30 цифровых агентов",
             steps: [
-              { lbl: "Кто заходит на 1-м этаже", txt: "Представитель любой профессии или малого дела, чью ручную рутину начинают теснить алгоритмы.", gold: false },
-              { lbl: "Механика подъёма", txt: "Переход в позицию над алгоритмом: один человек учится управлять оркестром из 20–50 специализированных агентов как собственным штатом.", gold: false },
-              { lbl: "Сито и выход на 4-й этаж", txt: "Внедрённый контур автоматизации с десятикратным ростом производительности человека или малой команды.", gold: true }
+              { lbl: "Двери 1-го этажа (Вход)", txt: "Представители любых интеллектуальных профессий, чьи ручные операции забирают алгоритмы.", gold: false },
+              { lbl: "Кабина и подъёмный механизм", txt: "Переход из «рук-исполнителя» в архитектора и контролёра систем цифровых агентов с соблюдением защиты данных.", gold: false },
+              { lbl: "Сито Сорокина и выход на 4 этаж", txt: "Работающий контур управления с ростом личной продуктивности в 5–10 раз.", gold: true }
             ]
           },
           sh4: {
-            tag: "ШАХТА 04 · МАСШТАБ БЕЗ ОТРЫВА ОТ РОДИНЫ",
-            title: "Международность (коридор БРИКС+)",
+            tag: "ШАХТА 04 · ИЗУМРУД БРИКС+ · МАСШТАБ БЕЗ ЭМИГРАЦИИ",
+            title: "Лифт 04: Международность",
+            ex: "Пример пассажира: региональная компания или кафедра из Нижнего Новгорода, Бушира, Пуны или Шэньчжэня",
             steps: [
-              { lbl: "Кто заходит на 1-м этаже", txt: "Региональные предприятия, университетские лаборатории, авторы образовательных и технологических продуктов.", gold: false },
-              { lbl: "Механика подъёма", txt: "Доверенные университетские и деловые мосты РФ — Китай — Индия — Иран — Бразилия — ЮАР и снятие языкового барьера без эмиграции.", gold: false },
-              { lbl: "Сито и выход на 4-й этаж", txt: "Совместный проект, научная кооперация или экспортная сделка минимум в 2+ странах БРИКС+ из родного города.", gold: true }
+              { lbl: "Двери 1-го этажа (Вход)", txt: "Локальные команды, лаборатории и производители, упёршиеся в ёмкость рынка своего города.", gold: false },
+              { lbl: "Кабина и подъёмный механизм", txt: "Доверенный коридор вузов и деловых палат стран БРИКС+, многоязычная коммуникация и партнёрские шлюзы.", gold: false },
+              { lbl: "Сито Сорокина и выход на 4 этаж", txt: "Экспортный контракт или совместная научная разработка в 2+ странах БРИКС+ без переезда из родной страны.", gold: true }
             ]
           },
           sh5: {
-            tag: "ШАХТА 05 · ВРЕМЯ СЕМЬИ И НОВАЯ ИНДУСТРИЯ",
-            title: "Экономика заботы (Care & Longevity)",
+            tag: "ШАХТА 05 · КОРАЛЛ И ЗОЛОТО · ВРЕМЯ ЖИЗНИ И ДОЛГОЛЕТИЕ",
+            title: "Лифт 05: Экономика заботы",
+            ex: "Пример: цифровая платформа проверенных помощников семьи, детского развития и активного долголетия старших",
             steps: [
-              { lbl: "Зачем нужна абсолютно всем", txt: "Без разгрузки быта, ухода за детьми и старшими человек сгорает на полпути в любой другой шахте — сервисы заботы возвращают семье время.", gold: false },
-              { lbl: "Механика подъёма как отрасли", txt: "Превращает домашний труд в технологический рынок семейного менеджмента, развития детей, превентивного здоровья и долголетия.", gold: false },
-              { lbl: "Сито и выход на 4-й этаж", txt: "Сертифицированные платформенные сервисы заботы с высоким доверием семей и устойчивой выручкой.", gold: true }
+              { lbl: "Двойное назначение шахты", txt: "Возвращает свободные часы жизни всем работающим семьям и открывает огромный новый сервисный рынок.", gold: false },
+              { lbl: "Кабина и подъёмный механизм", txt: "Профессионализация, стандарты доверия и платформенная сборка услуг заботы о детях, доме и здоровье родителей.", gold: false },
+              { lbl: "Сито Сорокина и выход на 4 этаж", txt: "Сертифицированные сервисы заботы с проверенной репутацией и устойчивым социальным эффектом.", gold: true }
             ]
           }
         },
@@ -1411,20 +1551,15 @@
 (Команда №1 международной программы «Женщина-лидер. БРИКС», Мастерская управления «Сенеж»)
 
 ПИСЬМО О НАМЕРЕНИЯХ
-о вхождении в академический консорциум пилотной международной программы микроквалификаций BRICS+ Executive Micro-Credential
 
-[Полное наименование университета / института ДПО / факультета, страна] подтверждает интерес к вхождению в академический консорциум пилотной программы повышения квалификации (72 академических часа, онлайн), разрабатываемой командой BRICS WOMEN FUTURE к 100-летию труда П. А. Сорокина «Социальная мобильность» (1927–2027).
-
-При запуске пилотного потока в 2027 году наша сторона готова рассмотреть участие в трёх форматах:
+[Полное наименование университета / института ДПО / факультета, страна] подтверждает интерес к вхождению в академический консорциум пилотной программы повышения квалификации (72 академических часа, онлайн), разрабатываемой командой BRICS WOMEN FUTURE к 100-летию труда П. А. Сорокина «Социальная мобильность» (1927–2027):
 1. Проведение одного авторского онлайн-модуля (4–6 ак. часов) силами преподавателя нашего университета.
 2. Участие представителя университета в международной комиссии на финальной онлайн-защите прикладных проектов.
 3. Согласование макета совместного сертификата BRICS+ Executive Micro-Credential Certificate.
 
-Контактное лицо для координации: [ФИО, степень, должность, контакты].
-
 Письмо подтверждает академическую поддержку проекта для очной защиты в Мастерской управления «Сенеж» в феврале 2027 года и не создаёт финансовых обязательств до подписания отдельного договора.`,
-        pitchTitle: "Архитектура 5 шахт и 5 граней лидерства (для чата)",
-        pitchBody: `Универсальная архитектура социальных лифтов BRICS WOMEN FUTURE (1927 → 2027 → 2035) — расширена для всех:
+        pitchTitle: "Тезисы архитектуры 5 шахт и женского лидерства (для чата)",
+        pitchBody: `Архитектура социальных лифтов BRICS WOMEN FUTURE (1927 → 2027 → 2035) — расширена для всех:
 
 Несущий фундамент: «Семья как команда, команда как семья».
 
@@ -1433,378 +1568,179 @@
 2. Новое бизнес-мышление и предпринимательство (от одиночного выживания к продуктам и сетевой кооперации).
 3. Управление ИИ (переход из ручного исполнителя в архитектора команд цифровых агентов).
 4. Международность (выход в науку и рынки стран БРИКС+ без эмиграции).
-5. Экономика заботы (освобождение времени всех семей + новая технологическая индустрия развития детей и долголетия старших).`
+5. Экономика заботы (освобождение времени всех семей + новая индустрия развития детей и долголетия старших).`
       },
 
       en: {
         dir: "ltr",
-        brandSub: "Team 1 · Senezh Management Workshop · 5 New Social Mobility Shafts for All",
-        nav3d: "3D Elevator Building",
-        navShafts: "5 New Shafts",
+        brandSub: "Team 1 · Senezh Management Workshop · Detailed 3D Architectural Model of 5 Mobility Shafts",
+        nav3d: "3D Building Model",
+        navShafts: "5 Shaft Passports",
         navLead: "5 Leadership Facets",
-        navCert: "3D University Certificate",
-        kicker: "CENTENARY OF P. A. SOROKIN (1927-2027) → UNIVERSAL 2035 MOBILITY ARCHITECTURE",
+        navCert: "University Certificate",
+        kicker: "CENTENARY OF P. A. SOROKIN (1927-2027) · UNIVERSAL MODEL FOR ALL",
         h1Title: "Five New Social Mobility Shafts on the Foundation 'Family as a Team, Team as a Family'",
-        heroThesis: "\"In 2027, Pitirim Sorokin's classic theory of social elevators turns 100. By 2035, automation will close the lower rungs of legacy office ladders. We build a universal 5-shaft mobility architecture on the foundation 'Family as a Team, Team as a Family'—where women's leadership acts as an integrative force for individuals, families, and teams across BRICS+.\"",
-        heroThesisSub: "Core Strategic Defense Thesis · Team 1 · February 2027",
-        btnAll: "Full Building (1927 vs 5 Shafts)",
-        btnOld: "Broken Legacy Stairs",
-        btnS1: "Shaft 1 · Applied Education",
-        btnS2: "Shaft 2 · Entrepreneurship",
-        btnS3: "Shaft 3 · AI Governance",
-        btnS4: "Shaft 4 · Internationality",
-        btnS5: "Shaft 5 · Care Economy",
-        hint3d: "Drag to rotate the 3D building · Click any of the 5 transparent elevator shafts",
-        btnSpin: "⟳ Auto-Rotate",
-        secShaftsNum: "ARCHITECTURAL LAYER I · UNIVERSAL MODEL FOR ALL",
-        secShaftsTitle: "Foundation & 5 New Social Mobility Shafts (2027 → 2035)",
-        btnAtlas: "Interactive BRICS+ Country Atlas (7 Languages) →",
-        foundHead: "LOAD-BEARING FOUNDATION: 'Family as a Team, Team as a Family'",
-        foundText: "The shared cultural code of BRICS+: multi-generational families operate as strategic development teams, while project teams build on mutual support and long-term trust—verified at the top by Sorokin's merit sieve.",
-        sh1Num: "SHAFT 01",
-        sh1Title: "Applied Education",
-        sh1Body: "Short 6-8 week applied micro-credentials stacked onto degrees or professions under prestigious university seals—serving specialists, scholars, doctors, engineers, and managers.",
-        sh2Num: "SHAFT 02",
-        sh2Title: "New Business Mindset & Entrepreneurship",
-        sh2Body: "Moving from routine execution and solo survival work to product authorship, co-operatives, and networked enterprises.",
-        sh3Num: "SHAFT 03",
-        sh3Title: "AI Orchestration",
-        sh3Body: "One dedicated technology shaft: elevating people from manual routine executors to directors of multi-agent workflows.",
-        sh4Num: "SHAFT 04",
-        sh4Title: "Internationality (BRICS+ Corridor)",
-        sh4Body: "Direct entry for specialists, university labs, and small firms into joint projects and markets across 10+ BRICS+ countries without emigration.",
-        sh5Num: "SHAFT 05",
-        sh5Title: "Care Economy",
-        sh5Body: "A dual elevator: frees vital family time from domestic overload for everyone while building a high-growth child development, health, and longevity sector.",
-        secLeadNum: "ARCHITECTURAL LAYER II · WOMEN'S LEADERSHIP AS INTEGRATOR",
-        secLeadTitle: "Formula & 5 Facets of Women's Leadership in BRICS WOMEN FUTURE",
-        btnOpenPitch: "Copy Summary for Chat",
-        leadFormula: "Women's leadership in BRICS WOMEN FUTURE is a woman's capacity to author and direct her own enterprise, research, or civic project through modern technology, prestigious continuous education, and international cooperation—where her growth strengthens her family and opens upward mobility for others around her.",
-        f1Title: "Strategist Without Burnout",
-        f1Body: "Delegating routine to digital systems and relieving domestic overload via Care Economy services to focus on strategy, science, and people.",
-        f2Title: "Leadership of Real Creation",
-        f2Body: "Following Pitirim Sorokin, true status comes from verified results over office titles: from a local lab or firm to an international enterprise.",
-        f3Title: "With Family, Never at Its Expense",
-        f3Body: "Guiding children's educational routes, elders' support, and cultural roots: family gives resilience while growth secures the family's future.",
-        f4Title: "Bridge Diplomacy of Trust",
-        f4Body: "Horizontal peer-to-peer coalitions, emotional intelligence, mediation, and linking universities with business across BRICS+ cultures.",
-        f5Title: "The Returned Elevator",
-        f5Body: "Once you rise, open the mobility route for dozens next through real stories, mentorship, and shared cross-border value chains.",
-        sec3Num: "ARCHITECTURAL LAYER III · INSTITUTIONAL SOROKIN SIEVE",
-        sec3Title: "The Dual-Key Model: BRICS+ University Consortium Certificate",
-        btnOpenLoi: "University Letter of Intent (LOI Template)",
-        certTitle: "BRICS+ EXECUTIVE MICRO-CREDENTIAL",
-        certCourse: "Applied Competencies, New Entrepreneurship & Cross-Border Cooperation in BRICS+ · 72 Academic Hours (8 Weeks)",
-        certSieve: "✓ Sorokin Merit Sieve Passed: Working project defended before the international university board",
-        certDual: "State Continuing-Ed Registry + BRICS+ QR Ledger",
-        k1Title: "Key 1 · State Continuing-Ed Diploma (RU / EAEU)",
-        k1Body: "72 academic hours issued by the licensed Russian anchor university and logged in the state registry within 3-5 weeks.",
-        k2Title: "Key 2 · Joint BRICS+ Consortium Certificate",
-        k2Body: "Under a short MoU, each partner university contributes one 4-6h online module and one defense-board professor at zero IT cost.",
-        th1: "Pilot Module (8 Weeks / 72 Hours)",
-        th2: "Hours",
-        th3: "Defended Output ('Sorokin Sieve')",
-        r1c1: "01 · Applied Competencies & Systems Control",
-        r1c3: "Working workflow configured for the participant's profession, research, or firm",
-        r2c1: "02 · New Business Mindset & Product Packaging",
-        r2c3: "Financial and product model ready for partner scale",
-        r3c1: "03 · BRICS+ Corridor & University Board Defense",
-        r3c3: "Cooperation plan across 2+ BRICS+ nations & live case defense",
-        g1Role: "Institutional Host & Moderation",
-        g1Text: "'Woman Leader. BRICS' (Senezh Workshop), Team 1. Moderator: Evgeny Solomatin. Co-moderator: Prof. Irina Petrova, D.Sc. (UNN).",
-        g2Role: "Target 2027 University Consortium",
-        g2Text: "Lobachevsky University, MSU & Shenzhen MSU-BIT (RU/CN), National Skills University (Iran, Dr. Sepideh Yousefvand), BRICS+ network schools.",
-        g3Role: "Technology Operator",
-        g3Text: "Jupiter Group LLC & InKadr Educational Agency (founded by Zinaida Jupiter, DBA).",
-        btnCopy: "Copy Text",
-        btnClose: "Close",
-        copied: "Copied ✓",
+        heroThesis: "\"In 2027, Pitirim Sorokin's classic theory of social elevators turns 100. By 2035, automation will close the lower rungs of legacy office ladders. We build a bright, universal 5-shaft mobility architecture on the foundation 'Family as a Team, Team as a Family'—serving individuals, families, and teams across BRICS+.\"",
+        heroThesisSub: "Strategic Defense Thesis · Team 1 · February 2027",
+        btnAll: "Full 3D Pavilion",
+        btnFound: "Foundation & Colonnade",
+        btnOld: "Broken 1927 Stairs",
+        btnS1: "01 · Applied Education",
+        btnS2: "02 · Entrepreneurship",
+        btnS3: "03 · AI Governance",
+        btnS4: "04 · Internationality",
+        btnS5: "05 · Care Economy",
+        hint3d: "Drag to rotate 360° · Scroll or press ＋/－ to inspect sheaves, cables, doors, and passengers",
+        btnSpin: "⟳ Orbit",
         pins: {
-          oldStairs: "1927→2035 · Broken Legacy Stairs (-70%)",
+          oldStairs: "1927 Stairs · Floors 2-3 Rupture (-70%)",
           foundation: "Foundation · Family as Team, Team as Family",
-          sieve: "4th-Floor Gate · Sorokin Merit Sieve",
-          sh1: "1 · Applied Education",
-          sh2: "2 · Entrepreneurship",
-          sh3: "3 · AI Governance",
-          sh4: "4 · Internationality",
-          sh5: "5 · Care Economy"
+          sieve: "4th-Floor Terrace · Sorokin Sieve & University Rotunda",
+          sh1: "01 · Applied Education",
+          sh2: "02 · Entrepreneurship",
+          sh3: "03 · AI Governance",
+          sh4: "04 · Internationality",
+          sh5: "05 · Care Economy"
         },
         inspect: {
           all: {
-            tag: "3D BUILDING OVERVIEW · 4 FLOORS & 5 NEW SHAFTS",
-            title: "Universal 2035 Social Mobility Building",
+            tag: "SUNLIT 3D ARCHITECTURAL PAVILION · 4 FLOORS & 5 ELEVATORS",
+            title: "Universal 2035 Social Mobility Pavilion",
+            ex: "Model details: marble entrance stairs · 12-pillar colonnade · 5 glass shafts with sheaves, cables, counterweights & passengers",
             steps: [
-              { lbl: "Load-Bearing Plinth", txt: "'Family as a Team, Team as a Family'—the shared foundation sustaining people across every stage of growth.", gold: false },
-              { lbl: "Broken Stairs on Left (1927 → 2035)", txt: "The old 10-year junior office staircase breaks on Floors 2-3 as up to 70% of routine work shifts to automation.", gold: false },
-              { lbl: "5 Transparent Elevator Shafts", txt: "1. Applied Education · 2. Business Mindset · 3. AI · 4. Internationality · 5. Care Economy.", gold: false },
-              { lbl: "Top Golden Gate ('Sorokin Sieve')", txt: "All 5 elevator cabins exit onto Floor 4 strictly by proving a real working deliverable.", gold: true }
-            ]
-          },
-          oldStairs: {
-            tag: "LEFT WING · LEGACY STAIRCASE RUPTURE (1927 → 2035)",
-            title: "Why Climbing Bottom-Up by Routine No Longer Works",
-            steps: [
-              { lbl: "Floor 1 (Degree Held)", txt: "Graduates enter Floor 1 with university or vocational diplomas.", gold: false },
-              { lbl: "Floors 2-3 Void (-70%)", txt: "Primary accounting, standard legal drafts, translation, and reporting automate—eliminating junior hiring.", gold: false },
-              { lbl: "Bridging the Gap", txt: "The 5 transparent elevator shafts carry people straight across the missing junior rungs to Floor 4.", gold: true }
+              { lbl: "Marble Podium & Colonnade", txt: "Load-bearing plinth 'Family as a Team, Team as a Family' with scale figures entering the grand lobby.", gold: false },
+              { lbl: "Left Wing (Broken Legacy Stairs)", txt: "The 10-year routine office staircase stops at Floor 2 behind safety barriers as routine tasks automate.", gold: false },
+              { lbl: "5 Crystal-and-Brass Elevator Shafts", txt: "Each shaft features landing doors, rooftop traction sheaves, steel cables, counterweights, and illuminated passenger cabins.", gold: false },
+              { lbl: "4th-Floor Terrace & University Rotunda", txt: "Golden 'Sorokin Sieve' portals release verified graduates onto the BRICS+ University Consortium terrace.", gold: true }
             ]
           },
           foundation: {
-            tag: "FOUNDATION SLAB · BRICS+ CULTURAL CODE",
+            tag: "GRAND PODIUM & COLONNADE · BRICS+ CULTURAL CODE",
             title: "'Family as a Team, Team as a Family'",
+            ex: "Travertine podium, grand 5-step entrance, 12 fluted columns, and family/team scale figures",
             steps: [
-              { lbl: "Why Foundation, Not Nepotism", txt: "Family and team never bypass merit—they supply resilience and trust while Sorokin's sieve verifies real output at the top.", gold: false },
-              { lbl: "Family as a Team", txt: "Three generations co-design educational, health, and enterprise routes together.", gold: false },
-              { lbl: "Team as a Family", txt: "Work teams operate on long-term trust and mutual backing rather than burnout.", gold: true }
+              { lbl: "Support Without Nepotism", txt: "Family and team supply energy, trust, and stability at entry while Sorokin's merit sieve tests real results at the top.", gold: false },
+              { lbl: "Multi-Generational Team", txt: "Three active generations align educational tracks, elders' longevity, and enterprise resilience.", gold: true }
+            ]
+          },
+          oldStairs: {
+            tag: "LEFT WING · 1927 LADDER EXHAUSTION",
+            title: "Rupture of Junior Office Rungs on Floors 2-3",
+            ex: "Scale graduate figure stops on the 2nd-floor landing before the missing upper flights",
+            steps: [
+              { lbl: "Floor 1 Open, Floors 2-3 Closed", txt: "Routine accounting, contracts, translation, and reporting automate—removing the old junior training ground.", gold: true }
             ]
           },
           sieve: {
-            tag: "UPPER GATE TO FLOOR 4 · P. A. SOROKIN",
-            title: "'Sorokin Merit Sieve' — Real Deliverable Gate",
+            tag: "4TH-FLOOR GOLDEN PORTALS & UNIVERSITY ROTUNDA",
+            title: "'Sorokin Merit Sieve' & Dual-Key Credential",
+            ex: "Golden portal rings below Floor 4 and the BRICS+ University Consortium rotunda dome",
             steps: [
-              { lbl: "Sorokin's Principle", txt: "Without an honest quality filter, social mobility stagnates. Upward exit requires verified contribution.", gold: false },
-              { lbl: "Dual-Key University Seal", txt: "Prestigious BRICS+ universities award the joint credential strictly for a defended working project.", gold: true }
+              { lbl: "Verified Deliverable Gate", txt: "Graduates exit onto the 4th-floor terrace strictly by defending a working project before international professors.", gold: true }
             ]
           },
           sh1: {
-            tag: "SHAFT 01 · SPECIALISTS, SCHOLARS & MANAGERS",
-            title: "Applied Education",
+            tag: "SHAFT 01 · SKY CRYSTAL · SPECIALISTS & SCHOLARS",
+            title: "Elevator 01: Applied Education",
+            ex: "Passenger profile: doctor, engineer, university researcher, or manager upgrading capabilities in 8 weeks",
             steps: [
-              { lbl: "Entry on Floor 1", txt: "Doctors, engineers, educators, researchers, and managers (the 85-90% who grow through mastery rather than founding firms).", gold: false },
-              { lbl: "6-8 Week Ascent", txt: "Focused applied modules stack modern capabilities onto existing degrees and erase caregiving career penalties.", gold: false },
-              { lbl: "Floor 4 Exit", txt: "Board defense → official continuing-education diploma + joint BRICS+ University Consortium Certificate.", gold: true }
+              { lbl: "Entry & Ascent", txt: "Serves the 85-90% of professionals growing in mastery via 72-hour university-sealed modules without 4-year delays.", gold: true }
             ]
           },
           sh2: {
-            tag: "SHAFT 02 · ECONOMIC AUTHORSHIP",
-            title: "New Business Mindset & Entrepreneurship",
+            tag: "SHAFT 02 · WARM AMBER · PRODUCT AUTHORSHIP",
+            title: "Elevator 02: New Business Mindset & Entrepreneurship",
+            ex: "Passenger profile: solo practitioner or founder scaling into networked co-operatives",
             steps: [
-              { lbl: "Entry on Floor 1", txt: "Self-employed practitioners, craftspeople, and professionals hitting the ceiling of salaried execution.", gold: false },
-              { lbl: "Ascent Mechanics", txt: "Shifting from isolated survival work to scalable product design and networked micro-enterprises.", gold: false },
-              { lbl: "Floor 4 Exit", txt: "Validated unit economics, real contracts, and integration into partner value chains.", gold: true }
+              { lbl: "Entry & Ascent", txt: "Moves founders from isolated survival work to validated unit economics and shared distribution chains.", gold: true }
             ]
           },
           sh3: {
-            tag: "SHAFT 03 · DEDICATED TECH CHANNEL (AI ONCE)",
-            title: "AI Orchestration",
+            tag: "SHAFT 03 · SAPPHIRE VIOLET · AI ONCE",
+            title: "Elevator 03: AI Governance",
+            ex: "Passenger profile: domain specialist directing 30 autonomous digital agents",
             steps: [
-              { lbl: "Entry on Floor 1", txt: "Specialists and founders across any field whose manual routine faces algorithmic displacement.", gold: false },
-              { lbl: "Ascent Mechanics", txt: "Moving above the algorithm: directing 20-50 specialized agents as an autonomous digital department.", gold: false },
-              { lbl: "Floor 4 Exit", txt: "Deployed workflow delivering 10× output for an individual or small team.", gold: true }
+              { lbl: "Entry & Ascent", txt: "Elevates humans above routine execution into directors of multi-agent workflows with 10× output.", gold: true }
             ]
           },
           sh4: {
-            tag: "SHAFT 04 · SCALE WITHOUT EMIGRATION",
-            title: "Internationality (BRICS+ Corridor)",
+            tag: "SHAFT 04 · BRICS+ EMERALD · ZERO EMIGRATION",
+            title: "Elevator 04: Internationality",
+            ex: "Passenger profile: regional enterprise or university lab scaling across 10+ BRICS+ markets from home",
             steps: [
-              { lbl: "Entry on Floor 1", txt: "Regional businesses, university research groups, and educational or tech creators.", gold: false },
-              { lbl: "Ascent Mechanics", txt: "Trusted university and trade bridges across Russia, China, India, Iran, Brazil, and South Africa with zero brain-drain.", gold: false },
-              { lbl: "Floor 4 Exit", txt: "Active joint research or export operations across 2+ BRICS+ countries from home.", gold: true }
+              { lbl: "Entry & Ascent", txt: "Connects local teams to trusted BRICS+ academic and export corridors without brain-drain.", gold: true }
             ]
           },
           sh5: {
-            tag: "SHAFT 05 · FAMILY TIME & NEW INDUSTRY",
-            title: "Care Economy (Care & Longevity)",
+            tag: "SHAFT 05 · CORAL GOLD · TIME & LONGEVITY",
+            title: "Elevator 05: Care Economy",
+            ex: "Passenger profile: trusted family-support, child-development, and active-longevity platforms",
             steps: [
-              { lbl: "Why Essential for Everyone", txt: "Without relieving domestic and caregiving overload, people burn out mid-climb in every other shaft.", gold: false },
-              { lbl: "Ascent as a High-Tech Sector", txt: "Transforms domestic care into a formal industry of family navigation, child development, and active longevity.", gold: false },
-              { lbl: "Floor 4 Exit", txt: "Trusted platform care services freeing millions of hours and building sustainable enterprises.", gold: true }
+              { lbl: "Dual Mobility Effect", txt: "Frees vital hours for every working family while building a formal high-tech care and longevity sector.", gold: true }
             ]
           }
         },
         loiTitle: "University Letter of Intent (LOI Template)",
-        loiBody: `On Official University or Faculty Letterhead
-Ref. No. ______ | Date: ____________, 2027
-
-To the Project Board of BRICS WOMEN FUTURE
-Team 1, International "Woman Leader. BRICS" Program, Senezh Management Workshop
-
-LETTER OF INTENT
-
-[University or Faculty Name, Country] states its interest in joining the academic consortium for the 72-hour online pilot program marking the centenary of Pitirim Sorokin's Social Mobility (1927-2027):
-1. Delivering one 4-6 academic hour online module taught by our faculty.
-2. Delegating one professor to the international final project defense board.
-3. Co-designing the joint BRICS+ Executive Micro-Credential Certificate.
-
-This letter confirms academic endorsement for the February 2027 Senezh presentation with no binding financial obligation prior to a separate agreement.`,
-        pitchTitle: "5 Mobility Shafts & Foundation Summary",
-        pitchBody: `Universal Social Mobility Architecture (1927 → 2027 → 2035) — Expanded for All:
-Foundation: "Family as a Team, Team as a Family".
-5 New Elevator Shafts (verified by Sorokin's Merit Sieve):
-1. Applied Education (6-8 week micro-credentials with prestigious BRICS+ university seals).
-2. New Business Mindset & Entrepreneurship.
-3. AI Orchestration.
-4. Internationality (BRICS+ corridor without emigration).
-5. Care Economy (freeing family time + new longevity & child-development industry).`
+        loiBody: `LETTER OF INTENT — BRICS+ Executive Micro-Credential Pilot (72 Academic Hours, Online) marking the centenary of P. A. Sorokin's Social Mobility (1927-2027).`,
+        pitchTitle: "5 Mobility Shafts Summary",
+        pitchBody: `Foundation: "Family as a Team, Team as a Family".\n5 Shafts: 1. Applied Education · 2. Entrepreneurship · 3. AI Governance · 4. Internationality · 5. Care Economy.`
       },
 
       fa: {
         dir: "rtl",
-        brandSub: "تیم ۱ · کارگاه مدیریت «سنژ» · ۵ مسیر جدید آسانسور اجتماعی برای همگان",
-        nav3d: "ساختمان سه‌بعدی آسانسورها",
-        navShafts: "۵ مسیر صعود",
+        brandSub: "تیم ۱ · کارگاه مدیریت «سنژ» · ماکت معماری سه‌بعدی ۵ مسیر جدید آسانسور اجتماعی",
+        nav3d: "ماکت سه‌بعدی ساختمان",
+        navShafts: "شناسنامه ۵ مسیر",
         navLead: "۵ بُعد رهبری",
-        navCert: "گواهینامه سه‌بعدی دانشگاهی",
-        kicker: "صدمین سالگرد نظریه سوروکین (۱۹۲۷–۲۰۲۷) ← معماری فراگیر تحرک اجتماعی ۲۰۳۵",
+        navCert: "گواهینامه دانشگاهی",
+        kicker: "صدمین سالگرد نظریه سوروکین (۱۹۲۷–۲۰۲۷) · الگوی فراگیر برای همگان",
         h1Title: "پنج مسیر جدید آسانسور اجتماعی بر شالوده «خانواده همچون تیم، تیم همچون خانواده»",
-        heroThesis: "«در سال ۲۰۲۷ صد سال از نظریه آسانسورهای اجتماعی پیتیریم سوروکین می‌گذرد. تا سال ۲۰۳۵ اتوماسیون طبقات آغازین پله‌های اداری قدیم را می‌بندد. ما معماری فراگیری از ۵ مسیر صعود جدید بر شالوده \"خانواده همچون تیم، تیم همچون خانواده\" می‌سازیم که برای همه افراد، خانواده‌ها و تیم‌های بریکس‌پلاس کارآمد است.»",
+        heroThesis: "«در سال ۲۰۲۷ صد سال از نظریه آسانسورهای اجتماعی پیتیریم سوروکین می‌گذرد. ما معماری روشن و فراگیری از ۵ مسیر صعود جدید بر شالوده \"خانواده همچون تیم، تیم همچون خانواده\" برای همه افراد، خانواده‌ها و تیم‌های بریکس‌پلاس می‌سازیم.»",
         heroThesisSub: "تز راهبردی دفاع نهایی تیم ۱ · فوریه ۲۰۲۷",
-        btnAll: "نمای کل ساختمان (۵ مسیر)",
-        btnOld: "گسست پله‌های قدیمی",
-        btnS1: "مسیر ۱ · آموزش کاربردی",
-        btnS2: "مسیر ۲ · کارآفرینی نوین",
-        btnS3: "مسیر ۳ · هوش مصنوعی",
-        btnS4: "مسیر ۴ · بین‌المللی‌سازی",
-        btnS5: "مسیر ۵ · اقتصاد مراقبت",
-        hint3d: "ساختمان سه‌بعدی را بچرخانید · روی هر یک از ۵ آسانسور شیشه‌ای کلیک کنید",
-        btnSpin: "⟳ چرخش خودکار",
-        secShaftsNum: "سطح معماری اول · الگوی فراگیر برای همگان",
-        secShaftsTitle: "شالوده و ۵ مسیر جدید آسانسورهای اجتماعی (۲۰۲۷ ← ۲۰۳۵)",
-        btnAtlas: "اطلس تعاملی کشورهای بریکس‌پلاس (۷ زبان) ←",
-        foundHead: "شالوده باربر: «خانواده همچون تیم، تیم همچون خانواده»",
-        foundText: "رمز فرهنگی بریکس‌پلاس: خانواده چندنسلی مانند یک تیم راهبردی عمل می‌کند و تیم کاری بر پایه اعتماد و پشتیبانی متقابل ساخته می‌شود و در طبقه بالا با «غربال شایستگی سوروکین» سنجیده می‌شود.",
-        sh1Num: "مسیر ۰۱",
-        sh1Title: "آموزش کاربردی",
-        sh1Body: "خرده‌مهارت‌های فشرده ۶ تا ۸ هفته‌ای با مهر دانشگاه‌های تراز اول برای متخصصان، پژوهشگران، پزشکان، مهندسان و مدیران.",
-        sh2Num: "مسیر ۰۲",
-        sh2Title: "تفکر نوین کسب‌وکار و کارآفرینی",
-        sh2Body: "گذار از نقش مجری صرف و خوداشتغالی منفرد به آفرینش محصول و کارآفرینی شبکه‌ای مقیاس‌پذیر.",
-        sh3Num: "مسیر ۰۳",
-        sh3Title: "راهبری هوش مصنوعی",
-        sh3Body: "تنها مسیر فناورانه: ارتقای انسان از مجری کارهای روتین به معمار و راهبر سامانه‌ها و عامل‌های دیجیتال.",
-        sh4Num: "مسیر ۰۴",
-        sh4Title: "بین‌المللی‌سازی (کریدور بریکس+)",
-        sh4Body: "ورود مستقیم متخصصان، آزمایشگاه‌ها و شرکت‌های کوچک به بازار و همکاری بیش از ۱۰ کشور بریکس‌پلاس بدون مهاجرت.",
-        sh5Num: "مسیر ۰۵",
-        sh5Title: "اقتصاد مراقبت",
-        sh5Body: "آسانسور دوگانه: آزادسازی زمان خانواده‌ها از بار خانگی و هم‌زمان ایجاد صنعت نوین رشد کودک، سلامت و سالمندی پویا.",
-        secLeadNum: "سطح معماری دوم · رهبری زنان به عنوان کانون همگرایی",
-        secLeadTitle: "فرمول و ۵ بُعد رهبری زنان در BRICS WOMEN FUTURE",
-        btnOpenPitch: "کپی خلاصه برای گفتگو",
-        leadFormula: "رهبری زنان در BRICS WOMEN FUTURE توانایی زن برای آفرینش و راهبری کسب‌وکار، پژوهش یا طرح اجتماعی خویش با تکیه بر فناوری روز، آموزش مستمر معتبر و هم‌افزایی بین‌المللی است؛ به‌گونه‌ای که رشد او خانواده را استوارتر سازد و آسانسور اجتماعی را به روی دیگران بگشاید.",
-        f1Title: "رهبری راهبردگر بدون فرسودگی",
-        f1Body: "واگذاری کارهای روتین به سامانه‌ها و کاهش بار خانگی با اقتصاد مراقبت، برای تمرکز بر راهبرد، دانش و انسان‌ها.",
-        f2Title: "رهبریِ آفرینش واقعی",
-        f2Body: "بر پایه دیدگاه سوروکین، جایگاه اصیل از خروجی آزمون‌پس‌داده برمی‌خیزد؛ از کسب‌وکار محلی و آزمایشگاه تا شرکت فراملی.",
-        f3Title: "همراه با خانواده، نه به بهای خانواده",
-        f3Body: "زن معمار مسیر آموزشی فرزندان و حامی بزرگان است؛ خانواده منبع انرژی او و رشد او پشتوانه خانواده است.",
-        f4Title: "دیپلماسی پیوند و اعتماد",
-        f4Body: "ائتلاف افقی برابر، هوش هیجانی و پیوند دادن دانشگاه‌ها و کسب‌وکارهای فرهنگ‌های گوناگون بریکس‌پلاس.",
-        f5Title: "رهبری آسانسور بازگردانده‌شده",
-        f5Body: "گشودن مسیر صعود برای ده‌ها نفر دیگر از طریق روایت‌های واقعی، منتورینگ و زنجیره‌های ارزش مشترک.",
-        sec3Num: "سطح معماری سوم · غربال نهادی سوروکین",
-        sec3Title: "مدل «دو کلیده»: گواهینامه کنسرسیوم دانشگاه‌های بریکس‌پلاس",
-        btnOpenLoi: "الگوی نامه همکاری دانشگاهی (LOI)",
-        certTitle: "BRICS+ EXECUTIVE MICRO-CREDENTIAL",
-        certCourse: "مهارت‌های کاربردی، کارآفرینی نوین و هم‌افزایی فراملی در بریکس‌پلاس · ۷۲ ساعت آموزشی (۸ هفته)",
-        certSieve: "✓ گذر از غربال سوروکین: دفاع موفق پروژه کاربردی در برابر هیئت داوران دانشگاهی بین‌المللی",
-        certDual: "ثبت رسمی دولتی + دفتر کل دیجیتال QR بریکس‌پلاس",
-        k1Title: "کلید ۱ · گواهینامه رسمی آموزش تکمیلی",
-        k1Body: "۷۲ ساعت آموزشی از دانشگاه معین دارای مجوز رسمی با تصویب ۳ تا ۵ هفته‌ای در شورای دانشگاه.",
-        k2Title: "کلید ۲ · گواهینامه مشترک بین‌المللی بریکس+",
-        k2Body: "مشارکت هر دانشگاه همکار بر پایه تفاهم‌نامه: ۱ ماژول آنلاین (۴ تا ۶ ساعت) و ۱ استاد داور در جلسه دفاع نهایی.",
-        th1: "ماژول دوره (۸ هفته / ۷۲ ساعت)",
-        th2: "ساعت",
-        th3: "خروجی قابل دفاع («غربال سوروکین»)",
-        r1c1: "۰۱ · مهارت‌های کاربردی و راهبری سامانه‌ها",
-        r1c3: "چرخه کاری مستقرشده برای حرفه، پژوهش یا کسب‌وکار فراگیر",
-        r2c1: "۰۲ · تفکر نوین کسب‌وکار و بسته‌بندی محصول",
-        r2c3: "مدل مالی و محصول آماده مقیاس‌پذیری",
-        r3c1: "۰۳ · کریدور بریکس+ و دفاع در برابر اساتید",
-        r3c3: "برنامه همکاری در ۲+ کشور بریکس‌پلاس و دفاع زنده پروژه",
-        g1Role: "بستر نهادی و تسهیل‌گری",
-        g1Text: "برنامه «زن رهبر. بریکس» (کارگاه سنژ)، تیم ۱. تسهیل‌گر: یوگنی سولوماتین. هم‌تسهیل‌گر: پروفسور ایرینا پترووا.",
-        g2Role: "کنسرسیوم دانشگاهی هدف ۲۰۲۷",
-        g2Text: "دانشگاه لوباچفسکی، MSU و MSU-BIT شنژن (روسیه/چین)، دانشگاه ملی مهارت ایران (دکتر سپیده یوسف‌وند) و شبکه بریکس+.",
-        g3Role: "اپراتور فناوری",
-        g3Text: "شرکت «ژوپیتر گروپ» و آژانس آموزشی «این‌کادر» (بنیان‌گذار: زینائیدا ژوپیتر، DBA).",
-        btnCopy: "کپی متن",
-        btnClose: "بستن",
-        copied: "کپی شد ✓",
+        btnAll: "نمای کلی پاویون سه‌بعدی",
+        btnFound: "شالوده و ستون‌ها",
+        btnOld: "گسست پلکان ۱۹۲۷",
+        btnS1: "۰۱ · آموزش کاربردی",
+        btnS2: "۰۲ · کارآفرینی نوین",
+        btnS3: "۰۳ · راهبری هوش مصنوعی",
+        btnS4: "۰۴ · بین‌المللی‌سازی",
+        btnS5: "۰۵ · اقتصاد مراقبت",
+        hint3d: "ماکت سه‌بعدی را بچرخانید · با ＋/－ جزئیات قرقره‌ها، کابل‌ها، درها و مسافران را ببینید",
+        btnSpin: "⟳ چرخش",
         pins: {
-          oldStairs: "۱۹۲۷←۲۰۳۵ · گسست پله‌های قدیمی (‎-۷۰٪)",
+          oldStairs: "پلکان ۱۹۲۷ · گسست طبقات ۲–۳ (‎-۷۰٪)",
           foundation: "شالوده · خانواده همچون تیم، تیم همچون خانواده",
-          sieve: "درگاه طبقه ۴ · غربال شایستگی سوروکین",
-          sh1: "۱ · آموزش کاربردی",
-          sh2: "۲ · کارآفرینی نوین",
-          sh3: "۳ · هوش مصنوعی",
-          sh4: "۴ · بین‌المللی‌سازی",
-          sh5: "۵ · اقتصاد مراقبت"
+          sieve: "تراس طبقه ۴ · غربال سوروکین و گنبد دانشگاه‌ها",
+          sh1: "۰۱ · آموزش کاربردی",
+          sh2: "۰۲ · کارآفرینی نوین",
+          sh3: "۰۳ · راهبری هوش مصنوعی",
+          sh4: "۰۴ · بین‌المللی‌سازی",
+          sh5: "۰۵ · اقتصاد مراقبت"
         },
         inspect: {
           all: {
-            tag: "نمای کلی ساختمان سه‌بعدی · ۴ طبقه و ۵ آسانسور",
-            title: "ساختمان فراگیر آسانسورهای اجتماعی ۲۰۳۵",
+            tag: "پاویون معماری سه‌بعدی روشن · ۴ طبقه و ۵ آسانسور",
+            title: "ساختمان تحرک اجتماعی ۲۰۳۵ برای همگان",
+            ex: "جزئیات ماکت: پلکان مرمرین ورودی · ۱۲ ستون · ۵ آسانسور شیشه‌ای با قرقره، کابل، وزنه تعادل و مسافر",
             steps: [
-              { lbl: "شالوده یکپارچه", txt: "«خانواده همچون تیم، تیم همچون خانواده»؛ تکیه‌گاه مشترک در تمام مراحل رشد.", gold: false },
-              { lbl: "گسست پلکان قدیمی در چپ", txt: "پله‌های ۱۰ سال کار اداری روتین در طبقات ۲ و ۳ قطع شده است (واگذاری تا ۷۰٪ کار روتین به اتوماسیون).", gold: false },
-              { lbl: "۵ آسانسور شیشه‌ای موازی", txt: "۱. آموزش کاربردی · ۲. تفکر نوین کسب‌وکار · ۳. هوش مصنوعی · ۴. بین‌المللی‌سازی · ۵. اقتصاد مراقبت.", gold: false },
-              { lbl: "درگاه طلایی بالا (غربال سوروکین)", txt: "خروج هر ۵ کابین به طبقه ۴ صرفاً با دفاع از خروجی واقعی انجام می‌شود.", gold: true }
+              { lbl: "شالوده مرمرین و ردیف ستون‌ها", txt: "تکیه‌گاه «خانواده همچون تیم، تیم همچون خانواده» در ورودی اصلی ساختمان.", gold: false },
+              { lbl: "۵ آسانسور شیشه‌ای با جزئیات کامل", txt: "آموزش کاربردی · تفکر نوین کسب‌وکار · راهبری هوش مصنوعی · بین‌المللی‌سازی · اقتصاد مراقبت.", gold: false },
+              { lbl: "تراس طبقه ۴ و گنبد دانشگاه‌ها", txt: "عبور از غربال شایستگی سوروکین با دفاع از پروژه واقعی.", gold: true }
             ]
           },
-          oldStairs: {
-            tag: "بخش چپ · فروپاشی پلکان سنتی",
-            title: "چرا صعود پلکانی از مسیر کار روتین بسته می‌شود",
-            steps: [
-              { lbl: "طبقه ۱ (مدرک پایه)", txt: "ورود فارغ‌التحصیلان با مدرک دانشگاهی یا مهارتی.", gold: false },
-              { lbl: "شکاف طبقات ۲ و ۳", txt: "حذف رده‌های کارآموزی اداری با اتوماسیون حسابداری، ترجمه و گزارش‌نویسی.", gold: true }
-            ]
-          },
-          foundation: {
-            tag: "شالوده ساختمان · رمز فرهنگی بریکس+",
-            title: "«خانواده همچون تیم، تیم همچون خانواده»",
-            steps: [
-              { lbl: "پشتیبان، نه رانت", txt: "خانواده و تیم انرژی و پایداری می‌دهند و غربال سوروکین شایستگی واقعی را در بالا می‌سنجد.", gold: true }
-            ]
-          },
-          sieve: {
-            tag: "درگاه طبقه چهارم · غربال سوروکین",
-            title: "سنجش خروجی واقعی و گواهینامه دوکلیده",
-            steps: [
-              { lbl: "اصالت شایستگی", txt: "صدور گواهینامه دانشگاه‌های معتبر بریکس‌پلاس صرفاً پس از دفاع موفق پروژه کاربردی.", gold: true }
-            ]
-          },
-          sh1: {
-            tag: "آسانسور ۰۱ · متخصصان، پژوهشگران و مدیران",
-            title: "آموزش کاربردی",
-            steps: [
-              { lbl: "ورودی", txt: "پزشکان، مهندسان، معلمان، پژوهشگران و مدیران دارای تحصیلات پایه.", gold: false },
-              { lbl: "خروجی طبقه ۴", txt: "دوره فشرده ۶ تا ۸ هفته‌ای + گواهینامه مشترک دانشگاه‌های تراز اول بریکس‌پلاس.", gold: true }
-            ]
-          },
-          sh2: {
-            tag: "آسانسور ۰۲ · کارآفرینی شبکه‌ای",
-            title: "تفکر نوین کسب‌وکار و کارآفرینی",
-            steps: [
-              { lbl: "مکانیک صعود", txt: "گذار از خوداشتغالی منفرد به طراحی محصول مقیاس‌پذیر و شبکه‌های مشترک کسب‌وکار.", gold: true }
-            ]
-          },
-          sh3: {
-            tag: "آسانسور ۰۳ · فناوری (هوش مصنوعی یک‌بار)",
-            title: "راهبری هوش مصنوعی",
-            steps: [
-              { lbl: "مکانیک صعود", txt: "ارتقا از مجری دستی به راهبر سامانه‌ها و عامل‌های دیجیتال با بهره‌وری ۱۰ برابری.", gold: true }
-            ]
-          },
-          sh4: {
-            tag: "آسانسور ۰۴ · مقیاس فراملی بدون مهاجرت",
-            title: "بین‌المللی‌سازی (کریدور بریکس+)",
-            steps: [
-              { lbl: "مکانیک صعود", txt: "اتصال مستقیم آزمایشگاه‌ها و شرکت‌های کوچک به بازار ۱۰+ کشور بریکس‌پلاس از شهر خود.", gold: true }
-            ]
-          },
-          sh5: {
-            tag: "آسانسور ۰۵ · زمان خانواده و صنعت نوین",
-            title: "اقتصاد مراقبت",
-            steps: [
-              { lbl: "مکانیک دوگانه", txt: "آزادسازی زمان همه خانواده‌ها + شکل‌گیری صنعت فناورانه رشد کودک، سلامت و سالمندی پویا.", gold: true }
-            ]
-          }
+          foundation: { tag: "شالوده ساختمان", title: "خانواده همچون تیم، تیم همچون خانواده", ex: "تکیه‌گاه مشترک خانواده و تیم", steps: [{ lbl: "پشتیبان پایدار", txt: "خانواده و تیم انرژی و اعتماد می‌دهند و غربال سوروکین خروجی واقعی را در بالا می‌سنجد.", gold: true }] },
+          oldStairs: { tag: "بخش چپ", title: "گسست پلکان اداری قدیم", ex: "حذف پله‌های کار روتین در طبقات ۲ و ۳", steps: [{ lbl: "اتوماسیون ۷۰٪ کار روتین", txt: "مسیر ۱۰ سال کار اداری پایه بسته شده و ۵ آسانسور جدید جایگزین آن می‌شوند.", gold: true }] },
+          sieve: { tag: "طبقه چهارم", title: "غربال سوروکین و کنسرسیوم دانشگاهی", ex: "گنبد دانشگاه‌های بریکس‌پلاس", steps: [{ lbl: "گواهینامه دوکلیده", txt: "اعطای گواهینامه رسمی پس از دفاع موفق پروژه کاربردی.", gold: true }] },
+          sh1: { tag: "مسیر ۰۱", title: "آموزش کاربردی", ex: "برای پزشکان، مهندسان، پژوهشگران و مدیران", steps: [{ lbl: "دوره ۶ تا ۸ هفته‌ای", txt: "ارتقای مهارت تخصصی با مهر دانشگاه‌های تراز اول بریکس‌پلاس.", gold: true }] },
+          sh2: { tag: "مسیر ۰۲", title: "تفکر نوین کسب‌وکار و کارآفرینی", ex: "گذار از خوداشتغالی منفرد به کسب‌وکار شبکه‌ای", steps: [{ lbl: "خروجی", txt: "مدل مالی پایدار و اتصال به زنجیره‌های مشترک فروش.", gold: true }] },
+          sh3: { tag: "مسیر ۰۳", title: "راهبری هوش مصنوعی", ex: "هدایت ۲۰ تا ۵۰ عامل دیجیتال", steps: [{ lbl: "خروجی", txt: "افزایش ۱۰ برابری بهره‌وری فرد و تیم کوچک.", gold: true }] },
+          sh4: { tag: "مسیر ۰۴", title: "بین‌المللی‌سازی (بریکس+)", ex: "صادرات دانش و محصول بدون مهاجرت", steps: [{ lbl: "خروجی", txt: "همکاری علمی و تجاری در بیش از ۱۰ کشور بریکس‌پلاس از شهر خود.", gold: true }] },
+          sh5: { tag: "مسیر ۰۵", title: "اقتصاد مراقبت", ex: "آزادسازی زمان خانواده + صنعت نوین سلامت و سالمندی", steps: [{ lbl: "خروجی", txt: "خدمات استاندارد مراقبت، رشد کودک و طول عمر فعال.", gold: true }] }
         },
         loiTitle: "الگوی نامه همکاری دانشگاهی (LOI)",
-        loiBody: `نامه اعلام علاقه‌مندی دانشگاهی (LOI) جهت پیوستن به کنسرسیوم دوره ۷۲ ساعته BRICS+ Executive Micro-Credential به مناسبت صدمین سالگرد اثر پیتیریم سوروکین (۱۹۲۷–۲۰۲۷).`,
-        pitchTitle: "خلاصه معماری ۵ آسانسور اجتماعی",
-        pitchBody: `شالوده: خانواده همچون تیم، تیم همچون خانواده.\n۵ آسانسور صعود: ۱. آموزش کاربردی · ۲. تفکر نوین کسب‌وکار · ۳. راهبری هوش مصنوعی · ۴. بین‌المللی‌سازی · ۵. اقتصاد مراقبت.`
+        loiBody: `نامه اعلام علاقه‌مندی دانشگاهی جهت پیوستن به کنسرسیوم گواهینامه ۷۲ ساعته BRICS+ Executive Micro-Credential.`,
+        pitchTitle: "خلاصه ۵ مسیر آسانسور اجتماعی",
+        pitchBody: `شالوده: خانواده همچون تیم، تیم همچون خانواده.\n۱. آموزش کاربردی · ۲. کارآفرینی نوین · ۳. راهبری هوش مصنوعی · ۴. بین‌المللی‌سازی · ۵. اقتصاد مراقبت.`
       }
     };
 
@@ -1813,186 +1749,439 @@ Foundation: "Family as a Team, Team as a Family".
     let activeKey = "all";
     let autoSpin = false;
 
-    /* ==================== THREE.JS: UNIFIED 4-FLOOR BUILDING WITH 5 ELEVATOR SHAFTS ==================== */
+    /* ==================== SUNLIT HIGH-DETAIL THREE.JS ARCHITECTURAL MODEL ==================== */
     const canvas = document.getElementById("webgl-canvas");
     const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.18;
+    renderer.toneMappingExposure = 1.08;
 
     const scene = new THREE.Scene();
-    const camera = new THREE.PerspectiveCamera(36, 16 / 10, 0.1, 140);
+    const camera = new THREE.PerspectiveCamera(35, 16 / 10, 0.1, 160);
 
-    scene.add(new THREE.AmbientLight(0xe2e8f0, 0.85));
-    const dirLight = new THREE.DirectionalLight(0xfff5dc, 2.1);
-    dirLight.position.set(12, 20, 16);
-    scene.add(dirLight);
+    // Bright Daylight Architectural Lighting
+    const hemiLight = new THREE.HemisphereLight(0xffffff, 0xe6dec8, 1.35);
+    hemiLight.position.set(0, 25, 0);
+    scene.add(hemiLight);
 
-    const backLight = new THREE.PointLight(0x10b981, 2.6, 35);
-    backLight.position.set(3, 8, -9);
-    scene.add(backLight);
+    const sunLight = new THREE.DirectionalLight(0xfffaf0, 2.25);
+    sunLight.position.set(14, 24, 18);
+    sunLight.castShadow = true;
+    sunLight.shadow.mapSize.set(2048, 2048);
+    sunLight.shadow.camera.near = 2;
+    sunLight.shadow.camera.far = 65;
+    const d = 16;
+    sunLight.shadow.camera.left = -d;
+    sunLight.shadow.camera.right = d;
+    sunLight.shadow.camera.top = d;
+    sunLight.shadow.camera.bottom = -d;
+    sunLight.shadow.bias = -0.0005;
+    scene.add(sunLight);
 
-    const building = new THREE.Group();
-    scene.add(building);
+    const fillLight = new THREE.DirectionalLight(0xdbeafe, 0.9);
+    fillLight.position.set(-14, 12, -10);
+    scene.add(fillLight);
+
+    const world = new THREE.Group();
+    scene.add(world);
 
     const pickables = [];
-    function registerPick(mesh, key) {
+    function reg(mesh, key) {
       mesh.userData.key = key;
       pickables.push(mesh);
     }
 
-    // Ground Grid
-    const groundGrid = new THREE.GridHelper(28, 28, 0x1e3a5f, 0x10203a);
-    groundGrid.position.y = -0.02;
-    building.add(groundGrid);
-
-    /* 1. FOUNDATION SLAB: "Family as a Team, Team as a Family" */
-    const foundMat = new THREE.MeshPhysicalMaterial({
-      color: 0x0f766e, emissive: 0x064e3b, emissiveIntensity: 0.42, roughness: 0.25, metalness: 0.4, clearcoat: 0.7
+    // Architectural Materials (Sunlit White Marble, Champagne Gold, Jade Travertine, Crystal Glass)
+    const matMarble = new THREE.MeshStandardMaterial({ color: 0xfbfaf7, roughness: 0.28, metalness: 0.06 });
+    const matTravertine = new THREE.MeshStandardMaterial({ color: 0xf1ece1, roughness: 0.36, metalness: 0.08 });
+    const matPlaza = new THREE.MeshStandardMaterial({ color: 0xe9e4d8, roughness: 0.48, metalness: 0.05 });
+    const matJade = new THREE.MeshPhysicalMaterial({ color: 0x0f766e, roughness: 0.28, metalness: 0.2, clearcoat: 0.55 });
+    const matJadeLight = new THREE.MeshStandardMaterial({ color: 0xd1fae5, roughness: 0.35, metalness: 0.05 });
+    const matGold = new THREE.MeshStandardMaterial({ color: 0xd4942a, roughness: 0.24, metalness: 0.84 });
+    const matBrass = new THREE.MeshStandardMaterial({ color: 0xb88635, roughness: 0.3, metalness: 0.78 });
+    const matSteel = new THREE.MeshStandardMaterial({ color: 0x64748b, roughness: 0.32, metalness: 0.8 });
+    const matBalustrade = new THREE.MeshPhysicalMaterial({
+      color: 0xbae6fd, roughness: 0.1, metalness: 0.05, transparent: true, opacity: 0.42
     });
-    const foundSlab = new THREE.Mesh(new THREE.BoxGeometry(15.6, 0.68, 5.2), foundMat);
-    foundSlab.position.set(0.5, 0.34, 0);
-    foundSlab.add(new THREE.LineSegments(
-      new THREE.EdgesGeometry(foundSlab.geometry),
-      new THREE.LineBasicMaterial({ color: 0x5eead4, transparent: true, opacity: 0.65 })
-    ));
-    building.add(foundSlab);
-    registerPick(foundSlab, "foundation");
+    const matCrimson = new THREE.MeshStandardMaterial({ color: 0xdc2626, roughness: 0.35, metalness: 0.2 });
+    const matFoliage = new THREE.MeshStandardMaterial({ color: 0x15803d, roughness: 0.65 });
+    const matTrunk = new THREE.MeshStandardMaterial({ color: 0x78350f, roughness: 0.8 });
 
-    /* 2. FOUR TRANSPARENT ARCHITECTURAL FLOOR PLATES OF THE SOCIETY BUILDING */
-    const floorYs = [0.7, 2.45, 4.2, 5.95]; // Floor 1, Floor 2, Floor 3, Floor 4 (Top Deck)
-    const slabMat = new THREE.MeshPhysicalMaterial({
-      color: 0x1e293b, roughness: 0.2, metalness: 0.3, transparent: true, opacity: 0.34
-    });
-
-    floorYs.forEach((fy, idx) => {
-      const isTop = idx === 3;
-      const plate = new THREE.Mesh(
-        new THREE.BoxGeometry(15.0, isTop ? 0.22 : 0.12, 4.6),
-        isTop
-          ? new THREE.MeshStandardMaterial({ color: 0xd97706, emissive: 0x78350f, emissiveIntensity: 0.35, roughness: 0.25, metalness: 0.82 })
-          : slabMat
-      );
-      plate.position.set(0.5, fy, 0);
-      plate.add(new THREE.LineSegments(
-        new THREE.EdgesGeometry(plate.geometry),
-        new THREE.LineBasicMaterial({ color: isTop ? 0xfde68a : 0x475569, transparent: true, opacity: isTop ? 0.9 : 0.45 })
-      ));
-      building.add(plate);
-      if (isTop) registerPick(plate, "sieve");
-    });
-
-    /* 3. LEFT WING (x = -5.4): LEGACY 1927 STAIRCASE THAT BREAKS ON FLOORS 2-3 */
-    const legacyGroup = new THREE.Group();
-    legacyGroup.position.set(-5.3, 0.7, 0);
-    building.add(legacyGroup);
-
-    const stairMat = new THREE.MeshStandardMaterial({ color: 0x64748b, roughness: 0.55, metalness: 0.4 });
-    // Intact stairs from Floor 1 up to Floor 2
-    for (let s = 0; s < 6; s++) {
-      const step = new THREE.Mesh(new THREE.BoxGeometry(1.7, 0.16, 0.36), stairMat);
-      step.position.set(0, 0.18 + s * 0.27, 1.15 - s * 0.36);
-      legacyGroup.add(step);
-      registerPick(step, "oldStairs");
+    // Helper: Architectural Scale Human Figure (Maquette Person)
+    function createPerson(colorHex = 0xd4942a, scale = 1) {
+      const p = new THREE.Group();
+      const m = new THREE.MeshStandardMaterial({ color: colorHex, roughness: 0.3, metalness: 0.35 });
+      const body = new THREE.Mesh(new THREE.CylinderGeometry(0.08 * scale, 0.12 * scale, 0.44 * scale, 12), m);
+      body.position.y = 0.24 * scale;
+      body.castShadow = true;
+      const head = new THREE.Mesh(new THREE.SphereGeometry(0.09 * scale, 12, 12), m);
+      head.position.y = 0.56 * scale;
+      head.castShadow = true;
+      p.add(body, head);
+      return p;
     }
 
-    // Red Barrier & Broken Void across Floors 2-3 (y = 1.75 .. 5.1)
-    const brokenBox = new THREE.Mesh(
-      new THREE.BoxGeometry(2.1, 3.1, 2.5),
-      new THREE.MeshStandardMaterial({ color: 0xf43f5e, emissive: 0xbe123c, emissiveIntensity: 0.6, wireframe: true })
-    );
-    brokenBox.position.set(0, 3.45, 0);
-    legacyGroup.add(brokenBox);
-    registerPick(brokenBox, "oldStairs");
+    // Helper: Architectural Plaza Tree
+    function createTree(x, z, y = 0, s = 1) {
+      const t = new THREE.Group();
+      const pot = new THREE.Mesh(new THREE.CylinderGeometry(0.38 * s, 0.32 * s, 0.26 * s, 16), matTravertine);
+      pot.position.y = 0.13 * s;
+      const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.06 * s, 0.08 * s, 0.55 * s, 10), matTrunk);
+      trunk.position.y = 0.45 * s;
+      const crown1 = new THREE.Mesh(new THREE.SphereGeometry(0.42 * s, 16, 14), matFoliage);
+      crown1.position.y = 0.92 * s;
+      crown1.castShadow = true;
+      const crown2 = new THREE.Mesh(new THREE.SphereGeometry(0.3 * s, 14, 12), matFoliage);
+      crown2.position.set(0.18 * s, 1.15 * s, 0.1 * s);
+      crown2.castShadow = true;
+      t.add(pot, trunk, crown1, crown2);
+      t.position.set(x, y, z);
+      return t;
+    }
 
-    // Crossed Red Barrier Bars ("CLOSED -70%")
-    const barMat = new THREE.MeshBasicMaterial({ color: 0xf43f5e });
-    const bar1 = new THREE.Mesh(new THREE.BoxGeometry(2.2, 0.11, 0.11), barMat);
-    bar1.position.set(0, 3.45, 1.26);
-    bar1.rotation.z = 0.58;
-    const bar2 = bar1.clone();
-    bar2.rotation.z = -0.58;
-    legacyGroup.add(bar1, bar2);
+    /* 1. SUNLIT CIRCULAR MARBLE PLAZA & LANDSCAPING */
+    const plaza = new THREE.Mesh(new THREE.CylinderGeometry(14.8, 15.2, 0.24, 72), matPlaza);
+    plaza.position.set(0.4, -0.12, 0.4);
+    plaza.receiveShadow = true;
+    world.add(plaza);
 
-    /* 4. FIVE REAL TRANSPARENT VERTICAL ELEVATOR SHAFTS IN A CLEAN ARCHITECTURAL ROW */
-    const SHAFT_SPECS = [
-      { key: "sh1", x: -2.2, color: 0x38bdf8, cabinY: 0.0 },
-      { key: "sh2", x: -0.1, color: 0xf59e0b, cabinY: 1.2 },
-      { key: "sh3", x: 2.0,  color: 0xa855f7, cabinY: 2.5 },
-      { key: "sh4", x: 4.1,  color: 0x10b981, cabinY: 3.7 },
-      { key: "sh5", x: 6.2,  color: 0xf472b6, cabinY: 4.9 }
+    const goldInlayRing = new THREE.Mesh(new THREE.RingGeometry(13.8, 14.02, 72), matGold);
+    goldInlayRing.rotation.x = -Math.PI / 2;
+    goldInlayRing.position.set(0.4, 0.01, 0.4);
+    world.add(goldInlayRing);
+
+    // Landscaped trees flanking the building
+    [[-9.2, 3.8], [-9.6, -2.4], [10.0, 3.8], [10.3, -2.4]].forEach(([tx, tz]) => {
+      world.add(createTree(tx, tz, 0, 1.05));
+    });
+
+    /* 2. GRAND STYLOBATE FOUNDATION: "Family as a Team, Team as a Family" */
+    const stylobate = new THREE.Mesh(new THREE.BoxGeometry(16.8, 0.86, 6.4), matJade);
+    stylobate.position.set(0.45, 0.43, 0);
+    stylobate.castShadow = true;
+    stylobate.receiveShadow = true;
+    world.add(stylobate);
+    reg(stylobate, "foundation");
+
+    // Marble Top Cap & Gold Cornice on Foundation
+    const styloCap = new THREE.Mesh(new THREE.BoxGeometry(17.0, 0.12, 6.6), matMarble);
+    styloCap.position.set(0.45, 0.9, 0);
+    styloCap.receiveShadow = true;
+    world.add(styloCap);
+    reg(styloCap, "foundation");
+
+    const styloGoldTrim = new THREE.Mesh(new THREE.BoxGeometry(17.06, 0.07, 6.66), matGold);
+    styloGoldTrim.position.set(0.45, 0.82, 0);
+    world.add(styloGoldTrim);
+
+    // Grand 5-Step Entrance Staircase in front of the Foundation
+    for (let st = 0; st < 5; st++) {
+      const stepW = 10.6 + st * 0.45;
+      const stepH = 0.17;
+      const stepMesh = new THREE.Mesh(new THREE.BoxGeometry(stepW, stepH, 0.42), matTravertine);
+      stepMesh.position.set(1.9, (4 - st) * 0.17 + 0.085, 3.45 + st * 0.36);
+      stepMesh.castShadow = true;
+      stepMesh.receiveShadow = true;
+      world.add(stepMesh);
+      reg(stepMesh, "foundation");
+    }
+
+    // Family & Team Scale Figures on Entrance Plaza & Steps
+    [
+      [0.4, 0, 5.4, 0x0f766e, 1.0], [0.72, 0, 5.35, 0xd4942a, 0.95], [0.56, 0, 5.55, 0x2563eb, 0.68],
+      [3.5, 0, 5.3, 0xd4942a, 1.0], [3.85, 0, 5.25, 0x0f766e, 0.98], [4.18, 0, 5.38, 0x7c3aed, 0.92],
+      [1.9, 0.96, 2.75, 0x0f766e, 0.95], [-0.2, 0.96, 2.7, 0xd4942a, 0.95], [6.1, 0.96, 2.7, 0xdb2777, 0.95]
+    ].forEach(([px, py, pz, col, sc]) => {
+      const fig = createPerson(col, sc);
+      fig.position.set(px, py, pz);
+      world.add(fig);
+    });
+
+    /* 3. FOUR DETAILED ARCHITECTURAL FLOORS, COLUMNS & GLASS BALUSTRADES */
+    const floorLevels = [0.96, 2.66, 4.36, 6.06]; // Floor 1, Floor 2, Floor 3, Floor 4 Terrace
+
+    // 14 Structural White Marble Columns rising through the building
+    const colPositionsX = [-7.3, -3.7, -1.25, 0.85, 2.95, 5.05, 7.6];
+    colPositionsX.forEach((cx) => {
+      [-2.65, 2.65].forEach((cz) => {
+        const col = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.16, 5.12, 16), matMarble);
+        col.position.set(cx, 3.52, cz);
+        col.castShadow = true;
+        world.add(col);
+
+        const baseRing = new THREE.Mesh(new THREE.CylinderGeometry(0.21, 0.22, 0.1, 16), matGold);
+        baseRing.position.set(cx, 1.01, cz);
+        const capRing = baseRing.clone();
+        capRing.position.set(cx, 6.0, cz);
+        world.add(baseRing, capRing);
+      });
+    });
+
+    // Floor Slabs + Gold Fascia + Glass Perimeter Balustrades
+    floorLevels.forEach((fy, idx) => {
+      if (idx > 0) {
+        const isSummit = idx === 3;
+        const slab = new THREE.Mesh(new THREE.BoxGeometry(16.2, isSummit ? 0.22 : 0.15, 5.8), matMarble);
+        slab.position.set(0.45, fy, 0);
+        slab.castShadow = true;
+        slab.receiveShadow = true;
+        world.add(slab);
+        if (isSummit) reg(slab, "sieve");
+
+        // Brushed Gold Fascia Trim around every floor edge
+        const fascia = new THREE.Mesh(
+          new THREE.BoxGeometry(16.26, 0.06, 5.86),
+          isSummit ? matGold : matBrass
+        );
+        fascia.position.set(0.45, fy - 0.05, 0);
+        world.add(fascia);
+
+        // Glass Balustrades (Front & Back) + Top Gold Handrail
+        [2.82, -2.82].forEach((bz) => {
+          const glassRail = new THREE.Mesh(new THREE.BoxGeometry(16.0, 0.42, 0.04), matBalustrade);
+          glassRail.position.set(0.45, fy + 0.31, bz);
+          const handrail = new THREE.Mesh(new THREE.BoxGeometry(16.04, 0.04, 0.06), matGold);
+          handrail.position.set(0.45, fy + 0.53, bz);
+          world.add(glassRail, handrail);
+        });
+      }
+    });
+
+    /* 4. LEFT WING (x = -5.55): DETAILED LEGACY 1927 STAIRCASE WITH BROKEN UPPER FLIGHTS */
+    const stairWing = new THREE.Group();
+    stairWing.position.set(-5.55, 0.96, 0);
+    world.add(stairWing);
+
+    // Stringer beams + 9 marble steps climbing from Floor 1 (y=0) to Floor 2 landing (y=1.7)
+    for (let s = 0; s < 9; s++) {
+      const st = new THREE.Mesh(new THREE.BoxGeometry(1.85, 0.13, 0.32), matTravertine);
+      st.position.set(0, 0.12 + s * 0.185, 1.45 - s * 0.3);
+      st.castShadow = true;
+      st.receiveShadow = true;
+      stairWing.add(st);
+      reg(st, "oldStairs");
+    }
+    // Handrail posts along lower stairs
+    [-0.86, 0.86].forEach((hx) => {
+      const railBar = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.05, 2.75), matSteel);
+      railBar.position.set(hx, 1.32, 0.25);
+      railBar.rotation.x = 0.54;
+      stairWing.add(railBar);
+    });
+
+    // Graduate figure stranded on 2nd-floor landing before broken stairs
+    const strandedPerson = createPerson(0x64748b, 0.95);
+    strandedPerson.position.set(0, 1.72, -1.1);
+    stairWing.add(strandedPerson);
+
+    // Broken Upper Stairwell (Floors 2-3): Exposed steel girders + Red Safety Barrier Gates ("CLOSED -70%")
+    [[-0.9, -0.9], [0.9, -0.9], [-0.9, 0.9], [0.9, 0.9]].forEach(([gx, gz]) => {
+      const girder = new THREE.Mesh(new THREE.BoxGeometry(0.08, 3.35, 0.08), matCrimson);
+      girder.position.set(gx, 3.38, gz);
+      stairWing.add(girder);
+      reg(girder, "oldStairs");
+    });
+
+    // Diagonal Red Warning Cross-Gates on Floors 2 & 3
+    [2.55, 4.2].forEach((by) => {
+      const gateFrame = new THREE.Mesh(new THREE.BoxGeometry(1.9, 1.25, 0.06), new THREE.MeshBasicMaterial({
+        color: 0xfecdd3, transparent: true, opacity: 0.38
+      }));
+      gateFrame.position.set(0, by, 0.92);
+      stairWing.add(gateFrame);
+      reg(gateFrame, "oldStairs");
+
+      const b1 = new THREE.Mesh(new THREE.BoxGeometry(2.05, 0.1, 0.08), matCrimson);
+      b1.position.set(0, by, 0.94);
+      b1.rotation.z = 0.56;
+      const b2 = b1.clone();
+      b2.rotation.z = -0.56;
+      stairWing.add(b1, b2);
+    });
+
+    /* 5. FIVE HIGH-DETAIL GLASS-AND-BRASS ELEVATOR SHAFTS WITH SHEAVES, CABLES, COUNTERWEIGHTS & PASSENGERS */
+    const SHAFTS_CFG = [
+      { key: "sh1", x: -2.3, color: 0x0284c7, glass: 0x7dd3fc }, // 01 Applied Education
+      { key: "sh2", x: -0.2, color: 0xd97706, glass: 0xfde68a }, // 02 Entrepreneurship
+      { key: "sh3", x: 1.9,  color: 0x7c3aed, glass: 0xddd6fe }, // 03 AI Governance
+      { key: "sh4", x: 4.0,  color: 0x059669, glass: 0xa7f3d0 }, // 04 Internationality
+      { key: "sh5", x: 6.1,  color: 0xdb2777, glass: 0xfbcfe8 }  // 05 Care Economy
     ];
 
     const shafts = {};
-    SHAFT_SPECS.forEach((sp, idx) => {
+    SHAFTS_CFG.forEach((cfg, idx) => {
       const g = new THREE.Group();
-      g.position.set(sp.x, 0.7, 0);
-      building.add(g);
+      g.position.set(cfg.x, 0.96, 0);
+      world.add(g);
 
-      // Transparent Glass Elevator Shaft (from Floor 1 y=0 up through Floor 4 y=5.85)
-      const shaftGlassMat = new THREE.MeshPhysicalMaterial({
-        color: sp.color,
-        emissive: sp.color,
-        emissiveIntensity: 0.12,
+      // A. Crystal Tinted Glass Shaft Enclosure
+      const glassMat = new THREE.MeshPhysicalMaterial({
+        color: cfg.glass,
         roughness: 0.08,
-        metalness: 0.1,
+        metalness: 0.05,
         transparent: true,
-        opacity: 0.24
-      });
-      const glassTube = new THREE.Mesh(new THREE.BoxGeometry(1.52, 5.65, 1.62), shaftGlassMat);
-      glassTube.position.y = 2.82;
-      g.add(glassTube);
-      registerPick(glassTube, sp.key);
-
-      // Crisp metallic vertical guide rails (4 corner rails of a real elevator shaft)
-      const railGeo = new THREE.BoxGeometry(0.06, 5.7, 0.06);
-      const railMat = new THREE.MeshStandardMaterial({ color: 0xe2e8f0, metalness: 0.85, roughness: 0.2 });
-      [[-0.74, -0.78], [0.74, -0.78], [-0.74, 0.78], [0.74, 0.78]].forEach(([rx, rz]) => {
-        const rail = new THREE.Mesh(railGeo, railMat);
-        rail.position.set(rx, 2.85, rz);
-        g.add(rail);
-      });
-
-      // Golden "Sorokin Sieve" Collar Gate right below Floor 4 (y = 5.05)
-      const gateRing = new THREE.Mesh(
-        new THREE.BoxGeometry(1.72, 0.2, 1.82),
-        new THREE.MeshStandardMaterial({ color: 0xf5b942, emissive: 0xb45309, emissiveIntensity: 0.45, metalness: 0.9, roughness: 0.2 })
-      );
-      gateRing.position.y = 5.12;
-      g.add(gateRing);
-      registerPick(gateRing, "sieve");
-
-      // Illuminated Elevator Cabin moving smoothly inside the shaft!
-      const cabinMat = new THREE.MeshPhysicalMaterial({
-        color: sp.color,
-        emissive: sp.color,
-        emissiveIntensity: 0.68,
-        roughness: 0.15,
-        metalness: 0.35,
+        opacity: 0.3,
         clearcoat: 1
       });
-      const cabin = new THREE.Mesh(new THREE.BoxGeometry(1.22, 0.82, 1.28), cabinMat);
-      cabin.position.y = 0.6;
-      cabin.add(new THREE.LineSegments(
-        new THREE.EdgesGeometry(cabin.geometry),
-        new THREE.LineBasicMaterial({ color: 0xffffff })
-      ));
-      g.add(cabin);
-      registerPick(cabin, sp.key);
+      const shaftBox = new THREE.Mesh(new THREE.BoxGeometry(1.54, 5.2, 1.66), glassMat);
+      shaftBox.position.y = 2.6;
+      g.add(shaftBox);
+      reg(shaftBox, cfg.key);
 
-      shafts[sp.key] = { group: g, glassMat: shaftGlassMat, cabin, phase: idx * 1.25, x: sp.x };
+      // B. 4 Corner Brushed-Brass Structural Columns + Rear Counterweight Guide Rails
+      [[-0.78, -0.84], [0.78, -0.84], [-0.78, 0.84], [0.78, 0.84]].forEach(([rx, rz]) => {
+        const post = new THREE.Mesh(new THREE.BoxGeometry(0.08, 5.95, 0.08), matBrass);
+        post.position.set(rx, 2.97, rz);
+        post.castShadow = true;
+        g.add(post);
+      });
+      [-0.32, 0.32].forEach((crx) => {
+        const cRail = new THREE.Mesh(new THREE.BoxGeometry(0.03, 5.4, 0.03), matSteel);
+        cRail.position.set(crx, 2.7, -0.76);
+        g.add(cRail);
+      });
+
+      // C. Elevator Landing Door Portals on Floor 1, 2, 3, 4
+      [0, 1.7, 3.4, 5.1].forEach((ly, fIdx) => {
+        const lintel = new THREE.Mesh(new THREE.BoxGeometry(1.36, 0.1, 0.12), fIdx === 3 ? matGold : matBrass);
+        lintel.position.set(0, ly + 1.08, 0.86);
+        g.add(lintel);
+
+        // Split sliding glass-and-brass landing doors
+        [-0.31, 0.31].forEach((dx) => {
+          const doorPanel = new THREE.Mesh(new THREE.BoxGeometry(0.58, 1.02, 0.04), matBalustrade);
+          doorPanel.position.set(dx, ly + 0.52, 0.85);
+          const doorEdge = new THREE.Mesh(new THREE.BoxGeometry(0.03, 1.02, 0.05), matBrass);
+          doorEdge.position.set(dx > 0 ? dx - 0.28 : dx + 0.28, ly + 0.52, 0.85);
+          g.add(doorPanel, doorEdge);
+        });
+      });
+
+      // D. Golden "Sorokin Merit Sieve" Portal Collar at 4th-Floor Threshold (y = 5.02)
+      const sieveCollar = new THREE.Mesh(new THREE.BoxGeometry(1.78, 0.24, 1.9), matGold);
+      sieveCollar.position.y = 5.05;
+      sieveCollar.castShadow = true;
+      g.add(sieveCollar);
+      reg(sieveCollar, "sieve");
+
+      // E. Rooftop Machine Penthouse + Rotating Traction Sheave Wheel (y = 5.95)
+      const machineBase = new THREE.Mesh(new THREE.BoxGeometry(1.64, 0.22, 1.74), matMarble);
+      machineBase.position.y = 5.96;
+      machineBase.castShadow = true;
+      g.add(machineBase);
+
+      const sheaveHolder = new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.52, 0.85), matTravertine);
+      sheaveHolder.position.y = 6.32;
+      g.add(sheaveHolder);
+
+      const sheaveWheel = new THREE.Mesh(new THREE.CylinderGeometry(0.34, 0.34, 0.14, 24), matGold);
+      sheaveWheel.rotation.z = Math.PI / 2;
+      sheaveWheel.position.y = 6.44;
+      // Spokes on wheel so rotation is visibly crisp
+      const spoke = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.64, 0.06), matSteel);
+      sheaveWheel.add(spoke);
+      g.add(sheaveWheel);
+
+      // F. Detailed Passenger Cabin (Floor + Brass Roof + Glass Walls + Warm Light + Human Passenger Inside!)
+      const cabinGroup = new THREE.Group();
+      const cabColorMat = new THREE.MeshStandardMaterial({ color: cfg.color, roughness: 0.25, metalness: 0.35 });
+      const cabFloor = new THREE.Mesh(new THREE.BoxGeometry(1.26, 0.1, 1.32), cabColorMat);
+      const cabRoof = new THREE.Mesh(new THREE.BoxGeometry(1.26, 0.1, 1.32), matGold);
+      cabRoof.position.y = 0.96;
+
+      const cabGlass = new THREE.Mesh(
+        new THREE.BoxGeometry(1.2, 0.86, 1.24),
+        new THREE.MeshPhysicalMaterial({
+          color: 0xffffff, emissive: cfg.color, emissiveIntensity: 0.22,
+          roughness: 0.05, transparent: true, opacity: 0.52
+        })
+      );
+      cabGlass.position.y = 0.48;
+
+      // 4 Brass Cabin Corner Mullions
+      [[-0.59, -0.61], [0.59, -0.61], [-0.59, 0.61], [0.59, 0.61]].forEach(([mx, mz]) => {
+        const mull = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.96, 0.05), matGold);
+        mull.position.set(mx, 0.48, mz);
+        cabinGroup.add(mull);
+      });
+
+      // Human Passenger inside the Elevator Cabin!
+      const passenger = createPerson(cfg.color, 0.82);
+      passenger.position.set(0, 0.06, 0.05);
+      cabinGroup.add(cabFloor, cabRoof, cabGlass, passenger);
+      g.add(cabinGroup);
+      reg(cabGlass, cfg.key);
+      reg(cabFloor, cfg.key);
+
+      // G. Live Steel Hoisting Cables (stretching dynamically between Sheave Wheel and Cabin Roof)
+      const cables = [-0.14, 0.14].map((cx) => {
+        const cMesh = new THREE.Mesh(new THREE.CylinderGeometry(0.016, 0.016, 1, 8), matSteel);
+        cMesh.position.set(cx, 4, 0);
+        g.add(cMesh);
+        return cMesh;
+      });
+
+      // H. Moving Counterweight at back of shaft
+      const counterweight = new THREE.Mesh(new THREE.BoxGeometry(0.56, 0.68, 0.12), matSteel);
+      counterweight.position.set(0, 3.0, -0.76);
+      g.add(counterweight);
+
+      shafts[cfg.key] = {
+        group: g,
+        glassMat,
+        cabinGroup,
+        sheaveWheel,
+        cables,
+        counterweight,
+        phase: idx * 1.18,
+        x: cfg.x
+      };
     });
 
-    /* ==================== 3D SPATIAL LABELS ==================== */
+    /* 6. 4TH-FLOOR SUMMIT TERRACE DETAILS: UNIVERSITY CONSORTIUM COLONNADE ARCH & GRADUATE TEAMS */
+    const rotunda = new THREE.Group();
+    rotunda.position.set(1.9, 6.17, -1.75);
+    world.add(rotunda);
+
+    // Classical University Consortium Pavilion Archway on the 4th-Floor Terrace
+    [-2.4, -0.8, 0.8, 2.4].forEach((rx) => {
+      const rCol = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.13, 1.35, 14), matMarble);
+      rCol.position.set(rx, 0.68, 0);
+      rCol.castShadow = true;
+      rotunda.add(rCol);
+    });
+    const entablature = new THREE.Mesh(new THREE.BoxGeometry(5.5, 0.22, 0.65), matMarble);
+    entablature.position.set(0, 1.44, 0);
+    entablature.castShadow = true;
+    const pedimentGold = new THREE.Mesh(new THREE.BoxGeometry(5.58, 0.08, 0.72), matGold);
+    pedimentGold.position.set(0, 1.58, 0);
+    rotunda.add(entablature, pedimentGold);
+    reg(entablature, "sieve");
+
+    // Terrace Greenery & Leader Figures Collaborating on the 4th Floor
+    world.add(createTree(-3.4, 1.8, 6.17, 0.65));
+    world.add(createTree(7.3, 1.8, 6.17, 0.65));
+    [
+      [-1.1, 6.17, 1.7, 0x0284c7], [-0.75, 6.17, 1.65, 0xd4942a],
+      [2.8, 6.17, 1.75, 0x059669], [3.15, 6.17, 1.68, 0x7c3aed], [5.1, 6.17, 1.72, 0xdb2777]
+    ].forEach(([lx, ly, lz, col]) => {
+      const leaderFig = createPerson(col, 0.9);
+      leaderFig.position.set(lx, ly, lz);
+      world.add(leaderFig);
+    });
+
+    /* ==================== SPATIAL 3D PINS ==================== */
     const PIN_DEFS = [
-      { key: "oldStairs", cls: "pin-danger", pos: new THREE.Vector3(-5.3, 4.35, 1.35) },
-      { key: "foundation", cls: "pin-emerald", pos: new THREE.Vector3(1.8, 0.22, 2.75) },
-      { key: "sieve", cls: "pin-gold", pos: new THREE.Vector3(2.0, 6.45, 0) },
-      { key: "sh1", cls: "", pos: new THREE.Vector3(-2.2, 3.3, 1.05) },
-      { key: "sh2", cls: "", pos: new THREE.Vector3(-0.1, 4.15, 1.05) },
-      { key: "sh3", cls: "", pos: new THREE.Vector3(2.0, 3.3, 1.05) },
-      { key: "sh4", cls: "", pos: new THREE.Vector3(4.1, 4.15, 1.05) },
-      { key: "sh5", cls: "", pos: new THREE.Vector3(6.2, 3.3, 1.05) }
+      { key: "oldStairs", cls: "pin-danger", pos: new THREE.Vector3(-5.55, 4.3, 1.35) },
+      { key: "foundation", cls: "", pos: new THREE.Vector3(1.9, 0.48, 3.65) },
+      { key: "sieve", cls: "pin-gold", pos: new THREE.Vector3(1.9, 7.95, -1.6) },
+      { key: "sh1", cls: "", pos: new THREE.Vector3(-2.3, 3.2, 1.15) },
+      { key: "sh2", cls: "", pos: new THREE.Vector3(-0.2, 4.25, 1.15) },
+      { key: "sh3", cls: "", pos: new THREE.Vector3(1.9, 3.2, 1.15) },
+      { key: "sh4", cls: "", pos: new THREE.Vector3(4.0, 4.25, 1.15) },
+      { key: "sh5", cls: "", pos: new THREE.Vector3(6.1, 3.2, 1.15) }
     ];
 
     const pinsLayer = document.getElementById("pins-layer");
@@ -2006,11 +2195,11 @@ Foundation: "Family as a Team, Team as a Family".
       pinNodes[pd.key] = b;
     });
 
-    /* ==================== CAMERA & FOCUS LOGIC ==================== */
-    let theta = 0.08;
-    let phi = 1.23;
-    let radius = 25.2;
-    const target = new THREE.Vector3(0.45, 3.25, 0);
+    /* ==================== CAMERA ORBIT, ZOOM & FOCUS ==================== */
+    let theta = 0.14;
+    let phi = 1.22;
+    let radius = 28.6;
+    const target = new THREE.Vector3(0.45, 3.55, 0.2);
 
     let gTheta = theta;
     let gPhi = phi;
@@ -2019,43 +2208,39 @@ Foundation: "Family as a Team, Team as a Family".
 
     function focusElement(key) {
       activeKey = key;
-
       for (const b of document.querySelectorAll(".cam-btn[data-focus]")) {
         b.setAttribute("aria-pressed", String(b.dataset.focus === key));
       }
 
       if (key === "all") {
-        gTarget.set(0.45, 3.25, 0);
-        gRadius = 25.2;
-        gPhi = 1.23;
-        gTheta = 0.08;
-      } else if (key === "oldStairs") {
-        gTarget.set(-5.0, 3.2, 0);
-        gRadius = 12.6;
-        gPhi = 1.22;
-        gTheta = -0.22;
-      } else if (key === "foundation") {
-        gTarget.set(0.6, 1.2, 0);
-        gRadius = 16.5;
-        gPhi = 1.32;
-        gTheta = 0.12;
-      } else if (key === "sieve") {
-        gTarget.set(2.0, 5.5, 0);
-        gRadius = 14.8;
-        gPhi = 1.12;
-        gTheta = 0.1;
-      } else if (shafts[key]) {
-        gTarget.set(shafts[key].x, 3.45, 0);
-        gRadius = 11.4;
+        gTarget.set(0.45, 3.55, 0.2);
+        gRadius = 28.6;
         gPhi = 1.22;
         gTheta = 0.14;
+      } else if (key === "foundation") {
+        gTarget.set(1.5, 1.15, 2.2);
+        gRadius = 14.5;
+        gPhi = 1.28;
+        gTheta = 0.18;
+      } else if (key === "oldStairs") {
+        gTarget.set(-5.4, 3.2, 0.3);
+        gRadius = 11.8;
+        gPhi = 1.2;
+        gTheta = -0.24;
+      } else if (key === "sieve") {
+        gTarget.set(1.9, 6.2, -0.3);
+        gRadius = 13.5;
+        gPhi = 1.12;
+        gTheta = 0.12;
+      } else if (shafts[key]) {
+        gTarget.set(shafts[key].x, 3.75, 0.4);
+        gRadius = 10.6;
+        gPhi = 1.2;
+        gTheta = 0.16;
       }
 
-      // Highlight selected shaft glass
       Object.entries(shafts).forEach(([k, sh]) => {
-        const isSel = key === "all" || k === key;
-        sh.glassMat.opacity = k === key ? 0.48 : (key === "all" ? 0.25 : 0.12);
-        sh.glassMat.emissiveIntensity = k === key ? 0.36 : 0.12;
+        sh.glassMat.opacity = k === key ? 0.5 : (key === "all" ? 0.3 : 0.15);
       });
 
       renderInspector();
@@ -2072,7 +2257,20 @@ Foundation: "Family as a Team, Team as a Family".
       });
     }
 
-    // Drag & Raycast
+    // Wheel Zoom & +/- Buttons so users can inspect close-up 3D details!
+    canvas.addEventListener("wheel", (e) => {
+      e.preventDefault();
+      gRadius = Math.max(7.2, Math.min(34, gRadius + e.deltaY * 0.014));
+    }, { passive: false });
+
+    document.getElementById("zoom-in-btn").addEventListener("click", () => {
+      gRadius = Math.max(7.2, gRadius - 3.2);
+    });
+    document.getElementById("zoom-out-btn").addEventListener("click", () => {
+      gRadius = Math.min(34, gRadius + 3.2);
+    });
+
+    // Pointer Drag & Raycast Click
     let isDown = false, sx = 0, sy = 0, lx = 0, ly = 0;
     canvas.addEventListener("pointerdown", (e) => {
       isDown = true;
@@ -2083,7 +2281,7 @@ Foundation: "Family as a Team, Team as a Family".
     canvas.addEventListener("pointermove", (e) => {
       if (!isDown) return;
       gTheta -= (e.clientX - lx) * 0.0065;
-      gPhi = Math.max(0.55, Math.min(1.48, gPhi - (e.clientY - ly) * 0.0055));
+      gPhi = Math.max(0.55, Math.min(1.46, gPhi - (e.clientY - ly) * 0.0055));
       lx = e.clientX;
       ly = e.clientY;
     });
@@ -2112,7 +2310,7 @@ Foundation: "Family as a Team, Team as a Family".
     function onResize() {
       const r = canvas.parentElement.getBoundingClientRect();
       const w = Math.max(300, r.width);
-      const h = Math.max(540, r.height);
+      const h = Math.max(580, r.height);
       renderer.setSize(w, h, false);
       camera.aspect = w / h;
       camera.updateProjectionMatrix();
@@ -2126,6 +2324,7 @@ Foundation: "Family as a Team, Team as a Family".
       const box = d.inspect[activeKey] || d.inspect.all;
       document.getElementById("insp-tag").textContent = box.tag;
       document.getElementById("insp-title").textContent = box.title;
+      document.getElementById("insp-example").textContent = box.ex || "";
 
       const wrap = document.getElementById("insp-route");
       wrap.replaceChildren();
@@ -2179,10 +2378,10 @@ Foundation: "Family as a Team, Team as a Family".
 
     document.getElementById("theme-btn").addEventListener("click", () => {
       const root = document.documentElement;
-      root.setAttribute("data-theme", root.getAttribute("data-theme") === "dark" ? "light" : "dark");
+      root.setAttribute("data-theme", root.getAttribute("data-theme") === "light" ? "dark" : "light");
     });
 
-    // 3D Certificate Parallax
+    // 3D Ivory & Gold Certificate Parallax
     const certPlate = document.getElementById("cert-plate");
     certPlate.addEventListener("pointermove", (e) => {
       const r = certPlate.getBoundingClientRect();
@@ -2193,7 +2392,7 @@ Foundation: "Family as a Team, Team as a Family".
       certPlate.style.setProperty("--glare-y", `${(py * 100).toFixed(1)}%`);
     });
     certPlate.addEventListener("pointerleave", () => {
-      certPlate.style.transform = "rotateY(9deg) rotateX(4deg)";
+      certPlate.style.transform = "rotateY(8deg) rotateX(3.5deg)";
     });
 
     // Modal
@@ -2217,7 +2416,7 @@ Foundation: "Family as a Team, Team as a Family".
       }
     });
 
-    /* ==================== RENDER LOOP ==================== */
+    /* ==================== ANIMATION LOOP ==================== */
     renderInspector();
     const clock = new THREE.Clock();
 
@@ -2226,24 +2425,35 @@ Foundation: "Family as a Team, Team as a Family".
       const t = clock.getElapsedTime();
 
       if (autoSpin && !isDown) {
-        gTheta += 0.0025;
+        gTheta += 0.0024;
       }
 
-      theta += (gTheta - theta) * 0.075;
-      phi += (gPhi - phi) * 0.075;
-      radius += (gRadius - radius) * 0.075;
-      target.lerp(gTarget, 0.075);
+      theta += (gTheta - theta) * 0.08;
+      phi += (gPhi - phi) * 0.08;
+      radius += (gRadius - radius) * 0.08;
+      target.lerp(gTarget, 0.08);
 
-      // Animate all 5 elevator cabins traveling smoothly from Floor 1 through the Sorokin Sieve to Floor 4!
+      // Animate all 5 Elevator Cabins, Counterweights, Hoisting Cables & Rooftop Sheave Wheels!
       Object.entries(shafts).forEach(([k, sh]) => {
-        if (activeKey === k) {
-          // Selected cabin rises smoothly to the top Sorokin Sieve -> Floor 4
-          const cycle = (Math.sin(t * 1.35) + 1) * 0.5;
-          sh.cabin.position.y = 0.55 + cycle * 4.55;
-        } else {
-          const cycle = (Math.sin(t * 0.85 + sh.phase) + 1) * 0.5;
-          sh.cabin.position.y = 0.55 + cycle * 4.55;
-        }
+        const speed = activeKey === k ? 1.25 : 0.78;
+        const u = (Math.sin(t * speed + sh.phase) + 1) * 0.5; // 0..1
+        const cabY = 0.08 + u * 4.95;
+        sh.cabinGroup.position.y = cabY;
+
+        // Counterweight travels in opposite vertical direction
+        sh.counterweight.position.y = 0.4 + (1 - u) * 4.4;
+
+        // Sheave wheel rotates proportional to cabin height
+        sh.sheaveWheel.rotation.x = cabY * 1.65;
+
+        // Stretch hoisting cables live from sheave wheel (y=6.42) to cabin roof (cabY + 1.0)
+        const topY = 6.42;
+        const botY = cabY + 1.0;
+        const len = Math.max(0.15, topY - botY);
+        sh.cables.forEach((cMesh) => {
+          cMesh.scale.y = len;
+          cMesh.position.y = botY + len * 0.5;
+        });
       });
 
       camera.position.set(
@@ -2255,7 +2465,7 @@ Foundation: "Family as a Team, Team as a Family".
 
       renderer.render(scene, camera);
 
-      // Project spatial labels cleanly without edge clipping
+      // Project spatial callouts cleanly
       const rect = canvas.getBoundingClientRect();
       PIN_DEFS.forEach((pd) => {
         const el = pinNodes[pd.key];
@@ -2266,9 +2476,9 @@ Foundation: "Family as a Team, Team as a Family".
         }
         const rx = (v.x * 0.5 + 0.5) * rect.width;
         const ry = (-v.y * 0.5 + 0.5) * rect.height;
-        const visible = rx > 18 && rx < rect.width - 18 && ry > 62 && ry < rect.height - 36;
+        const visible = rx > 16 && rx < rect.width - 16 && ry > 68 && ry < rect.height - 46;
         el.style.display = visible ? "block" : "none";
-        const cx = Math.max(132, Math.min(rect.width - 108, rx));
+        const cx = Math.max(138, Math.min(rect.width - 120, rx));
         el.style.left = `${cx.toFixed(1)}px`;
         el.style.top = `${ry.toFixed(1)}px`;
       });
