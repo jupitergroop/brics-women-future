@@ -4,34 +4,32 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex, nofollow">
-  <title>BRICS WOMEN FUTURE · 3D-Архитектура 5 новых шахт социальных лифтов (1927–2027–2035)</title>
+  <title>BRICS WOMEN FUTURE · Каскадная 3D-система социальных лифтов и пересадок (1927–2027–2035)</title>
   <style>
     :root {
       --bg: #f6f4ef;
       --bg-grad: radial-gradient(1300px 680px at 20% 0%, #ffffff 0%, #f4f1ea 58%, #eae6dc 100%);
-      --panel: rgba(255, 255, 255, 0.94);
+      --panel: rgba(255, 255, 255, 0.95);
       --panel-solid: #ffffff;
       --panel-elev: #f5f2eb;
       --panel-tint: #eef6f4;
       --fg: #142033;
       --muted: #526075;
       --line: rgba(20, 32, 51, 0.12);
-      --line-strong: rgba(180, 120, 24, 0.42);
+      --line-strong: rgba(180, 120, 24, 0.44);
       --gold: #a96d12;
       --gold-bright: #d4942a;
       --gold-soft: rgba(212, 148, 42, 0.13);
       --emerald: #0d7a68;
       --emerald-soft: rgba(13, 122, 104, 0.11);
       --crimson: #c81e45;
-      --crimson-soft: rgba(200, 30, 69, 0.09);
-      --royal: #1d4ed8;
       --shadow: 0 16px 40px rgba(20, 32, 51, 0.07);
     }
 
     html[data-theme="dark"] {
       --bg: #0c1322;
       --bg-grad: radial-gradient(1300px 680px at 20% 0%, #172847 0%, #0c1322 65%);
-      --panel: rgba(19, 29, 49, 0.92);
+      --panel: rgba(19, 29, 49, 0.93);
       --panel-solid: #131d31;
       --panel-elev: #1b2944;
       --panel-tint: #132a2c;
@@ -45,8 +43,6 @@
       --emerald: #2dd4bf;
       --emerald-soft: rgba(45, 212, 191, 0.13);
       --crimson: #fb7185;
-      --crimson-soft: rgba(251, 113, 133, 0.14);
-      --royal: #60a5fa;
       --shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
     }
 
@@ -64,11 +60,10 @@
       background-image: var(--bg-grad);
       color: var(--fg);
       font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Arabic", sans-serif;
-      line-height: 1.56;
+      line-height: 1.55;
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Subtle architectural drafting grid */
     body::before {
       content: "";
       position: fixed;
@@ -84,7 +79,7 @@
     .page {
       position: relative;
       z-index: 1;
-      max-inline-size: 1400px;
+      max-inline-size: 1420px;
       margin-inline: auto;
       padding-block: 16px 72px;
       padding-inline: clamp(14px, 2.4vw, 32px);
@@ -93,7 +88,7 @@
       gap: 32px;
     }
 
-    /* Top Bar */
+    /* Header */
     .header-bar {
       display: flex;
       flex-wrap: nowrap;
@@ -111,7 +106,7 @@
       z-index: 40;
     }
 
-    @media (max-width: 1100px) {
+    @media (max-width: 1120px) {
       .header-bar {
         flex-wrap: wrap;
       }
@@ -144,7 +139,7 @@
     }
 
     .logo-sub {
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       color: var(--muted);
       display: block;
     }
@@ -159,9 +154,9 @@
     .top-nav a {
       color: var(--muted);
       text-decoration: none;
-      font-size: 0.82rem;
+      font-size: 0.81rem;
       font-weight: 600;
-      padding: 6px 11px;
+      padding: 6px 10px;
       border-radius: 9px;
       transition: color 0.16s, background 0.16s;
     }
@@ -239,15 +234,15 @@
       background: var(--panel);
       border: 1px solid var(--line);
       border-radius: 22px;
-      padding: clamp(20px, 2.6vw, 30px);
+      padding: clamp(20px, 2.5vw, 30px);
       box-shadow: var(--shadow);
     }
 
     .kicker {
       display: inline-block;
-      font-size: 0.74rem;
+      font-size: 0.73rem;
       font-weight: 800;
-      letter-spacing: 0.11em;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--emerald);
       background: var(--emerald-soft);
@@ -258,7 +253,7 @@
 
     h1 {
       margin: 0;
-      font-size: clamp(1.55rem, 1.15rem + 1.8vw, 2.4rem);
+      font-size: clamp(1.52rem, 1.12rem + 1.75vw, 2.32rem);
       line-height: 1.16;
       letter-spacing: -0.02em;
       font-weight: 800;
@@ -266,7 +261,7 @@
 
     .quote-card {
       margin: 0;
-      padding: 18px 20px;
+      padding: 17px 20px;
       background: var(--panel-elev);
       border: 1px solid var(--line-strong);
       border-inline-start: 4px solid var(--gold-bright);
@@ -275,30 +270,30 @@
 
     .quote-card blockquote {
       margin: 0;
-      font-size: 0.9rem;
-      line-height: 1.56;
+      font-size: 0.89rem;
+      line-height: 1.54;
       color: var(--fg);
       font-weight: 500;
     }
 
     .quote-card figcaption {
       margin-block-start: 8px;
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       color: var(--gold);
       font-weight: 700;
     }
 
-    /* === ZONE 1: SUNLIT HIGH-DETAIL 3D ARCHITECTURAL PAVILION === */
+    /* === ZONE 1: CASCADED 5-LEVEL SKY-LOBBY 3D BUILDING === */
     .studio-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1.65fr) minmax(350px, 0.95fr);
+      grid-template-columns: minmax(0, 1.66fr) minmax(355px, 0.94fr);
       gap: 20px;
       align-items: stretch;
     }
 
     .viewport-wrap {
       position: relative;
-      min-block-size: 630px;
+      min-block-size: 660px;
       border-radius: 22px;
       border: 1px solid var(--line-strong);
       background: linear-gradient(180deg, #dbeafe 0%, #eff6ff 38%, #f7f4ec 75%, #ebe5d8 100%);
@@ -313,7 +308,7 @@
     #webgl-canvas {
       inline-size: 100%;
       block-size: 100%;
-      min-block-size: 630px;
+      min-block-size: 660px;
       display: block;
       cursor: grab;
       touch-action: none;
@@ -323,32 +318,56 @@
       cursor: grabbing;
     }
 
-    /* Camera Bar */
-    .camera-bar {
+    /* Top Dual Controls: Routes with Transfers + Individual Shafts */
+    .overlay-top {
       position: absolute;
-      inset-block-start: 14px;
+      inset-block-start: 12px;
       inset-inline: 14px;
       display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
+      flex-direction: column;
+      gap: 7px;
       z-index: 10;
       pointer-events: none;
+    }
+
+    .bar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .bar-label {
+      font-size: 0.69rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 4px 8px;
+      border-radius: 6px;
+      background: rgba(20, 32, 51, 0.82);
+      color: #fde68a;
     }
 
     .cam-btn {
       pointer-events: auto;
       font: inherit;
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       font-weight: 700;
-      padding: 7px 12px;
-      border-radius: 10px;
-      background: rgba(255, 255, 255, 0.88);
+      padding: 6px 11px;
+      border-radius: 9px;
+      background: rgba(255, 255, 255, 0.9);
       backdrop-filter: blur(10px);
       color: #1e293b;
       border: 1px solid rgba(20, 32, 51, 0.16);
-      box-shadow: 0 4px 12px rgba(20, 32, 51, 0.08);
+      box-shadow: 0 3px 10px rgba(20, 32, 51, 0.07);
       cursor: pointer;
       transition: all 0.16s ease;
+    }
+
+    .cam-btn.route-btn {
+      border-color: rgba(180, 114, 14, 0.45);
+      background: rgba(255, 251, 235, 0.94);
+      color: #78350f;
     }
 
     .cam-btn:hover {
@@ -360,10 +379,10 @@
       background: #142033;
       color: #fde68a;
       border-color: #d4942a;
-      box-shadow: 0 6px 16px rgba(20, 32, 51, 0.22);
+      box-shadow: 0 6px 16px rgba(20, 32, 51, 0.24);
     }
 
-    /* Spatial 3D Labels (Crisp Architectural Callouts) */
+    /* Spatial 3D Callouts */
     .pins-layer {
       position: absolute;
       inset: 0;
@@ -377,17 +396,27 @@
       transform: translate(-50%, -50%);
       pointer-events: auto;
       cursor: pointer;
-      padding: 5px 10px;
+      padding: 4px 9px;
       border-radius: 8px;
-      background: rgba(255, 255, 255, 0.93);
+      background: rgba(255, 255, 255, 0.94);
       border: 1.5px solid rgba(13, 122, 104, 0.55);
       color: #142033;
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 800;
       white-space: nowrap;
       backdrop-filter: blur(6px);
-      box-shadow: 0 6px 16px rgba(20, 32, 51, 0.14);
+      box-shadow: 0 5px 14px rgba(20, 32, 51, 0.14);
       transition: all 0.15s ease;
+    }
+
+    .pin-3d small {
+      display: inline-block;
+      margin-inline-start: 4px;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: #142033;
+      color: #fde68a;
+      font-size: 0.64rem;
     }
 
     .pin-3d.pin-danger {
@@ -396,10 +425,12 @@
       background: rgba(255, 241, 242, 0.95);
     }
 
-    .pin-3d.pin-gold {
-      border-color: #b4690e;
-      color: #78350f;
-      background: rgba(254, 249, 235, 0.96);
+    .pin-3d.pin-floor {
+      background: rgba(20, 32, 51, 0.86);
+      color: #f8fafc;
+      border-color: rgba(212, 148, 42, 0.65);
+      font-size: 0.66rem;
+      pointer-events: none;
     }
 
     .pin-3d:hover,
@@ -424,12 +455,12 @@
     }
 
     .hint-pill {
-      background: rgba(255, 255, 255, 0.88);
+      background: rgba(255, 255, 255, 0.9);
       color: #1e293b;
       border: 1px solid rgba(20, 32, 51, 0.14);
       padding: 6px 12px;
       border-radius: 999px;
-      font-size: 0.74rem;
+      font-size: 0.73rem;
       font-weight: 600;
       backdrop-filter: blur(8px);
     }
@@ -440,22 +471,22 @@
       pointer-events: auto;
     }
 
-    /* Right Detailed Passport Inspector */
+    /* Right Inspector */
     .inspector {
       background: var(--panel);
       border: 1px solid var(--line);
       border-radius: 22px;
-      padding: 24px;
+      padding: 23px;
       box-shadow: var(--shadow);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 16px;
+      gap: 14px;
     }
 
     .insp-tag {
       display: inline-block;
-      font-size: 0.71rem;
+      font-size: 0.7rem;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.09em;
@@ -463,43 +494,51 @@
       border-radius: 6px;
       background: var(--gold-soft);
       color: var(--gold);
-      margin-block-end: 8px;
+      margin-block-end: 6px;
     }
 
     .insp-title {
-      margin: 0 0 6px;
-      font-size: 1.28rem;
+      margin: 0 0 5px;
+      font-size: 1.24rem;
       line-height: 1.24;
     }
 
-    .insp-example {
-      font-size: 0.81rem;
-      color: var(--emerald);
-      font-weight: 700;
-      margin-block: 0 10px;
+    .insp-range-badge {
+      display: inline-block;
+      font-size: 0.77rem;
+      font-weight: 800;
+      color: #ffffff;
+      background: var(--emerald);
+      padding: 3px 10px;
+      border-radius: 6px;
+      margin-block-end: 10px;
+    }
+
+    html[data-theme="dark"] .insp-range-badge {
+      color: #071318;
     }
 
     .insp-route {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 9px;
+      gap: 8px;
     }
 
     .route-step {
       background: var(--panel-elev);
       border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 10px 13px;
+      border-radius: 11px;
+      padding: 9px 12px;
     }
 
     .route-step small {
       display: block;
-      font-size: 0.69rem;
+      font-size: 0.68rem;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.07em;
       color: var(--emerald);
-      margin-block-end: 3px;
+      margin-block-end: 2px;
     }
 
     .route-step.gold {
@@ -513,24 +552,24 @@
 
     .route-step p {
       margin: 0;
-      font-size: 0.84rem;
+      font-size: 0.83rem;
       color: var(--fg);
-      line-height: 1.46;
+      line-height: 1.45;
     }
 
     .node-pills {
       display: flex;
       flex-wrap: wrap;
       gap: 5px;
-      padding-block-start: 12px;
+      padding-block-start: 10px;
       border-block-start: 1px solid var(--line);
     }
 
     .node-pill {
       font: inherit;
-      font-size: 0.72rem;
+      font-size: 0.71rem;
       font-weight: 700;
-      padding: 5px 9px;
+      padding: 4px 8px;
       border-radius: 7px;
       background: var(--panel-elev);
       color: var(--muted);
@@ -544,12 +583,12 @@
       background: var(--gold-soft);
     }
 
-    /* === STRUCTURED DETAILED SECTIONS === */
+    /* === SECTIONS BELOW === */
     .section-block {
       background: var(--panel);
       border: 1px solid var(--line);
       border-radius: 22px;
-      padding: clamp(22px, 3vw, 36px);
+      padding: clamp(22px, 3vw, 34px);
       box-shadow: var(--shadow);
     }
 
@@ -576,66 +615,59 @@
 
     h2 {
       margin: 0;
-      font-size: clamp(1.3rem, 1.05rem + 1vw, 1.82rem);
+      font-size: clamp(1.28rem, 1.05rem + 1vw, 1.8rem);
       line-height: 1.2;
     }
 
-    /* Detailed Foundation 3-Column Strip */
-    .foundation-card {
-      background: var(--panel-tint);
-      border: 1.5px solid rgba(13, 122, 104, 0.3);
-      border-radius: 18px;
-      padding: 20px 24px;
+    /* 5 Levels Table + Transfer Map */
+    .floors-strip {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 10px;
       margin-block-end: 24px;
     }
 
-    .foundation-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 10px;
-      margin-block-end: 14px;
+    @media (max-width: 1180px) {
+      .floors-strip {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      }
     }
 
-    .foundation-top h3 {
-      margin: 0;
-      font-size: 1.14rem;
-      color: var(--emerald);
-    }
-
-    .foundation-3col {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 14px;
-    }
-
-    .found-item {
-      background: var(--panel-solid);
+    .floor-chip {
+      background: var(--panel-elev);
       border: 1px solid var(--line);
+      border-inline-start: 4px solid var(--gold-bright);
       border-radius: 12px;
-      padding: 13px 15px;
+      padding: 12px 13px;
     }
 
-    .found-item strong {
+    .floor-chip b {
       display: block;
-      font-size: 0.85rem;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      margin-block-end: 3px;
+    }
+
+    .floor-chip strong {
+      display: block;
+      font-size: 0.88rem;
       margin-block-end: 4px;
-      color: var(--fg);
     }
 
-    .found-item p {
-      margin: 0;
-      font-size: 0.82rem;
+    .floor-chip span {
+      display: block;
+      font-size: 0.78rem;
       color: var(--muted);
+      line-height: 1.4;
     }
 
-    /* Detailed 5 Shafts Engineering Passports */
+    /* 5 Cascaded Shaft Passports */
     .shafts-detailed-grid {
       display: grid;
       grid-template-columns: repeat(5, minmax(0, 1fr));
       gap: 14px;
-      perspective: 1100px;
     }
 
     @media (max-width: 1220px) {
@@ -646,8 +678,7 @@
 
     @media (max-width: 960px) {
       .masthead,
-      .studio-grid,
-      .foundation-3col {
+      .studio-grid {
         grid-template-columns: 1fr;
       }
       .top-nav {
@@ -663,30 +694,39 @@
       padding: 18px 16px;
       display: flex;
       flex-direction: column;
-      gap: 11px;
+      gap: 10px;
       cursor: pointer;
-      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
     }
 
     .shaft-passport:hover {
-      transform: translateY(-5px);
+      transform: translateY(-4px);
       border-color: var(--gold-bright);
-      box-shadow: 0 16px 32px rgba(20, 32, 51, 0.11);
+      box-shadow: 0 14px 28px rgba(20, 32, 51, 0.11);
     }
 
     .sh-badge {
-      display: inline-flex;
+      display: flex;
       align-items: center;
       justify-content: space-between;
-      font-size: 0.73rem;
+      gap: 6px;
+      font-size: 0.71rem;
       font-weight: 900;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.06em;
       color: var(--emerald);
+    }
+
+    .range-tag {
+      background: #142033;
+      color: #fde68a;
+      padding: 2px 7px;
+      border-radius: 5px;
+      font-size: 0.69rem;
     }
 
     .shaft-passport h3 {
       margin: 0;
-      font-size: 1.02rem;
+      font-size: 1rem;
       line-height: 1.28;
     }
 
@@ -701,7 +741,7 @@
 
     .sh-spec-row b {
       display: block;
-      font-size: 0.69rem;
+      font-size: 0.68rem;
       text-transform: uppercase;
       letter-spacing: 0.06em;
       color: var(--gold);
@@ -719,7 +759,7 @@
       border-radius: 16px;
       padding: 20px 24px;
       margin-block-end: 22px;
-      font-size: clamp(0.96rem, 0.9rem + 0.25vw, 1.08rem);
+      font-size: clamp(0.95rem, 0.9rem + 0.25vw, 1.06rem);
       font-weight: 600;
       line-height: 1.55;
     }
@@ -767,7 +807,7 @@
       line-height: 1.48;
     }
 
-    /* Ivory & 24K Gold Embossed 3D Certificate */
+    /* 3D Certificate */
     .cert-showcase {
       display: grid;
       grid-template-columns: minmax(310px, 1fr) minmax(0, 1.25fr);
@@ -796,18 +836,7 @@
       transform-style: preserve-3d;
       transform: rotateY(8deg) rotateX(3.5deg);
       transition: transform 0.18s ease-out;
-      box-shadow:
-        -16px 22px 42px rgba(20, 32, 51, 0.16),
-        inset 0 0 0 1px rgba(201, 138, 34, 0.3);
-    }
-
-    .cert-plate::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: 18px;
-      pointer-events: none;
-      background: radial-gradient(400px circle at var(--glare-x, 30%) var(--glare-y, 25%), rgba(255, 255, 255, 0.72), transparent 60%);
+      box-shadow: -16px 22px 42px rgba(20, 32, 51, 0.16);
     }
 
     .cert-frame {
@@ -829,7 +858,6 @@
     .seal-chip {
       font-size: 0.67rem;
       font-weight: 800;
-      letter-spacing: 0.05em;
       padding: 4px 8px;
       border-radius: 5px;
       background: #fff9eb;
@@ -838,14 +866,13 @@
     }
 
     .cert-h {
-      font-size: 1.14rem;
+      font-size: 1.13rem;
       font-weight: 900;
-      letter-spacing: 0.03em;
       color: #142033;
     }
 
     .cert-sub {
-      font-size: 0.83rem;
+      font-size: 0.82rem;
       color: #334155;
     }
 
@@ -876,10 +903,9 @@
       background: radial-gradient(circle at 32% 30%, #f5c463, #b4690e 72%, #78350f 100%);
       color: #fffbeb;
       font-weight: 900;
-      font-size: 0.68rem;
+      font-size: 0.67rem;
       display: grid;
       place-content: center;
-      box-shadow: 0 4px 10px rgba(120, 53, 15, 0.32);
       border: 2px dashed rgba(255, 251, 235, 0.7);
       flex: none;
     }
@@ -1078,14 +1104,14 @@
       <div class="logo-lockup">
         <div class="logo-cube" aria-hidden="true">3D</div>
         <div>
-          <span class="logo-title">BRICS WOMEN FUTURE · 2035</span>
-          <span class="logo-sub" data-i18n="brandSub">Команда №1 · Мастерская управления «Сенеж» · Архитектурный 3D-макет 5 новых шахт лифтов</span>
+          <span class="logo-title">BRICS WOMEN FUTURE · SKY-LOBBY 2035</span>
+          <span class="logo-sub" data-i18n="brandSub">Команда №1 · «Сенеж» · Каскадная 3D-система 5 разных шахт и этажей пересадки</span>
         </div>
       </div>
 
       <nav class="top-nav" aria-label="Навигация">
-        <a href="#building3d" data-i18n="nav3d">3D-Макет здания</a>
-        <a href="#shafts5" data-i18n="navShafts">Паспорта 5 шахт</a>
+        <a href="#building3d" data-i18n="nav3d">3D-Каскад и пересадки</a>
+        <a href="#shafts5" data-i18n="navShafts">Отличия 5 шахт</a>
         <a href="#leadership" data-i18n="navLead">5 граней лидерства</a>
         <a href="#certificate" data-i18n="navCert">Сертификат вузов</a>
       </nav>
@@ -1096,7 +1122,7 @@
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
           <button type="button" class="lang-btn" data-lang="fa" aria-pressed="false">فارسی</button>
         </div>
-        <button type="button" class="icon-btn" id="theme-btn" aria-label="Светлая / тёмная тема">☀ / ☾</button>
+        <button type="button" class="icon-btn" id="theme-btn" aria-label="Тема">☀ / ☾</button>
       </div>
     </header>
 
@@ -1104,34 +1130,42 @@
       <!-- MASTHEAD -->
       <section class="masthead">
         <div>
-          <span class="kicker" data-i18n="kicker">100 ЛЕТ ТЕОРИИ П. А. СОРОКИНА (1927–2027) · МОДЕЛЬ РАСШИРЕНА ДЛЯ ВСЕХ</span>
-          <h1 data-i18n="h1Title">Пять новых шахт социальных лифтов на фундаменте «Семья как команда, команда как семья»</h1>
+          <span class="kicker" data-i18n="kicker">КАК В НАСТОЯЩЕМ НЕБОСКРЁБЕ И В ЖИЗНИ: НИ ОДИН ЛИФТ НЕ ВЕЗЁТ С ЗЕМЛИ СРАЗУ НА ВЕРШИНУ</span>
+          <h1 data-i18n="h1Title">Каскадная система 5 разных шахт с пересадочными этажами (Sky Lobbies)</h1>
         </div>
         <figure class="quote-card">
-          <blockquote data-i18n="heroThesis">«Классическим социальным лифтам Питирима Сорокина в 2027 году исполняется 100 лет. К 2035 году автоматизация закроет нижние этажи старых офисных лестниц. Мы строим светлую универсальную архитектуру из 5 новых шахт восхождения на фундаменте "Семья как команда, команда как семья" — для каждого человека, семьи и команды стран БРИКС+».</blockquote>
-          <figcaption data-i18n="heroThesisSub">Стратегический тезис защиты Команды №1 · Февраль 2027</figcaption>
+          <blockquote data-i18n="heroThesis">«У каждого из 5 лифтов — своя функция, свой этаж посадки и свой потолок высадки. Без свободного времени семьи не зайдёшь в учёбу; без базовой профессии бесполезен ИИ; без готового продукта или научного результата нечего делать на международном рынке БРИКС+. Наверх поднимаются каскадом с пересадками по переходным мостам и проверкой "Ситом Сорокина"».</blockquote>
+          <figcaption data-i18n="heroThesisSub">Инженерная и социологическая логика Команды №1 · 1927 → 2027 → 2035</figcaption>
         </figure>
       </section>
 
-      <!-- ZONE 1: SUNLIT HIGH-DETAIL 3D ARCHITECTURAL PAVILION -->
-      <section class="studio-grid" id="building3d" aria-label="Светлый детализированный 3D-макет здания социальных лифтов">
+      <!-- ZONE 1: CASCADED 3D SKY-LOBBY BUILDING WITH LIVE TRANSFER ROUTES -->
+      <section class="studio-grid" id="building3d" aria-label="Каскадный 3D-макет лифтов с пересадками">
         <div class="viewport-wrap">
-          <div class="camera-bar" role="group" aria-label="Камеры 3D-макета">
-            <button type="button" class="cam-btn" data-focus="all" aria-pressed="true" data-i18n="btnAll">Общий 3D-план павильона</button>
-            <button type="button" class="cam-btn" data-focus="foundation" aria-pressed="false" data-i18n="btnFound">Фундамент и колоннада</button>
-            <button type="button" class="cam-btn" data-focus="oldStairs" aria-pressed="false" data-i18n="btnOld">Обрыв лестницы 1927</button>
-            <button type="button" class="cam-btn" data-focus="sh1" aria-pressed="false" data-i18n="btnS1">01 · Образование</button>
-            <button type="button" class="cam-btn" data-focus="sh2" aria-pressed="false" data-i18n="btnS2">02 · Предпринимательство</button>
-            <button type="button" class="cam-btn" data-focus="sh3" aria-pressed="false" data-i18n="btnS3">03 · Управление ИИ</button>
-            <button type="button" class="cam-btn" data-focus="sh4" aria-pressed="false" data-i18n="btnS4">04 · Международность</button>
-            <button type="button" class="cam-btn" data-focus="sh5" aria-pressed="false" data-i18n="btnS5">05 · Экономика заботы</button>
+          <div class="overlay-top">
+            <!-- Row 1: Live Multi-Elevator Passenger Routes with Transfers -->
+            <div class="bar-row" role="group" aria-label="Маршруты с пересадками">
+              <span class="bar-label" data-i18n="lblRoutes">МАРШРУТЫ ПЕРЕСАДОК:</span>
+              <button type="button" class="cam-btn" data-focus="all" aria-pressed="true" data-i18n="btnAll">Весь каскад (5 этажей)</button>
+              <button type="button" class="cam-btn route-btn" data-focus="routeSpec" aria-pressed="false" data-i18n="btnR1">Маршрут А: Врач / Учёный (Ур. 0→4)</button>
+              <button type="button" class="cam-btn route-btn" data-focus="routeBiz" aria-pressed="false" data-i18n="btnR2">Маршрут Б: Свой бизнес в стране (Ур. 1→4)</button>
+              <button type="button" class="cam-btn route-btn" data-focus="routeBrics" aria-pressed="false" data-i18n="btnR3">Маршрут В: Лидер экспорта БРИКС+ (Ур. 0→5)</button>
+            </div>
+            <!-- Row 2: Individual Shafts with Distinct Floor Ranges -->
+            <div class="bar-row" role="group" aria-label="Отдельные шахты">
+              <button type="button" class="cam-btn" data-focus="sh1" aria-pressed="false" data-i18n="btnS1">1 · Забота (Ур. 0→2)</button>
+              <button type="button" class="cam-btn" data-focus="sh2" aria-pressed="false" data-i18n="btnS2">2 · Образование (Ур. 1→3)</button>
+              <button type="button" class="cam-btn" data-focus="sh3" aria-pressed="false" data-i18n="btnS3">3 · Управление ИИ (Ур. 2→4)</button>
+              <button type="button" class="cam-btn" data-focus="sh4" aria-pressed="false" data-i18n="btnS4">4 · Предпринимательство (Ур. 1→4)</button>
+              <button type="button" class="cam-btn" data-focus="sh5" aria-pressed="false" data-i18n="btnS5">5 · Международность (Ур. 3→5)</button>
+            </div>
           </div>
 
           <canvas id="webgl-canvas"></canvas>
           <div class="pins-layer" id="pins-layer"></div>
 
           <div class="viewport-footer">
-            <span class="hint-pill" data-i18n="hint3d">Крутите 3D-макет мышью/пальцем · Колесо мыши или +/− для приближения деталей (шкивы, тросы, двери, люди)</span>
+            <span class="hint-pill" data-i18n="hint3d">Выберите «Маршрут А / Б / В» сверху, чтобы увидеть живую пересадку пассажира по мостам между шахтами!</span>
             <div class="zoom-group">
               <button type="button" class="cam-btn" id="zoom-in-btn" aria-label="Приблизить">＋</button>
               <button type="button" class="cam-btn" id="zoom-out-btn" aria-label="Отдалить">－</button>
@@ -1140,106 +1174,113 @@
           </div>
         </div>
 
-        <!-- DETAILED PASSPORT INSPECTOR -->
+        <!-- RIGHT INSPECTOR -->
         <aside class="inspector" aria-live="polite">
           <div>
-            <span class="insp-tag" id="insp-tag">АРХИТЕКТУРНЫЙ ПАСПОРТ ЗДАНИЯ</span>
-            <h2 class="insp-title" id="insp-title">Павильон социальной мобильности 2035</h2>
-            <p class="insp-example" id="insp-example">4 этажа · парадная колоннада · 5 стеклянных лифтов с шкивами и кабинами</p>
+            <span class="insp-tag" id="insp-tag">КАСКАДНАЯ СИСТЕМА ПЕРЕСАДОК</span>
+            <h2 class="insp-title" id="insp-title">Почему все 5 шахт разной высоты и куда каждая везёт</h2>
+            <span class="insp-range-badge" id="insp-badge">5 ЭТАЖЕЙ ЗРЕЛОСТИ · 3 ПЕРЕСАДОЧНЫХ МОСТА (SKY LOBBIES)</span>
 
             <div class="insp-route" id="insp-route"></div>
           </div>
 
-          <div class="node-pills" id="node-pills" aria-label="Быстрый переход по узлам"></div>
+          <div class="node-pills" id="node-pills" aria-label="Быстрый выбор"></div>
         </aside>
       </section>
 
-      <!-- ZONE 2: DETAILED ENGINEERING PASSPORTS OF FOUNDATION & ALL 5 SHAFTS -->
+      <!-- ZONE 2: WHAT EACH FLOOR MEANS & HOW THE 5 SHAFTS DIFFER -->
       <section class="section-block" id="shafts5">
         <div class="section-header">
           <div>
-            <span class="section-num" data-i18n="secShaftsNum">УРОВЕНЬ I · ПОЛНАЯ ДЕТАЛИЗАЦИЯ МЕХАНИК ДЛЯ ВСЕХ</span>
-            <h2 data-i18n="secShaftsTitle">Инженерные паспорта фундамента и 5 новых шахт восхождения</h2>
+            <span class="section-num" data-i18n="secShaftsNum">УРОВЕНЬ I · ЧЁТКОЕ ОТЛИЧИЕ ЭТАЖЕЙ, ШАХТ И ПЕРЕХОДОВ</span>
+            <h2 data-i18n="secShaftsTitle">Куда везёт каждый лифт, где его потолок и где пересадка в следующий</h2>
           </div>
-          <a class="cta-btn ghost" href="atlas.html" data-i18n="btnAtlas">Атлас потребностей стран БРИКС+ (7 языков) →</a>
+          <a class="cta-btn ghost" href="atlas.html" data-i18n="btnAtlas">Атлас стран БРИКС+ (7 языков) →</a>
         </div>
 
-        <!-- Detailed Foundation 3-Part Breakdown -->
-        <div class="foundation-card">
-          <div class="foundation-top">
-            <h3 data-i18n="foundHead">Несущий фундамент здания: «Семья как команда, команда как семья»</h3>
-            <span style="font-size:0.78rem; font-weight:700; color:var(--gold);" data-i18n="foundTag">ЕДИНАЯ ПЛИТА ОПОРЫ ПОД ВСЕМИ 5 ШАХТАМИ</span>
+        <!-- 6 Distinct Levels (0 to 5) -->
+        <div class="floors-strip">
+          <div class="floor-chip">
+            <b>УРОВЕНЬ 0 · ОПОРА</b>
+            <strong data-i18n="fl0Title">Семья как команда, команда как семья</strong>
+            <span data-i18n="fl0Desc">Базовый фундамент ценностей, воспитания и взаимного доверия под всем зданием.</span>
           </div>
-          <div class="foundation-3col">
-            <div class="found-item">
-              <strong data-i18n="fd1Title">1. Семья как стратегическая команда</strong>
-              <p data-i18n="fd1Body">Три поколения семьи совместно планируют образовательные треки детей, здоровье и долголетие старших и устойчивость семейного бюджета.</p>
-            </div>
-            <div class="found-item">
-              <strong data-i18n="fd2Title">2. Команда как семья (уклад доверия)</strong>
-              <p data-i18n="fd2Body">Проектные и деловые команды строятся на взаимном плече и долгосрочном партнёрстве, исключая культуру выжимания и одиночного выгорания.</p>
-            </div>
-            <div class="found-item">
-              <strong data-i18n="fd3Title">3. Защита от кумовства («Сито Сорокина»)</strong>
-              <p data-i18n="fd3Body">Семья и команда дают энергию и тыл на входе, но на верхний этаж выпускает только объективная проверка реального дела наверху шахты.</p>
-            </div>
+          <div class="floor-chip">
+            <b>ЭТАЖ 1 · СТАРТ</b>
+            <strong data-i18n="fl1Title">Базовый диплом или ремесло</strong>
+            <span data-i18n="fl1Desc">Точка старта специалиста. Старая офисная лестница отсюда вверх оборвана (−70% рутины).</span>
+          </div>
+          <div class="floor-chip">
+            <b>ЭТАЖ 2 · ПЕРЕСАДКА А</b>
+            <strong data-i18n="fl2Title">Свободное время и свежий навык</strong>
+            <span data-i18n="fl2Desc">Быт разгружен, получена актуальная квалификация. Мост посадки в шахту «Управление ИИ».</span>
+          </div>
+          <div class="floor-chip">
+            <b>ЭТАЖ 3 · ПЕРЕСАДКА Б</b>
+            <strong data-i18n="fl3Title">Сильный профи / Готовый продукт</strong>
+            <span data-i18n="fl3Desc">Топ-эксперт с сертификатом вуза или упакованное микродело. Первый вход в шахту БРИКС+.</span>
+          </div>
+          <div class="floor-chip">
+            <b>ЭТАЖ 4 · ПЕРЕСАДКА В</b>
+            <strong data-i18n="fl4Title">Компания / Лаборатория в стране</strong>
+            <span data-i18n="fl4Desc">Национальный масштаб и штат цифровых агентов. Потолок внутреннего рынка и переход в экспорт.</span>
+          </div>
+          <div class="floor-chip">
+            <b>ЭТАЖ 5 · ВЕРШИНА</b>
+            <strong data-i18n="fl5Title">Международный масштаб БРИКС+</strong>
+            <span data-i18n="fl5Desc">Экспорт, межуниверситетские консорциумы в 10+ странах без эмиграции и запуск лифтов другим.</span>
           </div>
         </div>
 
-        <!-- 5 Detailed 4-Step Shaft Passports -->
+        <!-- 5 Distinct Shaft Passports with Exact Start -> End Floors & Transfers -->
         <div class="shafts-detailed-grid">
           <article class="shaft-passport" data-jump="sh1">
-            <div class="sh-badge"><span>ШАХТА 01</span><span>6–8 НЕДЕЛЬ</span></div>
-            <h3 data-i18n="sh1Title">Прикладное образование</h3>
+            <div class="sh-badge"><span>ШАХТА 01 · ЗАБОТА</span><span class="range-tag">ЭТАЖИ 0 → 2</span></div>
+            <h3 data-i18n="sh1Title">Экономика заботы (лифт времени семьи)</h3>
             <div class="sh-specs">
-              <div class="sh-spec-row"><b data-i18n="lblWho">Кто заходит (1 этаж)</b><span data-i18n="sh1Who">Врачи, инженеры, педагоги, учёные, управленцы с базовым дипломом (85–90% общества).</span></div>
-              <div class="sh-spec-row"><b data-i18n="lblMech">Механика подъёма</b><span data-i18n="sh1Mech">Короткие модули поверх базовой профессии без потери 4 лет; снимают «штраф за декрет».</span></div>
-              <div class="sh-spec-row"><b data-i18n="lblSieve">Сито Сорокина</b><span data-i18n="sh1Sieve">Живая защита прикладного проекта перед международной комиссией профессоров.</span></div>
-              <div class="sh-spec-row"><b data-i18n="lblOut">Выход на 4 этаж</b><span data-i18n="sh1Out">Двойной ключ: госудостоверение ДПО + сертификат консорциума престижных вузов БРИКС+.</span></div>
+              <div class="sh-spec-row"><b>ЧЕМ ОТЛИЧАЕТСЯ</b><span data-i18n="sh1Diff">Даёт базовый ресурс — свободные часы жизни. Пока семья завалена бытом и уходом, вход в учёбу и бизнес закрыт.</span></div>
+              <div class="sh-spec-row"><b>КУДА ВЕЗЁТ (ПОТОЛОК: 2 ЭТАЖ)</b><span data-i18n="sh1Dest">Снимает бытовое выгорание через проверенные сервисы заботы о детях и старших и высаживает на 2-м этаже.</span></div>
+              <div class="sh-spec-row"><b>ПЕРЕХОД В ДРУГУЮ ШАХТУ</b><span data-i18n="sh1Trans">По мосту 2-го этажа → пересадка в «Прикладное образование» (02) или «Предпринимательство» (04) (для создателей индустрии заботы).</span></div>
             </div>
           </article>
 
           <article class="shaft-passport" data-jump="sh2">
-            <div class="sh-badge"><span>ШАХТА 02</span><span>КООПЕРАЦИЯ</span></div>
-            <h3 data-i18n="sh2Title">Новое бизнес-мышление и предпринимательство</h3>
+            <div class="sh-badge"><span>ШАХТА 02 · НАВЫКИ</span><span class="range-tag">ЭТАЖИ 1 → 3</span></div>
+            <h3 data-i18n="sh2Title">Прикладное образование (лифт квалификации)</h3>
             <div class="sh-specs">
-              <div class="sh-spec-row"><b data-i18n="lblWho">Кто заходит (1 этаж)</b><span data-i18n="sh2Who">Самозанятые, ремесленники, авторы локальных сервисов и специалисты из найма.</span></div>
-              <div class="sh-spec-row"><b data-i18n="lblMech">Механика подъёма</b><span data-i18n="sh2Mech">Переход от одиночного выживания к продуктовой упаковке, расчёту юнит-экономики и сетевым гильдиям.</span></div>
-              <div class="sh-spec-row"><b data-i18n="lblSieve">Сито Сорокина</b><span data-i18n="sh2Sieve">Подтверждённые продажи, работающая финмодель и стандарт качества продукта.</span></div>
-              <div class="sh-spec-row"><b data-i18n="lblOut">Выход на 4 этаж</b><span data-i18n="sh2Out">Устойчивое масштабируемое предприятие, встроенное в партнёрские цепочки сбыта.</span></div>
+              <div class="sh-spec-row"><b>ЧЕМ ОТЛИЧАЕТСЯ</b><span data-i18n="sh2Diff">Для 85–90% людей (врачей, инженеров, педагогов, учёных): даёт прикладную квалификацию и диплом топ-вуза за 8 недель.</span></div>
+              <div class="sh-spec-row"><b>КУДА ВЕЗЁТ (ПОТОЛОК: 3 ЭТАЖ)</b><span data-i18n="sh2Dest">Поднимает с 1-го на 2–3 этаж (востребованный профи без «штрафа за декрет»). Само по себе образование бизнес и экспорт не строит!</span></div>
+              <div class="sh-spec-row"><b>ПЕРЕХОД В ДРУГУЮ ШАХТУ</b><span data-i18n="sh2Trans">По мосту 2-го или 3-го этажа → пересадка в «Управление ИИ» (03), в «Предпринимательство» (04) или с научным проектом в «БРИКС+» (05).</span></div>
             </div>
           </article>
 
           <article class="shaft-passport" data-jump="sh3">
-            <div class="sh-badge"><span>ШАХТА 03</span><span>×10 МОЩНОСТЬ</span></div>
-            <h3 data-i18n="sh3Title">Управление ИИ</h3>
+            <div class="sh-badge"><span>ШАХТА 03 · РЫЧАГ ×10</span><span class="range-tag">ЭТАЖИ 2 → 4</span></div>
+            <h3 data-i18n="sh3Title">Управление ИИ (посадка только со 2 этажа!)</h3>
             <div class="sh-specs">
-              <div class="sh-spec-row"><b data-i18n="lblWho">Кто заходит (1 этаж)</b><span data-i18n="sh3Who">Специалисты любых отраслей и малые команды, чью ручную рутину заменяет автоматизация.</span></div>
-              <div class="sh-spec-row"><b data-i18n="lblMech">Механика подъёма</b><span data-i18n="sh3Mech">Единственная технологическая шахта: переход в позицию оркестратора 20–50 цифровых агентов.</span></div>
-              <div class="sh-spec-row"><b data-i18n="lblSieve">Сито Сорокина</b><span data-i18n="sh3Sieve">Внедрённый контур автоматизации процессов без утечек персональных данных.</span></div>
-              <div class="sh-spec-row"><b data-i18n="lblOut">Выход на 4 этаж</b><span data-i18n="sh3Out">Архитектор систем и основатель «компании одного лидера» с выработкой целого штата.</span></div>
+              <div class="sh-spec-row"><b>ЧЕМ ОТЛИЧАЕТСЯ</b><span data-i18n="sh3Diff">Не спускается на 1-й этаж! Без твёрдой профессии в руках ИИ бесполезен. Это усилитель для тех, у кого уже есть квалификация.</span></div>
+              <div class="sh-spec-row"><b>КУДА ВЕЗЁТ (ПОТОЛОК: 4 ЭТАЖ)</b><span data-i18n="sh3Dest">Везёт со 2-го на 3–4 этаж: превращает одного профи в руководителя штата из 20–50 цифровых агентов.</span></div>
+              <div class="sh-spec-row"><b>ПЕРЕХОД В ДРУГУЮ ШАХТУ</b><span data-i18n="sh3Trans">По мосту 3–4 этажа → пересадка в «Предпринимательство» (04) («компания одного основателя») или в «Международность БРИКС+» (05).</span></div>
             </div>
           </article>
 
           <article class="shaft-passport" data-jump="sh4">
-            <div class="sh-badge"><span>ШАХТА 04</span><span>10+ СТРАН</span></div>
-            <h3 data-i18n="sh4Title">Международность (коридор БРИКС+)</h3>
+            <div class="sh-badge"><span>ШАХТА 04 · СВОЁ ДЕЛО</span><span class="range-tag">ЭТАЖИ 1 → 4</span></div>
+            <h3 data-i18n="sh4Title">Новое бизнес-мышление и предпринимательство</h3>
             <div class="sh-specs">
-              <div class="sh-spec-row"><b data-i18n="lblWho">Кто заходит (1 этаж)</b><span data-i18n="sh4Who">Региональные компании, научные лаборатории вузов, авторы образовательных программ.</span></div>
-              <div class="sh-spec-row"><b data-i18n="lblMech">Механика подъёма</b><span data-i18n="sh4Mech">Прямые мосты между вузами и бизнесом РФ, КНР, Индии, Ирана, Бразилии и ЮАР без эмиграции.</span></div>
-              <div class="sh-spec-row"><b data-i18n="lblSieve">Сито Сорокина</b><span data-i18n="sh4Sieve">Совместный межуниверситетский проект, публикация или экспортный контракт в 2+ странах.</span></div>
-              <div class="sh-spec-row"><b data-i18n="lblOut">Выход на 4 этаж</b><span data-i18n="sh4Out">Международный партнёр и экспортёр, живущий и платящий налоги у себя на родине.</span></div>
+              <div class="sh-spec-row"><b>ЧЕМ ОТЛИЧАЕТСЯ</b><span data-i18n="sh4Diff">Единственная шахта, которая превращает навык в выручку, продукт, рабочие места и сетевую компанию.</span></div>
+              <div class="sh-spec-row"><b>КУДА ВЕЗЁТ (ПОТОЛОК: 4 ЭТАЖ)</b><span data-i18n="sh4Dest">Везёт от ремесла/самозанятости (1–2 этаж) к упакованному микроделу (3 этаж) и устойчивой компании в стране (4 этаж).</span></div>
+              <div class="sh-spec-row"><b>ПЕРЕХОД В ДРУГУЮ ШАХТУ</b><span data-i18n="sh4Trans">Достигнув потолка внутреннего рынка на 3–4 этаже и пройдя «Сито Сорокина» → пересадка по мосту в высотную шахту «БРИКС+» (05).</span></div>
             </div>
           </article>
 
           <article class="shaft-passport" data-jump="sh5">
-            <div class="sh-badge"><span>ШАХТА 05</span><span>ВРЕМЯ И РЫНОК</span></div>
-            <h3 data-i18n="sh5Title">Экономика заботы</h3>
+            <div class="sh-badge"><span>ШАХТА 05 · ВЕРШИНА</span><span class="range-tag">ЭТАЖИ 3 → 5</span></div>
+            <h3 data-i18n="sh5Title">Международность БРИКС+ (посадка с 3–4 этажа!)</h3>
             <div class="sh-specs">
-              <div class="sh-spec-row"><b data-i18n="lblWho">Кто заходит (1 этаж)</b><span data-i18n="sh5Who">Все работающие семьи (как заказчики времени) + основатели сервисов здоровья и развития.</span></div>
-              <div class="sh-spec-row"><b data-i18n="lblMech">Механика подъёма</b><span data-i18n="sh5Mech">Перевод невидимого домашнего ухода в проверенные цифровые платформы помощи семье и старшим.</span></div>
-              <div class="sh-spec-row"><b data-i18n="lblSieve">Сито Сорокина</b><span data-i18n="sh5Sieve">Сертификация безопасности, стандартов качества ухода и доверия семей.</span></div>
-              <div class="sh-spec-row"><b data-i18n="lblOut">Выход на 4 этаж</b><span data-i18n="sh5Out">Освобождённое время миллионов специалистов + лидеры новой индустрии активного долголетия.</span></div>
+              <div class="sh-spec-row"><b>ЧЕМ ОТЛИЧАЕТСЯ</b><span data-i18n="sh5Diff">Высотный экспресс верхнего яруса: с 1-го этажа без готового продукта или научной разработки в него войти нельзя!</span></div>
+              <div class="sh-spec-row"><b>КУДА ВЕЗЁТ (ЭТАЖ 5)</b><span data-i18n="sh5Dest">Принимает пересадку на 3–4 этаже и выводит компанию или лабораторию на рынки и вузы 10+ стран БРИКС+ без эмиграции.</span></div>
+              <div class="sh-spec-row"><b>ВОЗВРАТ ЛИФТА</b><span data-i18n="sh5Trans">С 5-го этажа лидер включает в свои экспортные и научные цепочки новые команды снизу («возвращённый лифт»).</span></div>
             </div>
           </article>
         </div>
@@ -1249,51 +1290,51 @@
       <section class="section-block" id="leadership">
         <div class="section-header">
           <div>
-            <span class="section-num" data-i18n="secLeadNum">УРОВЕНЬ II · ЖЕНСКОЕ ЛИДЕРСТВО КАК ТОЧКА СБОРКИ АРХИТЕКТУРЫ</span>
-            <h2 data-i18n="secLeadTitle">Формула и 5 граней женского лидерства BRICS WOMEN FUTURE</h2>
+            <span class="section-num">УРОВЕНЬ II · ЖЕНСКОЕ ЛИДЕРСТВО КАК НАВИГАТОР ПЕРЕСАДОК</span>
+            <h2>Формула и 5 граней женского лидерства BRICS WOMEN FUTURE</h2>
           </div>
-          <button type="button" class="cta-btn ghost" id="btn-copy-leadership" data-i18n="btnOpenPitch">Скопировать тезисы для чата</button>
+          <button type="button" class="cta-btn ghost" id="btn-copy-leadership">Скопировать объяснение системы для чата</button>
         </div>
 
-        <div class="formula-banner" data-i18n="leadFormula">Женское лидерство в BRICS WOMEN FUTURE — это способность женщины быть автором и стратегом собственного дела, научного или общественного проекта, опираясь на современные технологии, престижное непрерывное образование и международную кооперацию, когда её рост укрепляет семью и открывает социальный лифт для других людей вокруг неё.</div>
+        <div class="formula-banner">Женское лидерство в BRICS WOMEN FUTURE — это способность женщины быть автором и стратегом собственного дела, научного или общественного проекта, опираясь на современные технологии, престижное непрерывное образование и международную кооперацию, когда её рост укрепляет семью и открывает социальный лифт для других людей вокруг неё.</div>
 
         <div class="pillars-5">
           <article class="pillar-card">
             <span class="roman">ГРАНЬ I</span>
-            <h3 data-i18n="f1Title">Лидерство стратега (без износа)</h3>
-            <p data-i18n="f1Body">Рутина передана умным системам, бытовая нагрузка снята сервисами заботы, а живая энергия направлена на стратегию, науку, ключевые решения и людей.</p>
+            <h3>Лидерство стратега (без износа)</h3>
+            <p>Рутина передана системам, бытовая нагрузка снята сервисами заботы на 1–2 этажах, а энергия направлена на стратегию, науку и людей.</p>
           </article>
           <article class="pillar-card">
             <span class="roman">ГРАНЬ II</span>
-            <h3 data-i18n="f2Title">Лидерство реального дела</h3>
-            <p data-i18n="f2Body">По Питириму Сорокину статус определяет созидательный результат, а не кресло: от локального микропредприятия и лаборатории до международной компании.</p>
+            <h3>Лидерство реального дела</h3>
+            <p>По Питириму Сорокину каждый переход на этаж выше даёт проверенный результат, а не табличка на двери.</p>
           </article>
           <article class="pillar-card">
             <span class="roman">ГРАНЬ III</span>
-            <h3 data-i18n="f3Title">«Вместе с семьёй, а не ценой семьи»</h3>
-            <p data-i18n="f3Body">Женщина выступает стратегом образовательных маршрутов детей, опоры старших и сохранения корней. Семья даёт ресурс, а масштаб лидера защищает семью.</p>
+            <h3>«Вместе с семьёй, а не ценой семьи»</h3>
+            <p>Женщина выстраивает маршруты пересадок для детей, опору старших и устойчивость всей семейной команды.</p>
           </article>
           <article class="pillar-card">
             <span class="roman">ГРАНЬ IV</span>
-            <h3 data-i18n="f4Title">Мостовая дипломатия доверия</h3>
-            <p data-i18n="f4Body">Горизонтальная сборка «равный с равным», эмоциональный интеллект, медиация и умение соединять университеты и бизнес разных культур стран БРИКС+.</p>
+            <h3>Мостовая дипломатия доверия</h3>
+            <p>Горизонтальная сборка «равный с равным», соединяющая университеты и бизнес разных культур на верхних этажах БРИКС+.</p>
           </article>
           <article class="pillar-card">
             <span class="roman">ГРАНЬ V</span>
-            <h3 data-i18n="f5Title">Лидерство «возвращённого лифта»</h3>
-            <p data-i18n="f5Body">Поднялась сама — открой маршрут следующим через живые истории, наставничество и включение малых предприятий в общие международные цепочки.</p>
+            <h3>Лидерство «возвращённого лифта»</h3>
+            <p>Поднявшись по каскаду до 4–5 этажа, лидер открывает рабочие места, наставничество и пересадки десяткам людей следом.</p>
           </article>
         </div>
       </section>
 
-      <!-- ZONE 4: IVORY & GOLD 3D CERTIFICATE & UNIVERSITY CONSORTIUM -->
+      <!-- ZONE 4: 3D CERTIFICATE & UNIVERSITY CONSORTIUM -->
       <section class="section-block" id="certificate">
         <div class="section-header">
           <div>
-            <span class="section-num" data-i18n="sec3Num">УРОВЕНЬ III · ИНСТИТУЦИОНАЛЬНОЕ ПРИЗНАНИЕ («ДВОЙНОЙ КЛЮЧ»)</span>
-            <h2 data-i18n="sec3Title">Совместный сертификат консорциума престижных вузов БРИКС+ (72 ч. / 8 недель)</h2>
+            <span class="section-num">УРОВЕНЬ III · ПРОПУСК НА ПЕРЕСАДОЧНЫХ УЗЛАХ («СИТО СОРОКИНА»)</span>
+            <h2>Модель «Двойного ключа»: сертификат консорциума престижных вузов БРИКС+</h2>
           </div>
-          <button type="button" class="cta-btn" id="btn-open-loi" data-i18n="btnOpenLoi">Открыть бланк Письма о намерениях для вуза (LOI)</button>
+          <button type="button" class="cta-btn" id="btn-open-loi">Открыть бланк Письма о намерениях для вуза (LOI)</button>
         </div>
 
         <div class="cert-showcase">
@@ -1306,13 +1347,13 @@
                   <span class="seal-chip">SENEZH · TEAM 1</span>
                 </div>
                 <div style="font-size:0.7rem; letter-spacing:0.11em; color:#8c5308; font-weight:900;">CENTENARY OF P. A. SOROKIN · 1927–2027</div>
-                <div class="cert-h" data-i18n="certTitle">BRICS+ EXECUTIVE MICRO-CREDENTIAL</div>
-                <div class="cert-sub" data-i18n="certCourse">Прикладные компетенции, новое предпринимательство и трансграничная кооперация в странах БРИКС+ · 72 ак. часа (8 недель)</div>
-                <div class="cert-verify" data-i18n="certSieve">✓ Пройдено «Сито Сорокина»: успешная защита работающего проекта перед международной комиссией профессоров</div>
+                <div class="cert-h">BRICS+ EXECUTIVE MICRO-CREDENTIAL</div>
+                <div class="cert-sub">Прикладные компетенции, новое предпринимательство и трансграничная кооперация в странах БРИКС+ · 72 ак. часа (8 недель)</div>
+                <div class="cert-verify">✓ Пройдено «Сито Сорокина»: защита работающего проекта для перехода на верхний ярус БРИКС+</div>
                 <div class="cert-foot">
                   <div>
                     <div>Registry: <code>BWF-2027-CONSORTIUM</code></div>
-                    <div data-i18n="certDual">ФИС ФРДО (РФ) + BRICS+ QR Verification</div>
+                    <div>ФИС ФРДО (РФ) + BRICS+ QR Verification</div>
                   </div>
                   <div style="display:flex; align-items:center; gap:10px;">
                     <div class="wax-seal" aria-hidden="true">BRICS+</div>
@@ -1323,7 +1364,6 @@
                       <rect x="27" y="5" width="4" height="4" fill="currentColor"/>
                       <rect x="2" y="24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2.4"/>
                       <rect x="5" y="27" width="4" height="4" fill="currentColor"/>
-                      <rect x="15" y="4" width="3" height="3" fill="currentColor"/>
                       <rect x="14" y="14" width="8" height="5" fill="currentColor"/>
                       <rect x="4" y="16" width="7" height="3" fill="currentColor"/>
                       <rect x="25" y="16" width="9" height="3" fill="currentColor"/>
@@ -1339,54 +1379,27 @@
           <div class="spec-stack">
             <div class="dual-keys-row">
               <div class="key-tile">
-                <strong data-i18n="k1Title">Ключ 1 · Госудостоверение ДПО (РФ и ЕАЭС)</strong>
-                <p data-i18n="k1Body">72 ак. часа от опорного российского вуза с гослицензией и внесением в ФИС ФРДО. Утверждается самим вузом за 3–5 недель без межправительственной бюрократии.</p>
+                <strong>Ключ 1 · Госудостоверение ДПО (переход 1 → 3 этаж)</strong>
+                <p>72 ак. часа от опорного российского вуза с гослицензией и внесением в ФИС ФРДО. Даёт официальный профессиональный статус за 8 недель.</p>
               </div>
               <div class="key-tile">
-                <strong data-i18n="k2Title">Ключ 2 · Сертификат консорциума БРИКС+</strong>
-                <p data-i18n="k2Body">По рамочному MoU каждый зарубежный вуз даёт 1 онлайн-модуль (4–6 ч.) своего профессора и 1 эксперта в комиссию защиты. Финансирование: гранты + платный трек $200–$350 (20–30% опорному вузу).</p>
+                <strong>Ключ 2 · Сертификат консорциума БРИКС+ (переход 3 → 5 этаж)</strong>
+                <p>По рамочному MoU зарубежные вузы дают по 1 модулю (4–6 ч.) и 1 профессору в комиссию защиты, открывая выпускникам доверенный вход в сеть БРИКС+.</p>
               </div>
             </div>
 
-            <table class="clean-table">
-              <thead>
-                <tr>
-                  <th data-i18n="th1">Модуль пилота (8 недель / 72 ч.)</th>
-                  <th data-i18n="th2">Часы</th>
-                  <th data-i18n="th3">Твёрдый защищаемый результат</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td data-i18n="r1c1">01 · Прикладные компетенции и архитектура систем</td>
-                  <td>24</td>
-                  <td data-i18n="r1c3">Настроенный рабочий контур под свою профессию, научную тему или компанию</td>
-                </tr>
-                <tr>
-                  <td data-i18n="r2c1">02 · Новое бизнес-мышление и упаковка продукта</td>
-                  <td>24</td>
-                  <td data-i18n="r2c3">Финансовая модель, стандарт качества и готовое предложение для рынка</td>
-                </tr>
-                <tr>
-                  <td data-i18n="r3c1">03 · Коридор БРИКС+ и комиссия профессоров</td>
-                  <td>24</td>
-                  <td data-i18n="r3c3">Партнёрский план в 2+ странах БРИКС+ и защита перед международным жюри вузов</td>
-                </tr>
-              </tbody>
-            </table>
-
             <div class="governance-bar">
               <div class="gov-col">
-                <small data-i18n="g1Role">Площадка и модерация</small>
-                <p data-i18n="g1Text">Поток «Женщина-лидер. БРИКС» («Сенеж»), Команда №1. Модератор: Е. Б. Соломатин. Сомодератор: д.соц.н. И. Э. Петрова (ННГУ).</p>
+                <small>Площадка и модерация</small>
+                <p>Поток «Женщина-лидер. БРИКС» («Сенеж»), Команда №1. Модератор: Е. Б. Соломатин. Сомодератор: д.соц.н. И. Э. Петрова (ННГУ).</p>
               </div>
               <div class="gov-col">
-                <small data-i18n="g2Role">Целевой консорциум вузов</small>
-                <p data-i18n="g2Text">ННГУ им. Лобачевского, ДПО МГУ и МГУ-ППИ (РФ/КНР), National Skills University (Иран, д-р Сепидех Юсефванд), вузы сети БРИКС+.</p>
+                <small>Целевой консорциум вузов</small>
+                <p>ННГУ им. Лобачевского, ДПО МГУ и МГУ-ППИ (РФ/КНР), National Skills University (Иран, д-р Сепидех Юсефванд), вузы сети БРИКС+.</p>
               </div>
               <div class="gov-col">
-                <small data-i18n="g3Role">Технологический оператор</small>
-                <p data-i18n="g3Text">ООО «Юпитер Групп» и образовательное агентство «ИнКадр» (основатель Зинаида Юпитер, DBA).</p>
+                <small>Технологический оператор</small>
+                <p>ООО «Юпитер Групп» и образовательное агентство «ИнКадр» (основатель Зинаида Юпитер, DBA).</p>
               </div>
             </div>
           </div>
@@ -1407,9 +1420,9 @@
       <pre class="modal-pre" id="modal-pre" tabindex="0"></pre>
       <div class="modal-foot">
         <span class="copy-msg" id="copy-msg" aria-live="polite"></span>
-        <button type="button" class="cta-btn" id="btn-copy-modal" data-i18n="btnCopy">Скопировать</button>
+        <button type="button" class="cta-btn" id="btn-copy-modal">Скопировать</button>
         <form method="dialog">
-          <button type="submit" class="cta-btn ghost" data-i18n="btnClose">Закрыть</button>
+          <button type="submit" class="cta-btn ghost">Закрыть</button>
         </form>
       </div>
     </div>
@@ -1418,338 +1431,121 @@
   <script type="module">
     import * as THREE from "./vendor/three.module.min.js";
 
-    /* ==================== MULTILINGUAL CONTENT ==================== */
-    const DATA = {
-      ru: {
-        dir: "ltr",
-        brandSub: "Команда №1 · Мастерская управления «Сенеж» · Архитектурный 3D-макет 5 новых шахт лифтов",
-        nav3d: "3D-Макет здания",
-        navShafts: "Паспорта 5 шахт",
-        navLead: "5 граней лидерства",
-        navCert: "Сертификат вузов",
-        kicker: "100 ЛЕТ ТЕОРИИ П. А. СОРОКИНА (1927–2027) · МОДЕЛЬ РАСШИРЕНА ДЛЯ ВСЕХ",
-        h1Title: "Пять новых шахт социальных лифтов на фундаменте «Семья как команда, команда как семья»",
-        heroThesis: "«Классическим социальным лифтам Питирима Сорокина в 2027 году исполняется 100 лет. К 2035 году автоматизация закроет нижние этажи старых офисных лестниц. Мы строим светлую универсальную архитектуру из 5 новых шахт восхождения на фундаменте \"Семья как команда, команда как семья\" — для каждого человека, семьи и команды стран БРИКС+».",
-        heroThesisSub: "Стратегический тезис защиты Команды №1 · Февраль 2027",
-        btnAll: "Общий 3D-план павильона",
-        btnFound: "Фундамент и колоннада",
-        btnOld: "Обрыв лестницы 1927",
-        btnS1: "01 · Образование",
-        btnS2: "02 · Предпринимательство",
-        btnS3: "03 · Управление ИИ",
-        btnS4: "04 · Международность",
-        btnS5: "05 · Экономика заботы",
-        hint3d: "Крутите 3D-макет мышью/пальцем · Колесо мыши или ＋/－ для приближения деталей (шкивы, тросы, двери, люди)",
-        btnSpin: "⟳ Облёт",
-        pins: {
-          oldStairs: "Лестница 1927 · Обрыв 2–3 этажей (−70%)",
-          foundation: "Фундамент · Семья как команда, команда как семья",
-          sieve: "Терраса 4 этажа · Сито Сорокина и Ротонда вузов",
-          sh1: "01 · Прикладное образование",
-          sh2: "02 · Бизнес-мышление",
-          sh3: "03 · Управление ИИ",
-          sh4: "04 · Международность",
-          sh5: "05 · Экономика заботы"
-        },
-        inspect: {
-          all: {
-            tag: "АРХИТЕКТУРНЫЙ 3D-ПАВИЛЬОН · 4 ЭТАЖА И 5 ЛИФТОВ",
-            title: "Светлое здание социальной мобильности 2035",
-            ex: "Детали макета: парадная мраморная лестница · колоннада · 5 стеклянных шахт с тросами, шкивами, противовесами и людьми",
-            steps: [
-              { lbl: "Парадный подиум и колоннада (внизу)", txt: "Несущий фундамент «Семья как команда, команда как семья» с 12 колоннами и фигурками семей и команд на входе.", gold: false },
-              { lbl: "Левое крыло (старая лестница XX века)", txt: "Каменный марш с перилами обрывается на 2-м этаже перед ограждением: рутинные офисные ступени уходят в прошлое.", gold: false },
-              { lbl: "5 хрустальных лифтовых шахт", txt: "У каждой шахты — латунный каркас, раздвижные двери по этажам, машинное отделение с вращающимся шкивом, стальные тросы и кабина с пассажиром.", gold: false },
-              { lbl: "Терраса 4-го этажа и Ротонда вузов", txt: "Золотые порталы «Сито Сорокина» выпускают прошедших проверку делом на верхнюю террасу консорциума университетов БРИКС+.", gold: true }
-            ]
-          },
-          foundation: {
-            tag: "ПАРАДНЫЙ СТИЛОБАТ И КОЛОННАДА · КУЛЬТУРНЫЙ КОД",
-            title: "Фундамент: «Семья как команда, команда как семья»",
-            ex: "Мраморный стилобат, 5 входных ступеней, 12 несущих колонн и скульптурные группы команд на площади",
-            steps: [
-              { lbl: "Почему это именно фундамент", txt: "В отличие от «блата» (где семья везёт в обход заслуг), фундамент даёт честную опору, здоровье и доверие для входа в любую из 5 шахт.", gold: false },
-              { lbl: "Семья как команда", txt: "Старшие дают корни и мудрость, родители — стратегию и ресурсы, дети — скорость освоения новых знаний в лучших вузах.", gold: false },
-              { lbl: "Команда как семья", txt: "Рабочие и проектные коллективы строятся на взаимной выручке и уважении к жизненному циклу человека.", gold: true }
-            ]
-          },
-          oldStairs: {
-            tag: "ЛЕВОЕ КРЫЛО ПАВИЛЬОНА · ИСЧЕРПАНИЕ МОДЕЛИ 1927 ГОДА",
-            title: "Обрыв старой маршевой лестницы на 2–3 этажах",
-            ex: "На макете: фигурка выпускника на площадке 2-го этажа перед разобранным пролётом и барьером безопасности",
-            steps: [
-              { lbl: "1 этаж (Вход открыт)", txt: "Диплом вуза или колледжа по-прежнему приводит человека на 1-й этаж здания.", gold: false },
-              { lbl: "Разрыв на 2–3 этажах (−70% рутины)", txt: "Стартовые роли младшего бухгалтера, переводчика, аналитика и референта автоматизируются — пеший пролёт исчезает.", gold: false },
-              { lbl: "Переход в 5 лифтов", txt: "Вместо 10 лет выслуги человек переходит по галерее 1-го этажа в одну из 5 скоростных лифтовых шахт.", gold: true }
-            ]
-          },
-          sieve: {
-            tag: "ЗОЛОТЫЕ ПОРТАЛЫ 4-ГО ЭТАЖА И РОТОНДА ВУЗОВ",
-            title: "«Сито Сорокина» и терраса консорциума БРИКС+",
-            ex: "На макете: золотые пропускные кольца под перекрытием 4-го этажа и купольная ротонда университетов на крыше",
-            steps: [
-              { lbl: "Механика «Сита Сорокина»", txt: "Каждая кабина проходит через верхний квалификационный шлюз: защиту реального работающего проекта, продукта или исследования.", gold: false },
-              { lbl: "Двойной ключ университетов", txt: "Прошедшие защиту выходят на террасу 4-го этажа с госудостоверением ДПО и международным сертификатом вузов БРИКС+.", gold: true }
-            ]
-          },
-          sh1: {
-            tag: "ШАХТА 01 · ГОЛУБОЙ ХРУСТАЛЬ · ДЛЯ СПЕЦИАЛИСТОВ И УЧЁНЫХ",
-            title: "Лифт 01: Прикладное образование",
-            ex: "Пример пассажира: врач, инженер, преподаватель вуза или управленец, обновляющий квалификацию за 8 недель",
-            steps: [
-              { lbl: "Двери 1-го этажа (Вход)", txt: "Открыт для 85–90% образованных людей общества, которые растут как сильные профи и учёные, не уходя в частный бизнес.", gold: false },
-              { lbl: "Кабина и подъёмный механизм", txt: "Короткие интенсивные программы (72 ак. часа) поверх базового диплома с практическими наставниками.", gold: false },
-              { lbl: "Сито Сорокина и выход на 4 этаж", txt: "Защита прикладного решения перед комиссией профессоров → сертификат консорциума топ-вузов БРИКС+ и рост ранга.", gold: true }
-            ]
-          },
-          sh2: {
-            tag: "ШАХТА 02 · ТЁПЛЫЙ ЯНТАРЬ · СОЗИДАНИЕ ПРОДУКТОВ",
-            title: "Лифт 02: Новое бизнес-мышление и предпринимательство",
-            ex: "Пример пассажира: мастер, самозанятый или руководитель проекта, собирающий масштабируемую компанию",
-            steps: [
-              { lbl: "Двери 1-го этажа (Вход)", txt: "Люди с ремеслом, локальной практикой или продуктовой идеей, запертые в одиночной самозанятости.", gold: false },
-              { lbl: "Кабина и подъёмный механизм", txt: "Сборка твёрдой продуктовой линейки, финансовой модели и объединение в сетевые отраслевые кооперативы.", gold: false },
-              { lbl: "Сито Сорокина и выход на 4 этаж", txt: "Реальная выручка, подтверждённое качество и выход на этаж собственника устойчивого бизнеса.", gold: true }
-            ]
-          },
-          sh3: {
-            tag: "ШАХТА 03 · АМЕТИСТ И САПФИР · ИИ СТРОГО ОДИН РАЗ",
-            title: "Лифт 03: Управление ИИ",
-            ex: "Пример пассажира: аналитик, юрист, маркетолог или исследователь, возглавивший штат из 30 цифровых агентов",
-            steps: [
-              { lbl: "Двери 1-го этажа (Вход)", txt: "Представители любых интеллектуальных профессий, чьи ручные операции забирают алгоритмы.", gold: false },
-              { lbl: "Кабина и подъёмный механизм", txt: "Переход из «рук-исполнителя» в архитектора и контролёра систем цифровых агентов с соблюдением защиты данных.", gold: false },
-              { lbl: "Сито Сорокина и выход на 4 этаж", txt: "Работающий контур управления с ростом личной продуктивности в 5–10 раз.", gold: true }
-            ]
-          },
-          sh4: {
-            tag: "ШАХТА 04 · ИЗУМРУД БРИКС+ · МАСШТАБ БЕЗ ЭМИГРАЦИИ",
-            title: "Лифт 04: Международность",
-            ex: "Пример пассажира: региональная компания или кафедра из Нижнего Новгорода, Бушира, Пуны или Шэньчжэня",
-            steps: [
-              { lbl: "Двери 1-го этажа (Вход)", txt: "Локальные команды, лаборатории и производители, упёршиеся в ёмкость рынка своего города.", gold: false },
-              { lbl: "Кабина и подъёмный механизм", txt: "Доверенный коридор вузов и деловых палат стран БРИКС+, многоязычная коммуникация и партнёрские шлюзы.", gold: false },
-              { lbl: "Сито Сорокина и выход на 4 этаж", txt: "Экспортный контракт или совместная научная разработка в 2+ странах БРИКС+ без переезда из родной страны.", gold: true }
-            ]
-          },
-          sh5: {
-            tag: "ШАХТА 05 · КОРАЛЛ И ЗОЛОТО · ВРЕМЯ ЖИЗНИ И ДОЛГОЛЕТИЕ",
-            title: "Лифт 05: Экономика заботы",
-            ex: "Пример: цифровая платформа проверенных помощников семьи, детского развития и активного долголетия старших",
-            steps: [
-              { lbl: "Двойное назначение шахты", txt: "Возвращает свободные часы жизни всем работающим семьям и открывает огромный новый сервисный рынок.", gold: false },
-              { lbl: "Кабина и подъёмный механизм", txt: "Профессионализация, стандарты доверия и платформенная сборка услуг заботы о детях, доме и здоровье родителей.", gold: false },
-              { lbl: "Сито Сорокина и выход на 4 этаж", txt: "Сертифицированные сервисы заботы с проверенной репутацией и устойчивым социальным эффектом.", gold: true }
-            ]
-          }
-        },
-        loiTitle: "Шаблон Письма о намерениях для университета (LOI)",
-        loiBody: `На бланке университета / института ДПО / факультета
-Исх. № ______ от «___» ____________ 2027 г.
-
-В проектную группу международного проекта BRICS WOMEN FUTURE
-(Команда №1 международной программы «Женщина-лидер. БРИКС», Мастерская управления «Сенеж»)
-
-ПИСЬМО О НАМЕРЕНИЯХ
-
-[Полное наименование университета / института ДПО / факультета, страна] подтверждает интерес к вхождению в академический консорциум пилотной программы повышения квалификации (72 академических часа, онлайн), разрабатываемой командой BRICS WOMEN FUTURE к 100-летию труда П. А. Сорокина «Социальная мобильность» (1927–2027):
-1. Проведение одного авторского онлайн-модуля (4–6 ак. часов) силами преподавателя нашего университета.
-2. Участие представителя университета в международной комиссии на финальной онлайн-защите прикладных проектов.
-3. Согласование макета совместного сертификата BRICS+ Executive Micro-Credential Certificate.
-
-Письмо подтверждает академическую поддержку проекта для очной защиты в Мастерской управления «Сенеж» в феврале 2027 года и не создаёт финансовых обязательств до подписания отдельного договора.`,
-        pitchTitle: "Тезисы архитектуры 5 шахт и женского лидерства (для чата)",
-        pitchBody: `Архитектура социальных лифтов BRICS WOMEN FUTURE (1927 → 2027 → 2035) — расширена для всех:
-
-Несущий фундамент: «Семья как команда, команда как семья».
-
-5 новых шахт восхождения (через «Сито Сорокина» — проверку реальным делом):
-1. Прикладное образование (короткие микроквалификации 6–8 недель под сертификатом престижных вузов БРИКС+).
-2. Новое бизнес-мышление и предпринимательство (от одиночного выживания к продуктам и сетевой кооперации).
-3. Управление ИИ (переход из ручного исполнителя в архитектора команд цифровых агентов).
-4. Международность (выход в науку и рынки стран БРИКС+ без эмиграции).
-5. Экономика заботы (освобождение времени всех семей + новая индустрия развития детей и долголетия старших).`
+    /* ==================== INSPECTOR DATA (CASCADED SHAFTS & TRANSFER ROUTES) ==================== */
+    const INSPECT_RU = {
+      all: {
+        tag: "КАСКАДНАЯ АРХИТЕКТУРА НЕБОСКРЁБА · 5 ЭТАЖЕЙ И 3 МОСТА ПЕРЕСАДКИ",
+        title: "Ни один лифт не везёт всех сразу с земли на вершину",
+        badge: "У КАЖДОЙ ШАХТЫ СВОЯ ВЫСОТА СТАРТА, СВОЙ ПОТОЛОК И МОСТ ПЕРЕСАДКИ",
+        steps: [
+          { lbl: "Шахта 1 · Забота (Этажи 0 → 2)", txt: "Короткий базовый лифт: снимает бытовой перегруз семьи и вывозит на 2-й этаж (свободное время). Оттуда — мост пересадки в учёбу или своё дело.", gold: false },
+          { lbl: "Шахта 2 · Образование (1 → 3) и Шахта 3 · ИИ (2 → 4)", txt: "Образование везёт до 3-го этажа (сильный профи). На 2-м этаже из него пересаживаются в Шахту ИИ (которая не спускается на землю — без профессии ИИ бесполезен!).", gold: false },
+          { lbl: "Шахта 4 · Предпринимательство (Этажи 1 → 4)", txt: "Везёт от ремесла и микродела (1–3 этаж) до устойчивой компании в стране (4-й этаж — потолок внутреннего рынка).", gold: false },
+          { lbl: "Шахта 5 · Международность БРИКС+ (ТОЛЬКО Этажи 3 → 5!)", txt: "Высотный экспресс верхнего яруса: с 1-го этажа входа нет! Посадка только по мостам пересадки 3–4 этажа с готовым продуктом или научной разработкой.", gold: true }
+        ]
       },
-
-      en: {
-        dir: "ltr",
-        brandSub: "Team 1 · Senezh Management Workshop · Detailed 3D Architectural Model of 5 Mobility Shafts",
-        nav3d: "3D Building Model",
-        navShafts: "5 Shaft Passports",
-        navLead: "5 Leadership Facets",
-        navCert: "University Certificate",
-        kicker: "CENTENARY OF P. A. SOROKIN (1927-2027) · UNIVERSAL MODEL FOR ALL",
-        h1Title: "Five New Social Mobility Shafts on the Foundation 'Family as a Team, Team as a Family'",
-        heroThesis: "\"In 2027, Pitirim Sorokin's classic theory of social elevators turns 100. By 2035, automation will close the lower rungs of legacy office ladders. We build a bright, universal 5-shaft mobility architecture on the foundation 'Family as a Team, Team as a Family'—serving individuals, families, and teams across BRICS+.\"",
-        heroThesisSub: "Strategic Defense Thesis · Team 1 · February 2027",
-        btnAll: "Full 3D Pavilion",
-        btnFound: "Foundation & Colonnade",
-        btnOld: "Broken 1927 Stairs",
-        btnS1: "01 · Applied Education",
-        btnS2: "02 · Entrepreneurship",
-        btnS3: "03 · AI Governance",
-        btnS4: "04 · Internationality",
-        btnS5: "05 · Care Economy",
-        hint3d: "Drag to rotate 360° · Scroll or press ＋/－ to inspect sheaves, cables, doors, and passengers",
-        btnSpin: "⟳ Orbit",
-        pins: {
-          oldStairs: "1927 Stairs · Floors 2-3 Rupture (-70%)",
-          foundation: "Foundation · Family as Team, Team as Family",
-          sieve: "4th-Floor Terrace · Sorokin Sieve & University Rotunda",
-          sh1: "01 · Applied Education",
-          sh2: "02 · Entrepreneurship",
-          sh3: "03 · AI Governance",
-          sh4: "04 · Internationality",
-          sh5: "05 · Care Economy"
-        },
-        inspect: {
-          all: {
-            tag: "SUNLIT 3D ARCHITECTURAL PAVILION · 4 FLOORS & 5 ELEVATORS",
-            title: "Universal 2035 Social Mobility Pavilion",
-            ex: "Model details: marble entrance stairs · 12-pillar colonnade · 5 glass shafts with sheaves, cables, counterweights & passengers",
-            steps: [
-              { lbl: "Marble Podium & Colonnade", txt: "Load-bearing plinth 'Family as a Team, Team as a Family' with scale figures entering the grand lobby.", gold: false },
-              { lbl: "Left Wing (Broken Legacy Stairs)", txt: "The 10-year routine office staircase stops at Floor 2 behind safety barriers as routine tasks automate.", gold: false },
-              { lbl: "5 Crystal-and-Brass Elevator Shafts", txt: "Each shaft features landing doors, rooftop traction sheaves, steel cables, counterweights, and illuminated passenger cabins.", gold: false },
-              { lbl: "4th-Floor Terrace & University Rotunda", txt: "Golden 'Sorokin Sieve' portals release verified graduates onto the BRICS+ University Consortium terrace.", gold: true }
-            ]
-          },
-          foundation: {
-            tag: "GRAND PODIUM & COLONNADE · BRICS+ CULTURAL CODE",
-            title: "'Family as a Team, Team as a Family'",
-            ex: "Travertine podium, grand 5-step entrance, 12 fluted columns, and family/team scale figures",
-            steps: [
-              { lbl: "Support Without Nepotism", txt: "Family and team supply energy, trust, and stability at entry while Sorokin's merit sieve tests real results at the top.", gold: false },
-              { lbl: "Multi-Generational Team", txt: "Three active generations align educational tracks, elders' longevity, and enterprise resilience.", gold: true }
-            ]
-          },
-          oldStairs: {
-            tag: "LEFT WING · 1927 LADDER EXHAUSTION",
-            title: "Rupture of Junior Office Rungs on Floors 2-3",
-            ex: "Scale graduate figure stops on the 2nd-floor landing before the missing upper flights",
-            steps: [
-              { lbl: "Floor 1 Open, Floors 2-3 Closed", txt: "Routine accounting, contracts, translation, and reporting automate—removing the old junior training ground.", gold: true }
-            ]
-          },
-          sieve: {
-            tag: "4TH-FLOOR GOLDEN PORTALS & UNIVERSITY ROTUNDA",
-            title: "'Sorokin Merit Sieve' & Dual-Key Credential",
-            ex: "Golden portal rings below Floor 4 and the BRICS+ University Consortium rotunda dome",
-            steps: [
-              { lbl: "Verified Deliverable Gate", txt: "Graduates exit onto the 4th-floor terrace strictly by defending a working project before international professors.", gold: true }
-            ]
-          },
-          sh1: {
-            tag: "SHAFT 01 · SKY CRYSTAL · SPECIALISTS & SCHOLARS",
-            title: "Elevator 01: Applied Education",
-            ex: "Passenger profile: doctor, engineer, university researcher, or manager upgrading capabilities in 8 weeks",
-            steps: [
-              { lbl: "Entry & Ascent", txt: "Serves the 85-90% of professionals growing in mastery via 72-hour university-sealed modules without 4-year delays.", gold: true }
-            ]
-          },
-          sh2: {
-            tag: "SHAFT 02 · WARM AMBER · PRODUCT AUTHORSHIP",
-            title: "Elevator 02: New Business Mindset & Entrepreneurship",
-            ex: "Passenger profile: solo practitioner or founder scaling into networked co-operatives",
-            steps: [
-              { lbl: "Entry & Ascent", txt: "Moves founders from isolated survival work to validated unit economics and shared distribution chains.", gold: true }
-            ]
-          },
-          sh3: {
-            tag: "SHAFT 03 · SAPPHIRE VIOLET · AI ONCE",
-            title: "Elevator 03: AI Governance",
-            ex: "Passenger profile: domain specialist directing 30 autonomous digital agents",
-            steps: [
-              { lbl: "Entry & Ascent", txt: "Elevates humans above routine execution into directors of multi-agent workflows with 10× output.", gold: true }
-            ]
-          },
-          sh4: {
-            tag: "SHAFT 04 · BRICS+ EMERALD · ZERO EMIGRATION",
-            title: "Elevator 04: Internationality",
-            ex: "Passenger profile: regional enterprise or university lab scaling across 10+ BRICS+ markets from home",
-            steps: [
-              { lbl: "Entry & Ascent", txt: "Connects local teams to trusted BRICS+ academic and export corridors without brain-drain.", gold: true }
-            ]
-          },
-          sh5: {
-            tag: "SHAFT 05 · CORAL GOLD · TIME & LONGEVITY",
-            title: "Elevator 05: Care Economy",
-            ex: "Passenger profile: trusted family-support, child-development, and active-longevity platforms",
-            steps: [
-              { lbl: "Dual Mobility Effect", txt: "Frees vital hours for every working family while building a formal high-tech care and longevity sector.", gold: true }
-            ]
-          }
-        },
-        loiTitle: "University Letter of Intent (LOI Template)",
-        loiBody: `LETTER OF INTENT — BRICS+ Executive Micro-Credential Pilot (72 Academic Hours, Online) marking the centenary of P. A. Sorokin's Social Mobility (1927-2027).`,
-        pitchTitle: "5 Mobility Shafts Summary",
-        pitchBody: `Foundation: "Family as a Team, Team as a Family".\n5 Shafts: 1. Applied Education · 2. Entrepreneurship · 3. AI Governance · 4. Internationality · 5. Care Economy.`
+      routeSpec: {
+        tag: "ЖИВОЙ МАРШРУТ А · ВРАЧ, ИНЖЕНЕР, ПЕДАГОГ, УЧЁНЫЙ (БЕЗ УХОДА В БИЗНЕС)",
+        title: "Как растёт специалист с двумя пересадками (Ур. 0 → 4)",
+        badge: "ЗАБОТА (0→2) ➔ МОСТ 2 ЭТ. ➔ ОБРАЗОВАНИЕ (2→3) ➔ МОСТ 3 ЭТ. ➔ УПРАВЛЕНИЕ ИИ (3→4)",
+        steps: [
+          { lbl: "Шаг 1 · Шахта 1 «Забота» (0 → 2 этаж)", txt: "Молодая врач или исследователь разгружает быт и уход за детьми через сервисы заботы — появляются 5 свободных часов в день.", gold: false },
+          { lbl: "Шаг 2 · Пересадка на 2 этаже в Шахту 2 «Образование» (2 → 3 этаж)", txt: "За 8 недель проходит прикладную программу ДПО престижного вуза и выходит на 3-й этаж ведущим профильным специалистом.", gold: false },
+          { lbl: "Шаг 3 · Пересадка на 3 этаже в Шахту 3 «Управление ИИ» (3 → 4 этаж)", txt: "Ставит под свой контроль цифровых агентов диагностики/аналитики и выходит на 4-й этаж руководителем направления (а не обязательно идёт на 5-й этаж в бизнес!).", gold: true }
+        ]
       },
-
-      fa: {
-        dir: "rtl",
-        brandSub: "تیم ۱ · کارگاه مدیریت «سنژ» · ماکت معماری سه‌بعدی ۵ مسیر جدید آسانسور اجتماعی",
-        nav3d: "ماکت سه‌بعدی ساختمان",
-        navShafts: "شناسنامه ۵ مسیر",
-        navLead: "۵ بُعد رهبری",
-        navCert: "گواهینامه دانشگاهی",
-        kicker: "صدمین سالگرد نظریه سوروکین (۱۹۲۷–۲۰۲۷) · الگوی فراگیر برای همگان",
-        h1Title: "پنج مسیر جدید آسانسور اجتماعی بر شالوده «خانواده همچون تیم، تیم همچون خانواده»",
-        heroThesis: "«در سال ۲۰۲۷ صد سال از نظریه آسانسورهای اجتماعی پیتیریم سوروکین می‌گذرد. ما معماری روشن و فراگیری از ۵ مسیر صعود جدید بر شالوده \"خانواده همچون تیم، تیم همچون خانواده\" برای همه افراد، خانواده‌ها و تیم‌های بریکس‌پلاس می‌سازیم.»",
-        heroThesisSub: "تز راهبردی دفاع نهایی تیم ۱ · فوریه ۲۰۲۷",
-        btnAll: "نمای کلی پاویون سه‌بعدی",
-        btnFound: "شالوده و ستون‌ها",
-        btnOld: "گسست پلکان ۱۹۲۷",
-        btnS1: "۰۱ · آموزش کاربردی",
-        btnS2: "۰۲ · کارآفرینی نوین",
-        btnS3: "۰۳ · راهبری هوش مصنوعی",
-        btnS4: "۰۴ · بین‌المللی‌سازی",
-        btnS5: "۰۵ · اقتصاد مراقبت",
-        hint3d: "ماکت سه‌بعدی را بچرخانید · با ＋/－ جزئیات قرقره‌ها، کابل‌ها، درها و مسافران را ببینید",
-        btnSpin: "⟳ چرخش",
-        pins: {
-          oldStairs: "پلکان ۱۹۲۷ · گسست طبقات ۲–۳ (‎-۷۰٪)",
-          foundation: "شالوده · خانواده همچون تیم، تیم همچون خانواده",
-          sieve: "تراس طبقه ۴ · غربال سوروکین و گنبد دانشگاه‌ها",
-          sh1: "۰۱ · آموزش کاربردی",
-          sh2: "۰۲ · کارآفرینی نوین",
-          sh3: "۰۳ · راهبری هوش مصنوعی",
-          sh4: "۰۴ · بین‌المللی‌سازی",
-          sh5: "۰۵ · اقتصاد مراقبت"
-        },
-        inspect: {
-          all: {
-            tag: "پاویون معماری سه‌بعدی روشن · ۴ طبقه و ۵ آسانسور",
-            title: "ساختمان تحرک اجتماعی ۲۰۳۵ برای همگان",
-            ex: "جزئیات ماکت: پلکان مرمرین ورودی · ۱۲ ستون · ۵ آسانسور شیشه‌ای با قرقره، کابل، وزنه تعادل و مسافر",
-            steps: [
-              { lbl: "شالوده مرمرین و ردیف ستون‌ها", txt: "تکیه‌گاه «خانواده همچون تیم، تیم همچون خانواده» در ورودی اصلی ساختمان.", gold: false },
-              { lbl: "۵ آسانسور شیشه‌ای با جزئیات کامل", txt: "آموزش کاربردی · تفکر نوین کسب‌وکار · راهبری هوش مصنوعی · بین‌المللی‌سازی · اقتصاد مراقبت.", gold: false },
-              { lbl: "تراس طبقه ۴ و گنبد دانشگاه‌ها", txt: "عبور از غربال شایستگی سوروکین با دفاع از پروژه واقعی.", gold: true }
-            ]
-          },
-          foundation: { tag: "شالوده ساختمان", title: "خانواده همچون تیم، تیم همچون خانواده", ex: "تکیه‌گاه مشترک خانواده و تیم", steps: [{ lbl: "پشتیبان پایدار", txt: "خانواده و تیم انرژی و اعتماد می‌دهند و غربال سوروکین خروجی واقعی را در بالا می‌سنجد.", gold: true }] },
-          oldStairs: { tag: "بخش چپ", title: "گسست پلکان اداری قدیم", ex: "حذف پله‌های کار روتین در طبقات ۲ و ۳", steps: [{ lbl: "اتوماسیون ۷۰٪ کار روتین", txt: "مسیر ۱۰ سال کار اداری پایه بسته شده و ۵ آسانسور جدید جایگزین آن می‌شوند.", gold: true }] },
-          sieve: { tag: "طبقه چهارم", title: "غربال سوروکین و کنسرسیوم دانشگاهی", ex: "گنبد دانشگاه‌های بریکس‌پلاس", steps: [{ lbl: "گواهینامه دوکلیده", txt: "اعطای گواهینامه رسمی پس از دفاع موفق پروژه کاربردی.", gold: true }] },
-          sh1: { tag: "مسیر ۰۱", title: "آموزش کاربردی", ex: "برای پزشکان، مهندسان، پژوهشگران و مدیران", steps: [{ lbl: "دوره ۶ تا ۸ هفته‌ای", txt: "ارتقای مهارت تخصصی با مهر دانشگاه‌های تراز اول بریکس‌پلاس.", gold: true }] },
-          sh2: { tag: "مسیر ۰۲", title: "تفکر نوین کسب‌وکار و کارآفرینی", ex: "گذار از خوداشتغالی منفرد به کسب‌وکار شبکه‌ای", steps: [{ lbl: "خروجی", txt: "مدل مالی پایدار و اتصال به زنجیره‌های مشترک فروش.", gold: true }] },
-          sh3: { tag: "مسیر ۰۳", title: "راهبری هوش مصنوعی", ex: "هدایت ۲۰ تا ۵۰ عامل دیجیتال", steps: [{ lbl: "خروجی", txt: "افزایش ۱۰ برابری بهره‌وری فرد و تیم کوچک.", gold: true }] },
-          sh4: { tag: "مسیر ۰۴", title: "بین‌المللی‌سازی (بریکس+)", ex: "صادرات دانش و محصول بدون مهاجرت", steps: [{ lbl: "خروجی", txt: "همکاری علمی و تجاری در بیش از ۱۰ کشور بریکس‌پلاس از شهر خود.", gold: true }] },
-          sh5: { tag: "مسیر ۰۵", title: "اقتصاد مراقبت", ex: "آزادسازی زمان خانواده + صنعت نوین سلامت و سالمندی", steps: [{ lbl: "خروجی", txt: "خدمات استاندارد مراقبت، رشد کودک و طول عمر فعال.", gold: true }] }
-        },
-        loiTitle: "الگوی نامه همکاری دانشگاهی (LOI)",
-        loiBody: `نامه اعلام علاقه‌مندی دانشگاهی جهت پیوستن به کنسرسیوم گواهینامه ۷۲ ساعته BRICS+ Executive Micro-Credential.`,
-        pitchTitle: "خلاصه ۵ مسیر آسانسور اجتماعی",
-        pitchBody: `شالوده: خانواده همچون تیم، تیم همچون خانواده.\n۱. آموزش کاربردی · ۲. کارآفرینی نوین · ۳. راهبری هوش مصنوعی · ۴. بین‌المللی‌سازی · ۵. اقتصاد مراقبت.`
+      routeBiz: {
+        tag: "ЖИВОЙ МАРШРУТ Б · МАСТЕР И ПРЕДПРИНИМАТЕЛЬ ВНУТРИ СТРАНЫ",
+        title: "От одиночной самозанятости к сильной компании (Ур. 1 → 4)",
+        badge: "ОБРАЗОВАНИЕ (1→2) ➔ МОСТ 2 ЭТ. ➔ ПРЕДПРИНИМАТЕЛЬСТВО (2→3) + ИИ (3→4)",
+        steps: [
+          { lbl: "Шаг 1 · Шахта 2 «Прикладное образование» (1 → 2 этаж)", txt: "Специалист добирает недостающие управленческие и продуктовые компетенции.", gold: false },
+          { lbl: "Шаг 2 · Пересадка на 2 этаже в Шахту 4 «Предпринимательство» (2 → 3 этаж)", txt: "Упаковывает продукт, считает юнит-экономику и выходит из одиночного выживания в сетевую кооперацию.", gold: false },
+          { lbl: "Шаг 3 · Подключение Шахты 3 «Управление ИИ» (3 → 4 этаж)", txt: "Заменяет раздутый офисный штат системой агентов и вырастает до устойчивой компании национального уровня на 4-м этаже.", gold: true }
+        ]
+      },
+      routeBrics: {
+        tag: "ЖИВОЙ МАРШРУТ В · ПОЛНЫЙ КАСКАД ДО МЕЖДУНАРОДНОГО ЛИДЕРА БРИКС+",
+        title: "Три пересадки от старта до рынка 10+ стран (Ур. 0 → 5)",
+        badge: "ЗАБОТА (0→2) ➔ ОБРАЗОВАНИЕ/ИИ (2→3) ➔ БИЗНЕС (3→4) ➔ МОСТ 4 ЭТ. ➔ БРИКС+ (4→5)",
+        steps: [
+          { lbl: "Этажи 0 → 3 (Накопление базы и продукта)", txt: "Опора семьи и разгрузка быта (Шахта 1) → прикладная квалификация и ИИ-рычаг (Шахты 2–3) → работающее предприятие или лаборатория (Шахта 4).", gold: false },
+          { lbl: "Пересадочный хаб 4-го этажа и «Сито Сорокина»", txt: "Только подтвердив качество продукта или исследования на национальном уровне, лидер проходит золотой шлюз на мост 4-го этажа.", gold: false },
+          { lbl: "Шахта 5 «Международность БРИКС+» (4 → 5 этаж)", txt: "Высотный экспресс выводит готовый продукт или научную школу на партнёров Китая, Индии, Ирана, РФ и Бразилии без эмиграции.", gold: true }
+        ]
+      },
+      sh1: {
+        tag: "ШАХТА 01 · ПЕРВЫЙ КАСКАД · КОРАЛЛ И ЗОЛОТО",
+        title: "Экономика заботы — лифт освобождения времени",
+        badge: "ДИАПАЗОН: УРОВЕНЬ 0 → ЭТАЖ 2 (ПЕРЕСАДОЧНЫЙ МОСТ А)",
+        steps: [
+          { lbl: "Почему везёт именно до 2-го этажа", txt: "Сама по себе помощь по дому и детям не делает человека учёным или директором, но она даёт главное — СВОБОДНОЕ ВРЕМЯ И СИЛЫ.", gold: false },
+          { lbl: "Куда пересаживаются на 2-м этаже", txt: "Выйдя из Шахты 1 на галерею 2-го этажа, человек переходит в Шахту 2 (Образование) или Шахту 4 (Предпринимательство).", gold: true }
+        ]
+      },
+      sh2: {
+        tag: "ШАХТА 02 · ПРОФЕССИОНАЛЬНЫЙ КАСКАД · ГОЛУБОЙ ХРУСТАЛЬ",
+        title: "Прикладное образование — лифт квалификации",
+        badge: "ДИАПАЗОН: ЭТАЖ 1 → ЭТАЖ 3 (ПОТОЛОК НАЁМНОГО МАСТЕРСТВА)",
+        steps: [
+          { lbl: "Почему потолок на 3-м этаже, а не на 5-м", txt: "Даже лучший курс и диплом престижного вуза дают квалификацию и статус эксперта (3-й этаж), но сами за человека бизнес и экспорт не построят.", gold: false },
+          { lbl: "Две пересадки из этой шахты", txt: "На 2-м этаже — переход в Шахту 3 (Управление ИИ); на 3-м этаже — переход в Шахту 4 (Предпринимательство) или с научным открытием в Шахту 5 (БРИКС+).", gold: true }
+        ]
+      },
+      sh3: {
+        tag: "ШАХТА 03 · НАДСТРОЕЧНЫЙ ЛИФТ · САПФИР И АМЕТИСТ",
+        title: "Управление ИИ — посадка ТОЛЬКО со 2-го этажа!",
+        badge: "ДИАПАЗОН: ЭТАЖ 2 → ЭТАЖ 4 (С ЗЕМЛИ ВХОДА НЕТ!)",
+        steps: [
+          { lbl: "Почему у шахты нет дверей на 1-м этаже", txt: "Человек без базовой профессии и предметного мышления с помощью ИИ производит только шум. В эту шахту заходят с моста 2-го этажа.", gold: false },
+          { lbl: "Куда везёт (3–4 этаж)", txt: "Умножает продуктивность врача, инженера, учёного или основателя в 10 раз (штат из 20–50 агентов) и выводит к мосту 4-го этажа.", gold: true }
+        ]
+      },
+      sh4: {
+        tag: "ШАХТА 04 · ДЕЛОВОЙ КАСКАД · ТЁПЛЫЙ ЯНТАРЬ",
+        title: "Новое бизнес-мышление и предпринимательство",
+        badge: "ДИАПАЗОН: ЭТАЖ 1 → ЭТАЖ 4 (ПОТОЛОК ВНУТРЕННЕГО РЫНКА)",
+        steps: [
+          { lbl: "Отличие от остальных шахт", txt: "Конвертирует навыки и технологии в твёрдый продукт, деньги, рабочие места и сетевую кооперацию.", gold: false },
+          { lbl: "Пересадка на 4-м этаже", txt: "Упёршись в потолок рынка одной страны на 4-м этаже и пройдя «Сито Сорокина», предприниматель переходит по мосту в высотную Шахту 5 (БРИКС+).", gold: true }
+        ]
+      },
+      sh5: {
+        tag: "ШАХТА 05 · ВЫСОТНЫЙ ЭКСПРЕСС · ИЗУМРУД БРИКС+",
+        title: "Международность БРИКС+ — посадка ТОЛЬКО с 3–4 этажа!",
+        badge: "ДИАПАЗОН: ЭТАЖ 3 → ЭТАЖ 5 (ВЕРШИНА И РОТОНДА ВУЗОВ)",
+        steps: [
+          { lbl: "Почему нельзя сесть с 1-го этажа", txt: "Выходить на международный рынок без проверенного дома продукта или сильной научной разработки бессмысленно.", gold: false },
+          { lbl: "Куда везёт (5-й этаж)", txt: "Соединяет зрелые компании и университетские лаборатории с партнёрами 10+ стран БРИКС+ без эмиграции из родной страны.", gold: true }
+        ]
+      },
+      oldStairs: {
+        tag: "ЛЕВОЕ КРЫЛО · ОБРЫВ СТАРОЙ ЛЕСТНИЦЫ 1927 ГОДА",
+        title: "Почему старый пеший маршрут закрылся на 2-м этаже",
+        badge: "ЭТАЖ 1 → ТУПИК НА 2 ЭТАЖЕ (−70% ОФИСНОЙ РУТИНЫ)",
+        steps: [
+          { lbl: "Обрыв рутинных ступеней", txt: "Десятилетняя выслуга на ролях младшего аналитика, бухгалтера или переводчика исчезает — вместо тупика человек переходит в каскад 5 лифтов.", gold: true }
+        ]
       }
     };
 
-    const PILL_KEYS = ["all", "foundation", "oldStairs", "sh1", "sh2", "sh3", "sh4", "sh5", "sieve"];
-    let lang = "ru";
+    const PILL_LIST = [
+      ["all", "Весь каскад"],
+      ["routeSpec", "Маршрут А: Профи/Учёный"],
+      ["routeBiz", "Маршрут Б: Свой бизнес"],
+      ["routeBrics", "Маршрут В: Экспорт БРИКС+"],
+      ["sh1", "1 · Забота (0→2)"],
+      ["sh2", "2 · Образование (1→3)"],
+      ["sh3", "3 · ИИ (2→4)"],
+      ["sh4", "4 · Бизнес (1→4)"],
+      ["sh5", "5 · БРИКС+ (3→5)"],
+      ["oldStairs", "Обрыв старой лестницы"]
+    ];
+
     let activeKey = "all";
     let autoSpin = false;
 
-    /* ==================== SUNLIT HIGH-DETAIL THREE.JS ARCHITECTURAL MODEL ==================== */
+    /* ==================== THREE.JS: CASCADED SKY-LOBBY SKYSCRAPER ==================== */
     const canvas = document.getElementById("webgl-canvas");
     const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
     renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
@@ -1759,30 +1555,24 @@
     renderer.toneMappingExposure = 1.08;
 
     const scene = new THREE.Scene();
-    const camera = new THREE.PerspectiveCamera(35, 16 / 10, 0.1, 160);
+    const camera = new THREE.PerspectiveCamera(35, 16 / 10, 0.1, 180);
 
-    // Bright Daylight Architectural Lighting
-    const hemiLight = new THREE.HemisphereLight(0xffffff, 0xe6dec8, 1.35);
-    hemiLight.position.set(0, 25, 0);
-    scene.add(hemiLight);
+    scene.add(new THREE.HemisphereLight(0xffffff, 0xe7dfd0, 1.38));
+    const sun = new THREE.DirectionalLight(0xfffaf0, 2.2);
+    sun.position.set(15, 26, 19);
+    sun.castShadow = true;
+    sun.shadow.mapSize.set(2048, 2048);
+    const sd = 17;
+    sun.shadow.camera.left = -sd;
+    sun.shadow.camera.right = sd;
+    sun.shadow.camera.top = sd;
+    sun.shadow.camera.bottom = -sd;
+    sun.shadow.bias = -0.0005;
+    scene.add(sun);
 
-    const sunLight = new THREE.DirectionalLight(0xfffaf0, 2.25);
-    sunLight.position.set(14, 24, 18);
-    sunLight.castShadow = true;
-    sunLight.shadow.mapSize.set(2048, 2048);
-    sunLight.shadow.camera.near = 2;
-    sunLight.shadow.camera.far = 65;
-    const d = 16;
-    sunLight.shadow.camera.left = -d;
-    sunLight.shadow.camera.right = d;
-    sunLight.shadow.camera.top = d;
-    sunLight.shadow.camera.bottom = -d;
-    sunLight.shadow.bias = -0.0005;
-    scene.add(sunLight);
-
-    const fillLight = new THREE.DirectionalLight(0xdbeafe, 0.9);
-    fillLight.position.set(-14, 12, -10);
-    scene.add(fillLight);
+    const fill = new THREE.DirectionalLight(0xdbeafe, 0.85);
+    fill.position.set(-14, 12, -10);
+    scene.add(fill);
 
     const world = new THREE.Group();
     scene.add(world);
@@ -1793,512 +1583,429 @@
       pickables.push(mesh);
     }
 
-    // Architectural Materials (Sunlit White Marble, Champagne Gold, Jade Travertine, Crystal Glass)
+    // Materials
     const matMarble = new THREE.MeshStandardMaterial({ color: 0xfbfaf7, roughness: 0.28, metalness: 0.06 });
-    const matTravertine = new THREE.MeshStandardMaterial({ color: 0xf1ece1, roughness: 0.36, metalness: 0.08 });
-    const matPlaza = new THREE.MeshStandardMaterial({ color: 0xe9e4d8, roughness: 0.48, metalness: 0.05 });
+    const matTravertine = new THREE.MeshStandardMaterial({ color: 0xf0ebe0, roughness: 0.36, metalness: 0.08 });
+    const matPlaza = new THREE.MeshStandardMaterial({ color: 0xe8e2d5, roughness: 0.5 });
     const matJade = new THREE.MeshPhysicalMaterial({ color: 0x0f766e, roughness: 0.28, metalness: 0.2, clearcoat: 0.55 });
-    const matJadeLight = new THREE.MeshStandardMaterial({ color: 0xd1fae5, roughness: 0.35, metalness: 0.05 });
-    const matGold = new THREE.MeshStandardMaterial({ color: 0xd4942a, roughness: 0.24, metalness: 0.84 });
+    const matGold = new THREE.MeshStandardMaterial({ color: 0xd4942a, roughness: 0.22, metalness: 0.85 });
     const matBrass = new THREE.MeshStandardMaterial({ color: 0xb88635, roughness: 0.3, metalness: 0.78 });
     const matSteel = new THREE.MeshStandardMaterial({ color: 0x64748b, roughness: 0.32, metalness: 0.8 });
-    const matBalustrade = new THREE.MeshPhysicalMaterial({
-      color: 0xbae6fd, roughness: 0.1, metalness: 0.05, transparent: true, opacity: 0.42
+    const matCrimson = new THREE.MeshStandardMaterial({ color: 0xdc2626, roughness: 0.35 });
+    const matBridgeGlass = new THREE.MeshPhysicalMaterial({
+      color: 0xfef3c7, emissive: 0xd97706, emissiveIntensity: 0.14, roughness: 0.1, transparent: true, opacity: 0.55
     });
-    const matCrimson = new THREE.MeshStandardMaterial({ color: 0xdc2626, roughness: 0.35, metalness: 0.2 });
-    const matFoliage = new THREE.MeshStandardMaterial({ color: 0x15803d, roughness: 0.65 });
-    const matTrunk = new THREE.MeshStandardMaterial({ color: 0x78350f, roughness: 0.8 });
 
-    // Helper: Architectural Scale Human Figure (Maquette Person)
-    function createPerson(colorHex = 0xd4942a, scale = 1) {
-      const p = new THREE.Group();
-      const m = new THREE.MeshStandardMaterial({ color: colorHex, roughness: 0.3, metalness: 0.35 });
-      const body = new THREE.Mesh(new THREE.CylinderGeometry(0.08 * scale, 0.12 * scale, 0.44 * scale, 12), m);
-      body.position.y = 0.24 * scale;
-      body.castShadow = true;
-      const head = new THREE.Mesh(new THREE.SphereGeometry(0.09 * scale, 12, 12), m);
-      head.position.y = 0.56 * scale;
-      head.castShadow = true;
-      p.add(body, head);
-      return p;
+    function createPerson(colorHex = 0xd4942a, s = 1) {
+      const g = new THREE.Group();
+      const m = new THREE.MeshStandardMaterial({ color: colorHex, roughness: 0.3, metalness: 0.3 });
+      const b = new THREE.Mesh(new THREE.CylinderGeometry(0.075 * s, 0.115 * s, 0.42 * s, 12), m);
+      b.position.y = 0.22 * s;
+      b.castShadow = true;
+      const h = new THREE.Mesh(new THREE.SphereGeometry(0.085 * s, 12, 12), m);
+      h.position.y = 0.53 * s;
+      h.castShadow = true;
+      g.add(b, h);
+      return g;
     }
 
-    // Helper: Architectural Plaza Tree
-    function createTree(x, z, y = 0, s = 1) {
-      const t = new THREE.Group();
-      const pot = new THREE.Mesh(new THREE.CylinderGeometry(0.38 * s, 0.32 * s, 0.26 * s, 16), matTravertine);
-      pot.position.y = 0.13 * s;
-      const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.06 * s, 0.08 * s, 0.55 * s, 10), matTrunk);
-      trunk.position.y = 0.45 * s;
-      const crown1 = new THREE.Mesh(new THREE.SphereGeometry(0.42 * s, 16, 14), matFoliage);
-      crown1.position.y = 0.92 * s;
-      crown1.castShadow = true;
-      const crown2 = new THREE.Mesh(new THREE.SphereGeometry(0.3 * s, 14, 12), matFoliage);
-      crown2.position.set(0.18 * s, 1.15 * s, 0.1 * s);
-      crown2.castShadow = true;
-      t.add(pot, trunk, crown1, crown2);
-      t.position.set(x, y, z);
-      return t;
-    }
+    // 6 Exact Elevation Coordinates (Level 0 Foundation -> Floor 1 -> Floor 2 -> Floor 3 -> Floor 4 -> Floor 5 Summit)
+    // Y-height of each floor deck:
+    const Y_LVL = [0.0, 0.92, 2.52, 4.12, 5.72, 7.42];
 
-    /* 1. SUNLIT CIRCULAR MARBLE PLAZA & LANDSCAPING */
-    const plaza = new THREE.Mesh(new THREE.CylinderGeometry(14.8, 15.2, 0.24, 72), matPlaza);
-    plaza.position.set(0.4, -0.12, 0.4);
+    /* 1. SUNLIT PLAZA & LEVEL 0 FOUNDATION ("Family as a Team, Team as a Family") */
+    const plaza = new THREE.Mesh(new THREE.CylinderGeometry(15.5, 16.0, 0.24, 72), matPlaza);
+    plaza.position.set(0.5, -0.12, 0.3);
     plaza.receiveShadow = true;
     world.add(plaza);
 
-    const goldInlayRing = new THREE.Mesh(new THREE.RingGeometry(13.8, 14.02, 72), matGold);
-    goldInlayRing.rotation.x = -Math.PI / 2;
-    goldInlayRing.position.set(0.4, 0.01, 0.4);
-    world.add(goldInlayRing);
-
-    // Landscaped trees flanking the building
-    [[-9.2, 3.8], [-9.6, -2.4], [10.0, 3.8], [10.3, -2.4]].forEach(([tx, tz]) => {
-      world.add(createTree(tx, tz, 0, 1.05));
-    });
-
-    /* 2. GRAND STYLOBATE FOUNDATION: "Family as a Team, Team as a Family" */
-    const stylobate = new THREE.Mesh(new THREE.BoxGeometry(16.8, 0.86, 6.4), matJade);
-    stylobate.position.set(0.45, 0.43, 0);
+    const stylobate = new THREE.Mesh(new THREE.BoxGeometry(17.4, 0.84, 5.6), matJade);
+    stylobate.position.set(0.5, 0.42, 0);
     stylobate.castShadow = true;
     stylobate.receiveShadow = true;
     world.add(stylobate);
-    reg(stylobate, "foundation");
 
-    // Marble Top Cap & Gold Cornice on Foundation
-    const styloCap = new THREE.Mesh(new THREE.BoxGeometry(17.0, 0.12, 6.6), matMarble);
-    styloCap.position.set(0.45, 0.9, 0);
+    const styloCap = new THREE.Mesh(new THREE.BoxGeometry(17.6, 0.1, 5.8), matMarble);
+    styloCap.position.set(0.5, 0.89, 0);
     styloCap.receiveShadow = true;
     world.add(styloCap);
-    reg(styloCap, "foundation");
 
-    const styloGoldTrim = new THREE.Mesh(new THREE.BoxGeometry(17.06, 0.07, 6.66), matGold);
-    styloGoldTrim.position.set(0.45, 0.82, 0);
-    world.add(styloGoldTrim);
-
-    // Grand 5-Step Entrance Staircase in front of the Foundation
-    for (let st = 0; st < 5; st++) {
-      const stepW = 10.6 + st * 0.45;
-      const stepH = 0.17;
-      const stepMesh = new THREE.Mesh(new THREE.BoxGeometry(stepW, stepH, 0.42), matTravertine);
-      stepMesh.position.set(1.9, (4 - st) * 0.17 + 0.085, 3.45 + st * 0.36);
-      stepMesh.castShadow = true;
-      stepMesh.receiveShadow = true;
-      world.add(stepMesh);
-      reg(stepMesh, "foundation");
+    // Grand entrance steps at front
+    for (let s = 0; s < 4; s++) {
+      const step = new THREE.Mesh(new THREE.BoxGeometry(11.0 + s * 0.5, 0.18, 0.38), matTravertine);
+      step.position.set(1.4, (3 - s) * 0.18 + 0.09, 3.05 + s * 0.34);
+      step.receiveShadow = true;
+      world.add(step);
     }
 
-    // Family & Team Scale Figures on Entrance Plaza & Steps
-    [
-      [0.4, 0, 5.4, 0x0f766e, 1.0], [0.72, 0, 5.35, 0xd4942a, 0.95], [0.56, 0, 5.55, 0x2563eb, 0.68],
-      [3.5, 0, 5.3, 0xd4942a, 1.0], [3.85, 0, 5.25, 0x0f766e, 0.98], [4.18, 0, 5.38, 0x7c3aed, 0.92],
-      [1.9, 0.96, 2.75, 0x0f766e, 0.95], [-0.2, 0.96, 2.7, 0xd4942a, 0.95], [6.1, 0.96, 2.7, 0xdb2777, 0.95]
-    ].forEach(([px, py, pz, col, sc]) => {
-      const fig = createPerson(col, sc);
-      fig.position.set(px, py, pz);
-      world.add(fig);
+    /* 2. STEPPED CASCADING FLOOR TERRACES (NOT A UNIFORM BOX — TRUE STEPPED SKYSCRAPER!) */
+    // Notice how each upper floor spans ONLY the shafts that reach or pass that floor!
+    const FLOOR_SLABS = [
+      { lvl: 2, xMin: -6.8, xMax: 5.0, y: Y_LVL[2] }, // Sky Lobby A (connects Stairs rupture, Shaft 1, 2, 3, 4)
+      { lvl: 3, xMin: -2.9, xMax: 7.5, y: Y_LVL[3] }, // Sky Lobby B (connects Shaft 2 top, Shaft 3, Shaft 4, Shaft 5 base!)
+      { lvl: 4, xMin: -0.2, xMax: 7.5, y: Y_LVL[4] }, // Sky Lobby C (connects Shaft 3 top, Shaft 4 top, Shaft 5 Sorokin Gate!)
+      { lvl: 5, xMin:  5.0, xMax: 7.6, y: Y_LVL[5] }  // Summit Terrace (ONLY Shaft 5 reaches Floor 5!)
+    ];
+
+    FLOOR_SLABS.forEach((fs) => {
+      const w = fs.xMax - fs.xMin;
+      const cx = (fs.xMin + fs.xMax) * 0.5;
+      const slab = new THREE.Mesh(new THREE.BoxGeometry(w, 0.16, 4.6), matMarble);
+      slab.position.set(cx, fs.y, 0);
+      slab.castShadow = true;
+      slab.receiveShadow = true;
+      world.add(slab);
+
+      const trim = new THREE.Mesh(new THREE.BoxGeometry(w + 0.06, 0.05, 4.66), matGold);
+      trim.position.set(cx, fs.y - 0.06, 0);
+      world.add(trim);
     });
 
-    /* 3. FOUR DETAILED ARCHITECTURAL FLOORS, COLUMNS & GLASS BALUSTRADES */
-    const floorLevels = [0.96, 2.66, 4.36, 6.06]; // Floor 1, Floor 2, Floor 3, Floor 4 Terrace
-
-    // 14 Structural White Marble Columns rising through the building
-    const colPositionsX = [-7.3, -3.7, -1.25, 0.85, 2.95, 5.05, 7.6];
-    colPositionsX.forEach((cx) => {
-      [-2.65, 2.65].forEach((cz) => {
-        const col = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.16, 5.12, 16), matMarble);
-        col.position.set(cx, 3.52, cz);
-        col.castShadow = true;
-        world.add(col);
-
-        const baseRing = new THREE.Mesh(new THREE.CylinderGeometry(0.21, 0.22, 0.1, 16), matGold);
-        baseRing.position.set(cx, 1.01, cz);
-        const capRing = baseRing.clone();
-        capRing.position.set(cx, 6.0, cz);
-        world.add(baseRing, capRing);
-      });
-    });
-
-    // Floor Slabs + Gold Fascia + Glass Perimeter Balustrades
-    floorLevels.forEach((fy, idx) => {
-      if (idx > 0) {
-        const isSummit = idx === 3;
-        const slab = new THREE.Mesh(new THREE.BoxGeometry(16.2, isSummit ? 0.22 : 0.15, 5.8), matMarble);
-        slab.position.set(0.45, fy, 0);
-        slab.castShadow = true;
-        slab.receiveShadow = true;
-        world.add(slab);
-        if (isSummit) reg(slab, "sieve");
-
-        // Brushed Gold Fascia Trim around every floor edge
-        const fascia = new THREE.Mesh(
-          new THREE.BoxGeometry(16.26, 0.06, 5.86),
-          isSummit ? matGold : matBrass
-        );
-        fascia.position.set(0.45, fy - 0.05, 0);
-        world.add(fascia);
-
-        // Glass Balustrades (Front & Back) + Top Gold Handrail
-        [2.82, -2.82].forEach((bz) => {
-          const glassRail = new THREE.Mesh(new THREE.BoxGeometry(16.0, 0.42, 0.04), matBalustrade);
-          glassRail.position.set(0.45, fy + 0.31, bz);
-          const handrail = new THREE.Mesh(new THREE.BoxGeometry(16.04, 0.04, 0.06), matGold);
-          handrail.position.set(0.45, fy + 0.53, bz);
-          world.add(glassRail, handrail);
-        });
-      }
-    });
-
-    /* 4. LEFT WING (x = -5.55): DETAILED LEGACY 1927 STAIRCASE WITH BROKEN UPPER FLIGHTS */
-    const stairWing = new THREE.Group();
-    stairWing.position.set(-5.55, 0.96, 0);
-    world.add(stairWing);
-
-    // Stringer beams + 9 marble steps climbing from Floor 1 (y=0) to Floor 2 landing (y=1.7)
-    for (let s = 0; s < 9; s++) {
-      const st = new THREE.Mesh(new THREE.BoxGeometry(1.85, 0.13, 0.32), matTravertine);
-      st.position.set(0, 0.12 + s * 0.185, 1.45 - s * 0.3);
+    /* 3. LEFT WING (x = -5.8): BROKEN 1927 STAIRCASE (Stops at Floor 2!) */
+    const stairG = new THREE.Group();
+    stairG.position.set(-5.8, Y_LVL[1], 0);
+    world.add(stairG);
+    for (let s = 0; s < 8; s++) {
+      const st = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.13, 0.3), matTravertine);
+      st.position.set(0, 0.12 + s * 0.19, 1.2 - s * 0.28);
       st.castShadow = true;
-      st.receiveShadow = true;
-      stairWing.add(st);
+      stairG.add(st);
       reg(st, "oldStairs");
     }
-    // Handrail posts along lower stairs
-    [-0.86, 0.86].forEach((hx) => {
-      const railBar = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.05, 2.75), matSteel);
-      railBar.position.set(hx, 1.32, 0.25);
-      railBar.rotation.x = 0.54;
-      stairWing.add(railBar);
-    });
+    // Red Barrier at Floor 2 ("CLOSED -70%")
+    const redGate = new THREE.Group();
+    redGate.position.set(-5.8, Y_LVL[2] + 0.65, 0.4);
+    const rb1 = new THREE.Mesh(new THREE.BoxGeometry(1.75, 0.1, 0.08), matCrimson);
+    rb1.rotation.z = 0.52;
+    const rb2 = rb1.clone();
+    rb2.rotation.z = -0.52;
+    redGate.add(rb1, rb2);
+    world.add(redGate);
+    reg(rb1, "oldStairs");
 
-    // Graduate figure stranded on 2nd-floor landing before broken stairs
-    const strandedPerson = createPerson(0x64748b, 0.95);
-    strandedPerson.position.set(0, 1.72, -1.1);
-    stairWing.add(strandedPerson);
-
-    // Broken Upper Stairwell (Floors 2-3): Exposed steel girders + Red Safety Barrier Gates ("CLOSED -70%")
-    [[-0.9, -0.9], [0.9, -0.9], [-0.9, 0.9], [0.9, 0.9]].forEach(([gx, gz]) => {
-      const girder = new THREE.Mesh(new THREE.BoxGeometry(0.08, 3.35, 0.08), matCrimson);
-      girder.position.set(gx, 3.38, gz);
-      stairWing.add(girder);
-      reg(girder, "oldStairs");
-    });
-
-    // Diagonal Red Warning Cross-Gates on Floors 2 & 3
-    [2.55, 4.2].forEach((by) => {
-      const gateFrame = new THREE.Mesh(new THREE.BoxGeometry(1.9, 1.25, 0.06), new THREE.MeshBasicMaterial({
-        color: 0xfecdd3, transparent: true, opacity: 0.38
-      }));
-      gateFrame.position.set(0, by, 0.92);
-      stairWing.add(gateFrame);
-      reg(gateFrame, "oldStairs");
-
-      const b1 = new THREE.Mesh(new THREE.BoxGeometry(2.05, 0.1, 0.08), matCrimson);
-      b1.position.set(0, by, 0.94);
-      b1.rotation.z = 0.56;
-      const b2 = b1.clone();
-      b2.rotation.z = -0.56;
-      stairWing.add(b1, b2);
-    });
-
-    /* 5. FIVE HIGH-DETAIL GLASS-AND-BRASS ELEVATOR SHAFTS WITH SHEAVES, CABLES, COUNTERWEIGHTS & PASSENGERS */
-    const SHAFTS_CFG = [
-      { key: "sh1", x: -2.3, color: 0x0284c7, glass: 0x7dd3fc }, // 01 Applied Education
-      { key: "sh2", x: -0.2, color: 0xd97706, glass: 0xfde68a }, // 02 Entrepreneurship
-      { key: "sh3", x: 1.9,  color: 0x7c3aed, glass: 0xddd6fe }, // 03 AI Governance
-      { key: "sh4", x: 4.0,  color: 0x059669, glass: 0xa7f3d0 }, // 04 Internationality
-      { key: "sh5", x: 6.1,  color: 0xdb2777, glass: 0xfbcfe8 }  // 05 Care Economy
+    /* 4. FIVE DISTINCT ELEVATOR SHAFTS WITH DIFFERENT START & END FLOORS! */
+    // Look at the distinct startLvl and endLvl of each shaft:
+    const SHAFTS_DEF = [
+      { key: "sh1", x: -3.4, startLvl: 0, endLvl: 2, color: 0xdb2777, glass: 0xfbcfe8 }, // 1. Care Economy: 0 -> 2
+      { key: "sh2", x: -1.1, startLvl: 1, endLvl: 3, color: 0x0284c7, glass: 0xbae6fd }, // 2. Applied Education: 1 -> 3
+      { key: "sh3", x:  1.2, startLvl: 2, endLvl: 4, color: 0x7c3aed, glass: 0xddd6fe }, // 3. AI Governance: 2 -> 4 (NO Floor 1 entry!)
+      { key: "sh4", x:  3.5, startLvl: 1, endLvl: 4, color: 0xd97706, glass: 0xfde68a }, // 4. Entrepreneurship: 1 -> 4
+      { key: "sh5", x:  6.1, startLvl: 3, endLvl: 5, color: 0x059669, glass: 0xa7f3d0 }  // 5. Internationality BRICS+: 3 -> 5 (HIGH-RISE EXPRESS!)
     ];
 
     const shafts = {};
-    SHAFTS_CFG.forEach((cfg, idx) => {
+    SHAFTS_DEF.forEach((cfg, idx) => {
+      const yBottom = cfg.startLvl === 0 ? 0.15 : Y_LVL[cfg.startLvl];
+      const yTop = Y_LVL[cfg.endLvl];
+      const shaftH = yTop - yBottom;
+
       const g = new THREE.Group();
-      g.position.set(cfg.x, 0.96, 0);
       world.add(g);
 
-      // A. Crystal Tinted Glass Shaft Enclosure
-      const glassMat = new THREE.MeshPhysicalMaterial({
-        color: cfg.glass,
-        roughness: 0.08,
-        metalness: 0.05,
-        transparent: true,
-        opacity: 0.3,
-        clearcoat: 1
-      });
-      const shaftBox = new THREE.Mesh(new THREE.BoxGeometry(1.54, 5.2, 1.66), glassMat);
-      shaftBox.position.y = 2.6;
-      g.add(shaftBox);
-      reg(shaftBox, cfg.key);
+      // If shaft starts on an upper Sky Lobby (Shaft 3 starts at Floor 2; Shaft 5 starts at Floor 3),
+      // build architectural white-marble support columns beneath its lobby so everyone visually sees
+      // there is NO ground-floor elevator entry there!
+      if (cfg.startLvl >= 2) {
+        const legH = yBottom - Y_LVL[1];
+        [[-0.68, -0.68], [0.68, -0.68], [-0.68, 0.68], [0.68, 0.68]].forEach(([lx, lz]) => {
+          const pil = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.13, legH, 14), matMarble);
+          pil.position.set(cfg.x + lx, Y_LVL[1] + legH * 0.5, lz);
+          pil.castShadow = true;
+          g.add(pil);
+        });
+        // Gold sky-lobby boarding podium under upper shaft
+        const pod = new THREE.Mesh(new THREE.BoxGeometry(1.78, 0.18, 1.88), matGold);
+        pod.position.set(cfg.x, yBottom - 0.05, 0);
+        g.add(pod);
+      }
 
-      // B. 4 Corner Brushed-Brass Structural Columns + Rear Counterweight Guide Rails
-      [[-0.78, -0.84], [0.78, -0.84], [-0.78, 0.84], [0.78, 0.84]].forEach(([rx, rz]) => {
-        const post = new THREE.Mesh(new THREE.BoxGeometry(0.08, 5.95, 0.08), matBrass);
-        post.position.set(rx, 2.97, rz);
+      // Glass Shaft Enclosure spanning ONLY [yBottom .. yTop]
+      const glassMat = new THREE.MeshPhysicalMaterial({
+        color: cfg.glass, roughness: 0.08, transparent: true, opacity: 0.34, clearcoat: 1
+      });
+      const box = new THREE.Mesh(new THREE.BoxGeometry(1.52, shaftH, 1.62), glassMat);
+      box.position.set(cfg.x, yBottom + shaftH * 0.5, 0);
+      g.add(box);
+      reg(box, cfg.key);
+
+      // 4 Brass Corner Rails spanning [yBottom .. yTop + 0.55]
+      [[-0.76, -0.82], [0.76, -0.82], [-0.76, 0.82], [0.76, 0.82]].forEach(([rx, rz]) => {
+        const post = new THREE.Mesh(new THREE.BoxGeometry(0.075, shaftH + 0.55, 0.075), matBrass);
+        post.position.set(cfg.x + rx, yBottom + (shaftH + 0.55) * 0.5, rz);
         post.castShadow = true;
         g.add(post);
       });
-      [-0.32, 0.32].forEach((crx) => {
-        const cRail = new THREE.Mesh(new THREE.BoxGeometry(0.03, 5.4, 0.03), matSteel);
-        cRail.position.set(crx, 2.7, -0.76);
-        g.add(cRail);
-      });
 
-      // C. Elevator Landing Door Portals on Floor 1, 2, 3, 4
-      [0, 1.7, 3.4, 5.1].forEach((ly, fIdx) => {
-        const lintel = new THREE.Mesh(new THREE.BoxGeometry(1.36, 0.1, 0.12), fIdx === 3 ? matGold : matBrass);
-        lintel.position.set(0, ly + 1.08, 0.86);
+      // Landing Door Portals ONLY on the floors this shaft actually serves!
+      for (let fl = cfg.startLvl; fl <= cfg.endLvl; fl++) {
+        const ly = fl === 0 ? 0.15 : Y_LVL[fl];
+        const isExitTop = fl === cfg.endLvl;
+        const lintel = new THREE.Mesh(new THREE.BoxGeometry(1.34, 0.1, 0.14), isExitTop ? matGold : matBrass);
+        lintel.position.set(cfg.x, ly + 0.96, 0.84);
         g.add(lintel);
+      }
 
-        // Split sliding glass-and-brass landing doors
-        [-0.31, 0.31].forEach((dx) => {
-          const doorPanel = new THREE.Mesh(new THREE.BoxGeometry(0.58, 1.02, 0.04), matBalustrade);
-          doorPanel.position.set(dx, ly + 0.52, 0.85);
-          const doorEdge = new THREE.Mesh(new THREE.BoxGeometry(0.03, 1.02, 0.05), matBrass);
-          doorEdge.position.set(dx > 0 ? dx - 0.28 : dx + 0.28, ly + 0.52, 0.85);
-          g.add(doorPanel, doorEdge);
-        });
-      });
+      // Rooftop Machine Penthouse & Rotating Sheave at EACH shaft's OWN ceiling (yTop)!
+      const roofCap = new THREE.Mesh(new THREE.BoxGeometry(1.66, 0.2, 1.74), matMarble);
+      roofCap.position.set(cfg.x, yTop + 0.52, 0);
+      roofCap.castShadow = true;
+      g.add(roofCap);
 
-      // D. Golden "Sorokin Merit Sieve" Portal Collar at 4th-Floor Threshold (y = 5.02)
-      const sieveCollar = new THREE.Mesh(new THREE.BoxGeometry(1.78, 0.24, 1.9), matGold);
-      sieveCollar.position.y = 5.05;
-      sieveCollar.castShadow = true;
-      g.add(sieveCollar);
-      reg(sieveCollar, "sieve");
+      const sheave = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.3, 0.14, 22), matGold);
+      sheave.rotation.z = Math.PI / 2;
+      sheave.position.set(cfg.x, yTop + 0.86, 0);
+      sheave.add(new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.56, 0.05), matSteel));
+      g.add(sheave);
 
-      // E. Rooftop Machine Penthouse + Rotating Traction Sheave Wheel (y = 5.95)
-      const machineBase = new THREE.Mesh(new THREE.BoxGeometry(1.64, 0.22, 1.74), matMarble);
-      machineBase.position.y = 5.96;
-      machineBase.castShadow = true;
-      g.add(machineBase);
+      // Golden "Sorokin Merit Sieve" Gate on Shaft 4 (Floor 4) & Shaft 5 (Floor 4 & 5)
+      if (cfg.endLvl >= 3) {
+        const gate = new THREE.Mesh(new THREE.BoxGeometry(1.76, 0.2, 1.86), matGold);
+        gate.position.set(cfg.x, yTop - 0.12, 0);
+        g.add(gate);
+      }
 
-      const sheaveHolder = new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.52, 0.85), matTravertine);
-      sheaveHolder.position.y = 6.32;
-      g.add(sheaveHolder);
-
-      const sheaveWheel = new THREE.Mesh(new THREE.CylinderGeometry(0.34, 0.34, 0.14, 24), matGold);
-      sheaveWheel.rotation.z = Math.PI / 2;
-      sheaveWheel.position.y = 6.44;
-      // Spokes on wheel so rotation is visibly crisp
-      const spoke = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.64, 0.06), matSteel);
-      sheaveWheel.add(spoke);
-      g.add(sheaveWheel);
-
-      // F. Detailed Passenger Cabin (Floor + Brass Roof + Glass Walls + Warm Light + Human Passenger Inside!)
-      const cabinGroup = new THREE.Group();
-      const cabColorMat = new THREE.MeshStandardMaterial({ color: cfg.color, roughness: 0.25, metalness: 0.35 });
-      const cabFloor = new THREE.Mesh(new THREE.BoxGeometry(1.26, 0.1, 1.32), cabColorMat);
-      const cabRoof = new THREE.Mesh(new THREE.BoxGeometry(1.26, 0.1, 1.32), matGold);
-      cabRoof.position.y = 0.96;
-
-      const cabGlass = new THREE.Mesh(
-        new THREE.BoxGeometry(1.2, 0.86, 1.24),
-        new THREE.MeshPhysicalMaterial({
-          color: 0xffffff, emissive: cfg.color, emissiveIntensity: 0.22,
-          roughness: 0.05, transparent: true, opacity: 0.52
-        })
+      // Passenger Cabin + Human Passenger inside
+      const cabin = new THREE.Group();
+      const cMat = new THREE.MeshStandardMaterial({ color: cfg.color, roughness: 0.25, metalness: 0.3 });
+      const cFloor = new THREE.Mesh(new THREE.BoxGeometry(1.24, 0.1, 1.28), cMat);
+      const cRoof = new THREE.Mesh(new THREE.BoxGeometry(1.24, 0.09, 1.28), matGold);
+      cRoof.position.y = 0.88;
+      const cGlass = new THREE.Mesh(
+        new THREE.BoxGeometry(1.18, 0.78, 1.22),
+        new THREE.MeshPhysicalMaterial({ color: 0xffffff, emissive: cfg.color, emissiveIntensity: 0.25, transparent: true, opacity: 0.55 })
       );
-      cabGlass.position.y = 0.48;
+      cGlass.position.y = 0.44;
+      const person = createPerson(cfg.color, 0.78);
+      person.position.y = 0.06;
+      cabin.add(cFloor, cRoof, cGlass, person);
+      cabin.position.x = cfg.x;
+      g.add(cabin);
+      reg(cGlass, cfg.key);
 
-      // 4 Brass Cabin Corner Mullions
-      [[-0.59, -0.61], [0.59, -0.61], [-0.59, 0.61], [0.59, 0.61]].forEach(([mx, mz]) => {
-        const mull = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.96, 0.05), matGold);
-        mull.position.set(mx, 0.48, mz);
-        cabinGroup.add(mull);
+      // Steel Hoisting Cables
+      const cables = [-0.13, 0.13].map((cx) => {
+        const cm = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, 1, 8), matSteel);
+        cm.position.set(cfg.x + cx, yTop, 0);
+        g.add(cm);
+        return cm;
       });
-
-      // Human Passenger inside the Elevator Cabin!
-      const passenger = createPerson(cfg.color, 0.82);
-      passenger.position.set(0, 0.06, 0.05);
-      cabinGroup.add(cabFloor, cabRoof, cabGlass, passenger);
-      g.add(cabinGroup);
-      reg(cabGlass, cfg.key);
-      reg(cabFloor, cfg.key);
-
-      // G. Live Steel Hoisting Cables (stretching dynamically between Sheave Wheel and Cabin Roof)
-      const cables = [-0.14, 0.14].map((cx) => {
-        const cMesh = new THREE.Mesh(new THREE.CylinderGeometry(0.016, 0.016, 1, 8), matSteel);
-        cMesh.position.set(cx, 4, 0);
-        g.add(cMesh);
-        return cMesh;
-      });
-
-      // H. Moving Counterweight at back of shaft
-      const counterweight = new THREE.Mesh(new THREE.BoxGeometry(0.56, 0.68, 0.12), matSteel);
-      counterweight.position.set(0, 3.0, -0.76);
-      g.add(counterweight);
 
       shafts[cfg.key] = {
-        group: g,
+        x: cfg.x,
+        yBottom: yBottom + 0.05,
+        yTop: yTop - 0.92,
+        sheaveY: yTop + 0.84,
         glassMat,
-        cabinGroup,
-        sheaveWheel,
+        cabin,
+        sheave,
         cables,
-        counterweight,
-        phase: idx * 1.18,
-        x: cfg.x
+        phase: idx * 1.15
       };
     });
 
-    /* 6. 4TH-FLOOR SUMMIT TERRACE DETAILS: UNIVERSITY CONSORTIUM COLONNADE ARCH & GRADUATE TEAMS */
-    const rotunda = new THREE.Group();
-    rotunda.position.set(1.9, 6.17, -1.75);
-    world.add(rotunda);
+    /* 5. ILLUMINATED SKY-LOBBY TRANSFER BRIDGES BETWEEN SHAFTS (WITH WALKING FIGURES!) */
+    function buildTransferBridge(x1, x2, yFloor, colorHex = 0xd4942a) {
+      const w = Math.abs(x2 - x1) - 1.48;
+      const cx = (x1 + x2) * 0.5;
+      const bridge = new THREE.Group();
+      const corridor = new THREE.Mesh(new THREE.BoxGeometry(w, 0.54, 0.92), matBridgeGlass);
+      corridor.position.set(cx, yFloor + 0.36, 0.95);
+      const rail = new THREE.Mesh(new THREE.BoxGeometry(w + 0.1, 0.07, 0.98), matGold);
+      rail.position.set(cx, yFloor + 0.08, 0.95);
+      // Walking person transferring from one shaft to the next!
+      const walker = createPerson(colorHex, 0.76);
+      walker.position.set(cx, yFloor + 0.1, 0.95);
+      bridge.add(corridor, rail, walker);
+      world.add(bridge);
+    }
 
-    // Classical University Consortium Pavilion Archway on the 4th-Floor Terrace
-    [-2.4, -0.8, 0.8, 2.4].forEach((rx) => {
-      const rCol = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.13, 1.35, 14), matMarble);
-      rCol.position.set(rx, 0.68, 0);
-      rCol.castShadow = true;
-      rotunda.add(rCol);
+    // Transfer Bridge A (Floor 2): Shaft 1 (Care) -> Shaft 2 (Education) -> Shaft 3 (AI) -> Shaft 4 (Business)
+    buildTransferBridge(-3.4, -1.1, Y_LVL[2], 0xdb2777);
+    buildTransferBridge(-1.1,  1.2, Y_LVL[2], 0x0284c7);
+    buildTransferBridge( 1.2,  3.5, Y_LVL[2], 0x7c3aed);
+    // Transfer Bridge B (Floor 3): Shaft 2 Top -> Shaft 3 -> Shaft 4 -> Shaft 5 Base (BRICS+ Entry!)
+    buildTransferBridge(-1.1,  1.2, Y_LVL[3], 0x0284c7);
+    buildTransferBridge( 3.5,  6.1, Y_LVL[3], 0x059669);
+    // Transfer Bridge C (Floor 4): Shaft 3 Top & Shaft 4 Top -> Shaft 5 Express to Floor 5!
+    buildTransferBridge( 1.2,  3.5, Y_LVL[4], 0xd97706);
+    buildTransferBridge( 3.5,  6.1, Y_LVL[4], 0x059669);
+
+    // BRICS+ University Consortium Crown Rotunda atop Floor 5 (ONLY above Shaft 5!)
+    const summitPavilion = new THREE.Group();
+    summitPavilion.position.set(6.1, Y_LVL[5] + 0.1, -1.2);
+    [-0.95, 0.95].forEach((px) => {
+      const c = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.12, 1.15, 12), matMarble);
+      c.position.set(px, 0.58, 0);
+      summitPavilion.add(c);
     });
-    const entablature = new THREE.Mesh(new THREE.BoxGeometry(5.5, 0.22, 0.65), matMarble);
-    entablature.position.set(0, 1.44, 0);
-    entablature.castShadow = true;
-    const pedimentGold = new THREE.Mesh(new THREE.BoxGeometry(5.58, 0.08, 0.72), matGold);
-    pedimentGold.position.set(0, 1.58, 0);
-    rotunda.add(entablature, pedimentGold);
-    reg(entablature, "sieve");
+    const archTop = new THREE.Mesh(new THREE.BoxGeometry(2.4, 0.2, 0.6), matGold);
+    archTop.position.y = 1.22;
+    summitPavilion.add(archTop);
+    world.add(summitPavilion);
 
-    // Terrace Greenery & Leader Figures Collaborating on the 4th Floor
-    world.add(createTree(-3.4, 1.8, 6.17, 0.65));
-    world.add(createTree(7.3, 1.8, 6.17, 0.65));
-    [
-      [-1.1, 6.17, 1.7, 0x0284c7], [-0.75, 6.17, 1.65, 0xd4942a],
-      [2.8, 6.17, 1.75, 0x059669], [3.15, 6.17, 1.68, 0x7c3aed], [5.1, 6.17, 1.72, 0xdb2777]
-    ].forEach(([lx, ly, lz, col]) => {
-      const leaderFig = createPerson(col, 0.9);
-      leaderFig.position.set(lx, ly, lz);
-      world.add(leaderFig);
+    /* 6. ANIMATED 3D TRANSFER ROUTE TUBES (Light up when Route A / B / C is clicked!) */
+    const ROUTES_3D = {
+      routeSpec: [
+        new THREE.Vector3(-3.4, 0.35, 1.15),       // Start Level 0 in Shaft 1 (Care)
+        new THREE.Vector3(-3.4, Y_LVL[2] + 0.35, 1.15), // Ride Shaft 1 to Floor 2
+        new THREE.Vector3(-1.1, Y_LVL[2] + 0.35, 1.15), // Walk Transfer Bridge Floor 2 -> Shaft 2 (Education)
+        new THREE.Vector3(-1.1, Y_LVL[3] + 0.35, 1.15), // Ride Shaft 2 to Floor 3
+        new THREE.Vector3( 1.2, Y_LVL[3] + 0.35, 1.15), // Walk Transfer Bridge Floor 3 -> Shaft 3 (AI)
+        new THREE.Vector3( 1.2, Y_LVL[4] + 0.35, 1.15)  // Ride Shaft 3 to Floor 4 (Top Specialist!)
+      ],
+      routeBiz: [
+        new THREE.Vector3(-1.1, Y_LVL[1] + 0.35, 1.15), // Start Floor 1 in Shaft 2 (Education)
+        new THREE.Vector3(-1.1, Y_LVL[2] + 0.35, 1.15), // Ride to Floor 2
+        new THREE.Vector3( 3.5, Y_LVL[2] + 0.35, 1.15), // Transfer across Floor 2 -> Shaft 4 (Entrepreneurship)
+        new THREE.Vector3( 3.5, Y_LVL[3] + 0.35, 1.15), // Ride to Floor 3
+        new THREE.Vector3( 1.2, Y_LVL[3] + 0.35, 1.15), // Connect AI leverage (Shaft 3)
+        new THREE.Vector3( 3.5, Y_LVL[4] + 0.35, 1.15)  // Exit Floor 4 (National Company)
+      ],
+      routeBrics: [
+        new THREE.Vector3(-3.4, 0.35, 1.15),            // Level 0 Care
+        new THREE.Vector3(-3.4, Y_LVL[2] + 0.35, 1.15), // Floor 2 Transfer
+        new THREE.Vector3(-1.1, Y_LVL[2] + 0.35, 1.15), // Education
+        new THREE.Vector3(-1.1, Y_LVL[3] + 0.35, 1.15), // Floor 3 Transfer
+        new THREE.Vector3( 3.5, Y_LVL[3] + 0.35, 1.15), // Entrepreneurship
+        new THREE.Vector3( 3.5, Y_LVL[4] + 0.35, 1.15), // Floor 4 Sorokin Gate Transfer!
+        new THREE.Vector3( 6.1, Y_LVL[4] + 0.35, 1.15), // Board Shaft 5 (Internationality BRICS+)
+        new THREE.Vector3( 6.1, Y_LVL[5] + 0.45, 1.15)  // Arrive Floor 5 Summit!
+      ]
+    };
+
+    const routeMeshes = {};
+    const routeTraveler = new THREE.Mesh(
+      new THREE.SphereGeometry(0.24, 16, 16),
+      new THREE.MeshBasicMaterial({ color: 0xd97706 })
+    );
+    routeTraveler.visible = false;
+    world.add(routeTraveler);
+
+    Object.entries(ROUTES_3D).forEach(([rk, pts]) => {
+      const curve = new THREE.CatmullRomCurve3(pts, false, "catmullrom", 0.08);
+      const tube = new THREE.Mesh(
+        new THREE.TubeGeometry(curve, 90, 0.09, 12, false),
+        new THREE.MeshStandardMaterial({ color: 0xd97706, emissive: 0xf59e0b, emissiveIntensity: 0.65, roughness: 0.2 })
+      );
+      tube.visible = false;
+      world.add(tube);
+      routeMeshes[rk] = { tube, curve };
     });
 
-    /* ==================== SPATIAL 3D PINS ==================== */
-    const PIN_DEFS = [
-      { key: "oldStairs", cls: "pin-danger", pos: new THREE.Vector3(-5.55, 4.3, 1.35) },
-      { key: "foundation", cls: "", pos: new THREE.Vector3(1.9, 0.48, 3.65) },
-      { key: "sieve", cls: "pin-gold", pos: new THREE.Vector3(1.9, 7.95, -1.6) },
-      { key: "sh1", cls: "", pos: new THREE.Vector3(-2.3, 3.2, 1.15) },
-      { key: "sh2", cls: "", pos: new THREE.Vector3(-0.2, 4.25, 1.15) },
-      { key: "sh3", cls: "", pos: new THREE.Vector3(1.9, 3.2, 1.15) },
-      { key: "sh4", cls: "", pos: new THREE.Vector3(4.0, 4.25, 1.15) },
-      { key: "sh5", cls: "", pos: new THREE.Vector3(6.1, 3.2, 1.15) }
+    /* ==================== SPATIAL 3D CALLOUTS WITH FLOOR RANGES ==================== */
+    const PIN_LIST = [
+      { key: "oldStairs", cls: "pin-danger", txt: "Лестница 1927 · Тупик 2 эт.", pos: new THREE.Vector3(-5.8, 3.35, 1.1) },
+      { key: "sh1", cls: "", txt: "1 · Забота", rng: "0→2 эт.", pos: new THREE.Vector3(-3.4, 2.05, 1.1) },
+      { key: "sh2", cls: "", txt: "2 · Образование", rng: "1→3 эт.", pos: new THREE.Vector3(-1.1, 3.7, 1.1) },
+      { key: "sh3", cls: "", txt: "3 · ИИ (со 2 эт.!)", rng: "2→4 эт.", pos: new THREE.Vector3(1.2, 5.25, 1.1) },
+      { key: "sh4", cls: "", txt: "4 · Бизнес", rng: "1→4 эт.", pos: new THREE.Vector3(3.5, 4.75, 1.1) },
+      { key: "sh5", cls: "", txt: "5 · БРИКС+ (с 3–4 эт.!)", rng: "3→5 эт.", pos: new THREE.Vector3(6.1, 7.1, 1.1) },
+      { key: "fl0", cls: "pin-floor", txt: "Ур. 0 · Семья = Команда", pos: new THREE.Vector3(0.5, 0.42, 3.1) },
+      { key: "fl5", cls: "pin-floor", txt: "5 ЭТАЖ · Масштаб 10+ стран БРИКС+", pos: new THREE.Vector3(6.1, 8.85, -0.8) }
     ];
 
     const pinsLayer = document.getElementById("pins-layer");
-    const pinNodes = {};
-    PIN_DEFS.forEach((pd) => {
+    const pinEls = [];
+    PIN_LIST.forEach((p) => {
       const b = document.createElement("button");
       b.type = "button";
-      b.className = `pin-3d ${pd.cls}`.trim();
-      b.addEventListener("click", () => focusElement(pd.key));
+      b.className = `pin-3d ${p.cls}`.trim();
+      b.textContent = p.txt;
+      if (p.rng) {
+        const sm = document.createElement("small");
+        sm.textContent = p.rng;
+        b.appendChild(sm);
+      }
+      if (!p.cls.includes("pin-floor")) {
+        b.addEventListener("click", () => focusKey(p.key));
+      }
       pinsLayer.appendChild(b);
-      pinNodes[pd.key] = b;
+      pinEls.push({ def: p, el: b });
     });
 
-    /* ==================== CAMERA ORBIT, ZOOM & FOCUS ==================== */
-    let theta = 0.14;
-    let phi = 1.22;
-    let radius = 28.6;
-    const target = new THREE.Vector3(0.45, 3.55, 0.2);
+    /* ==================== CAMERA & INTERACTION ==================== */
+    let theta = 0.09;
+    let phi = 1.24;
+    let radius = 29.2;
+    const target = new THREE.Vector3(0.5, 4.15, 0.2);
 
-    let gTheta = theta;
-    let gPhi = phi;
-    let gRadius = radius;
+    let gTheta = theta, gPhi = phi, gRadius = radius;
     const gTarget = target.clone();
 
-    function focusElement(key) {
+    function focusKey(key) {
       activeKey = key;
       for (const b of document.querySelectorAll(".cam-btn[data-focus]")) {
         b.setAttribute("aria-pressed", String(b.dataset.focus === key));
       }
 
-      if (key === "all") {
-        gTarget.set(0.45, 3.55, 0.2);
-        gRadius = 28.6;
-        gPhi = 1.22;
-        gTheta = 0.14;
-      } else if (key === "foundation") {
-        gTarget.set(1.5, 1.15, 2.2);
-        gRadius = 14.5;
-        gPhi = 1.28;
-        gTheta = 0.18;
+      // Toggle 3D Transfer Route Tubes
+      Object.entries(routeMeshes).forEach(([rk, obj]) => {
+        obj.tube.visible = rk === key;
+      });
+      routeTraveler.visible = Boolean(routeMeshes[key]);
+
+      if (key === "all" || routeMeshes[key]) {
+        gTarget.set(0.7, 4.15, 0.2);
+        gRadius = routeMeshes[key] ? 26.5 : 29.2;
+        gPhi = 1.23;
+        gTheta = 0.1;
       } else if (key === "oldStairs") {
-        gTarget.set(-5.4, 3.2, 0.3);
-        gRadius = 11.8;
-        gPhi = 1.2;
-        gTheta = -0.24;
-      } else if (key === "sieve") {
-        gTarget.set(1.9, 6.2, -0.3);
-        gRadius = 13.5;
-        gPhi = 1.12;
-        gTheta = 0.12;
+        gTarget.set(-5.5, 2.5, 0.2);
+        gRadius = 12.5;
+        gTheta = -0.2;
       } else if (shafts[key]) {
-        gTarget.set(shafts[key].x, 3.75, 0.4);
-        gRadius = 10.6;
-        gPhi = 1.2;
-        gTheta = 0.16;
+        const sh = shafts[key];
+        gTarget.set(sh.x, (sh.yBottom + sh.yTop) * 0.5 + 0.6, 0.3);
+        gRadius = 12.8;
+        gTheta = 0.14;
       }
 
       Object.entries(shafts).forEach(([k, sh]) => {
-        sh.glassMat.opacity = k === key ? 0.5 : (key === "all" ? 0.3 : 0.15);
+        sh.glassMat.opacity = (key === "all" || routeMeshes[key] || k === key) ? 0.38 : 0.14;
       });
 
       renderInspector();
     }
 
     for (const b of document.querySelectorAll(".cam-btn[data-focus]")) {
-      b.addEventListener("click", () => focusElement(b.dataset.focus));
+      b.addEventListener("click", () => focusKey(b.dataset.focus));
     }
 
     for (const card of document.querySelectorAll("[data-jump]")) {
       card.addEventListener("click", () => {
         document.getElementById("building3d").scrollIntoView({ behavior: "smooth" });
-        focusElement(card.dataset.jump);
+        focusKey(card.dataset.jump);
       });
     }
 
-    // Wheel Zoom & +/- Buttons so users can inspect close-up 3D details!
     canvas.addEventListener("wheel", (e) => {
       e.preventDefault();
-      gRadius = Math.max(7.2, Math.min(34, gRadius + e.deltaY * 0.014));
+      gRadius = Math.max(8, Math.min(36, gRadius + e.deltaY * 0.015));
     }, { passive: false });
 
-    document.getElementById("zoom-in-btn").addEventListener("click", () => {
-      gRadius = Math.max(7.2, gRadius - 3.2);
-    });
-    document.getElementById("zoom-out-btn").addEventListener("click", () => {
-      gRadius = Math.min(34, gRadius + 3.2);
-    });
+    document.getElementById("zoom-in-btn").addEventListener("click", () => { gRadius = Math.max(8, gRadius - 3.4); });
+    document.getElementById("zoom-out-btn").addEventListener("click", () => { gRadius = Math.min(36, gRadius + 3.4); });
 
-    // Pointer Drag & Raycast Click
     let isDown = false, sx = 0, sy = 0, lx = 0, ly = 0;
     canvas.addEventListener("pointerdown", (e) => {
-      isDown = true;
-      sx = lx = e.clientX;
-      sy = ly = e.clientY;
+      isDown = true; sx = lx = e.clientX; sy = ly = e.clientY;
       canvas.setPointerCapture(e.pointerId);
     });
     canvas.addEventListener("pointermove", (e) => {
       if (!isDown) return;
       gTheta -= (e.clientX - lx) * 0.0065;
-      gPhi = Math.max(0.55, Math.min(1.46, gPhi - (e.clientY - ly) * 0.0055));
-      lx = e.clientX;
-      ly = e.clientY;
+      gPhi = Math.max(0.58, Math.min(1.46, gPhi - (e.clientY - ly) * 0.0055));
+      lx = e.clientX; ly = e.clientY;
     });
     canvas.addEventListener("pointerup", (e) => {
       isDown = false;
       if (Math.hypot(e.clientX - sx, e.clientY - sy) < 6) {
         const r = canvas.getBoundingClientRect();
-        const m = new THREE.Vector2(
-          ((e.clientX - r.left) / r.width) * 2 - 1,
-          -((e.clientY - r.top) / r.height) * 2 + 1
-        );
+        const m = new THREE.Vector2(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
         const rc = new THREE.Raycaster();
         rc.setFromCamera(m, camera);
         const hits = rc.intersectObjects(pickables, false);
-        if (hits.length && hits[0].object.userData.key) {
-          focusElement(hits[0].object.userData.key);
-        }
+        if (hits.length && hits[0].object.userData.key) focusKey(hits[0].object.userData.key);
       }
     });
 
@@ -2310,7 +2017,7 @@
     function onResize() {
       const r = canvas.parentElement.getBoundingClientRect();
       const w = Math.max(300, r.width);
-      const h = Math.max(580, r.height);
+      const h = Math.max(620, r.height);
       renderer.setSize(w, h, false);
       camera.aspect = w / h;
       camera.updateProjectionMatrix();
@@ -2318,13 +2025,11 @@
     window.addEventListener("resize", onResize);
     onResize();
 
-    /* ==================== INSPECTOR & I18N ==================== */
     function renderInspector() {
-      const d = DATA[lang] || DATA.ru;
-      const box = d.inspect[activeKey] || d.inspect.all;
+      const box = INSPECT_RU[activeKey] || INSPECT_RU.all;
       document.getElementById("insp-tag").textContent = box.tag;
       document.getElementById("insp-title").textContent = box.title;
-      document.getElementById("insp-example").textContent = box.ex || "";
+      document.getElementById("insp-badge").textContent = box.badge;
 
       const wrap = document.getElementById("insp-route");
       wrap.replaceChildren();
@@ -2341,39 +2046,19 @@
 
       const pills = document.getElementById("node-pills");
       pills.replaceChildren();
-      PILL_KEYS.forEach((k) => {
+      PILL_LIST.forEach(([k, label]) => {
         const b = document.createElement("button");
         b.type = "button";
         b.className = "node-pill";
-        b.textContent = k === "all" ? d.btnAll : d.pins[k];
+        b.textContent = label;
         b.setAttribute("aria-pressed", String(k === activeKey));
-        b.addEventListener("click", () => focusElement(k));
+        b.addEventListener("click", () => focusKey(k));
         pills.appendChild(b);
       });
 
-      Object.entries(pinNodes).forEach(([k, el]) => {
-        el.textContent = d.pins[k];
-        el.classList.toggle("active", k === activeKey);
+      pinEls.forEach(({ def, el }) => {
+        el.classList.toggle("active", def.key === activeKey);
       });
-    }
-
-    function applyLang(next) {
-      lang = next;
-      const d = DATA[lang] || DATA.ru;
-      document.documentElement.lang = lang;
-      document.documentElement.dir = d.dir;
-      for (const el of document.querySelectorAll("[data-i18n]")) {
-        const k = el.getAttribute("data-i18n");
-        if (d[k]) el.textContent = d[k];
-      }
-      for (const b of document.querySelectorAll(".lang-btn")) {
-        b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
-      }
-      renderInspector();
-    }
-
-    for (const b of document.querySelectorAll(".lang-btn")) {
-      b.addEventListener("click", () => applyLang(b.dataset.lang));
     }
 
     document.getElementById("theme-btn").addEventListener("click", () => {
@@ -2381,15 +2066,78 @@
       root.setAttribute("data-theme", root.getAttribute("data-theme") === "light" ? "dark" : "light");
     });
 
-    // 3D Ivory & Gold Certificate Parallax
+    const UI_LANG = {
+      ru: {
+        dir: "ltr",
+        kicker: "КАК В НАСТОЯЩЕМ НЕБОСКРЁБЕ И В ЖИЗНИ: НИ ОДИН ЛИФТ НЕ ВЕЗЁТ С ЗЕМЛИ СРАЗУ НА ВЕРШИНУ",
+        h1Title: "Каскадная система 5 разных шахт с пересадочными этажами (Sky Lobbies)",
+        heroThesis: "«У каждого из 5 лифтов — своя функция, свой этаж посадки и свой потолок высадки. Без свободного времени семьи не зайдёшь в учёбу; без базовой профессии бесполезен ИИ; без готового продукта или научного результата нечего делать на международном рынке БРИКС+. Наверх поднимаются каскадом с пересадками по переходным мостам и проверкой \"Ситом Сорокина\"».",
+        btnAll: "Весь каскад (5 этажей)",
+        btnR1: "Маршрут А: Врач / Учёный (Ур. 0→4)",
+        btnR2: "Маршрут Б: Свой бизнес в стране (Ур. 1→4)",
+        btnR3: "Маршрут В: Лидер экспорта БРИКС+ (Ур. 0→5)",
+        btnS1: "1 · Забота (Ур. 0→2)",
+        btnS2: "2 · Образование (Ур. 1→3)",
+        btnS3: "3 · Управление ИИ (Ур. 2→4)",
+        btnS4: "4 · Предпринимательство (Ур. 1→4)",
+        btnS5: "5 · Международность (Ур. 3→5)",
+        secShaftsTitle: "Куда везёт каждый лифт, где его потолок и где пересадка в следующий"
+      },
+      en: {
+        dir: "ltr",
+        kicker: "JUST LIKE REAL SKYSCRAPERS AND REAL LIFE: NO SINGLE ELEVATOR CARRIES EVERYONE STRAIGHT TO THE SUMMIT",
+        h1Title: "Cascaded 5-Shaft Mobility System with Sky-Lobby Transfer Floors",
+        heroThesis: "\"Each of the 5 elevators serves a distinct floor range and ceiling. Without freeing family time you cannot study; without a base profession AI is useless; without a proven product or research output you cannot enter international BRICS+ markets. People rise in stages by transferring across Sky-Lobby bridges verified by Sorokin's merit sieve.\"",
+        btnAll: "Full Cascade (5 Floors)",
+        btnR1: "Route A: Doctor / Scholar (Lvl 0→4)",
+        btnR2: "Route B: National Business (Lvl 1→4)",
+        btnR3: "Route C: BRICS+ Exporter (Lvl 0→5)",
+        btnS1: "1 · Care (Lvl 0→2)",
+        btnS2: "2 · Education (Lvl 1→3)",
+        btnS3: "3 · AI Governance (Lvl 2→4)",
+        btnS4: "4 · Entrepreneurship (Lvl 1→4)",
+        btnS5: "5 · BRICS+ Scale (Lvl 3→5)",
+        secShaftsTitle: "How Each Elevator Differs: Boarding Floor, Ceiling & Transfer Bridge"
+      },
+      fa: {
+        dir: "rtl",
+        kicker: "مانند آسمان‌خراش‌های واقعی و زندگی واقعی: هیچ آسانسوری همه را یک‌جا از زمین به قله نمی‌برد",
+        h1Title: "سامانه پلکانی ۵ آسانسور متفاوت با طبقات تبادل و تغییر مسیر (Sky Lobbies)",
+        heroThesis: "«هر یک از ۵ آسانسور طبقه سوار شدن، سقف مشخص و کارکرد ویژه خود را دارد. بدون آزادسازی زمان خانواده نمی‌توان آموزش دید؛ بدون تخصص پایه، هوش مصنوعی بی‌فایده است؛ و بدون محصول یا دستاورد علمی آماده، ورود به بازار بین‌المللی بریکس‌پلاس ممکن نیست. صعود مرحله‌به‌مرحله با تغییر آسانسور در پل‌های ارتباطی و گذر از غربال سوروکین انجام می‌شود.»",
+        btnAll: "نمای کل آبشار ۵ طبقه",
+        btnR1: "مسیر الف: پزشک / پژوهشگر (۰←۴)",
+        btnR2: "مسیر ب: کسب‌وکار ملی (۱←۴)",
+        btnR3: "مسیر ج: صادرکننده بریکس+ (۰←۵)",
+        btnS1: "۱ · مراقبت (۰←۲)",
+        btnS2: "۲ · آموزش (۱←۳)",
+        btnS3: "۳ · هوش مصنوعی (۲←۴)",
+        btnS4: "۴ · کارآفرینی (۱←۴)",
+        btnS5: "۵ · بین‌المللی بریکس+ (۳←۵)",
+        secShaftsTitle: "تفاوت ۵ آسانسور: طبقه ورود، سقف هر آسانسور و پل انتقال به مسیر بعدی"
+      }
+    };
+
+    for (const b of document.querySelectorAll(".lang-btn")) {
+      b.addEventListener("click", () => {
+        const lg = b.dataset.lang;
+        const dict = UI_LANG[lg] || UI_LANG.ru;
+        for (const x of document.querySelectorAll(".lang-btn")) x.setAttribute("aria-pressed", String(x === b));
+        document.documentElement.lang = lg;
+        document.documentElement.dir = dict.dir;
+        for (const el of document.querySelectorAll("[data-i18n]")) {
+          const k = el.getAttribute("data-i18n");
+          if (dict[k]) el.textContent = dict[k];
+        }
+      });
+    }
+
+    // 3D Certificate Tilt
     const certPlate = document.getElementById("cert-plate");
     certPlate.addEventListener("pointermove", (e) => {
       const r = certPlate.getBoundingClientRect();
       const px = (e.clientX - r.left) / r.width;
       const py = (e.clientY - r.top) / r.height;
       certPlate.style.transform = `rotateY(${(px - 0.5) * 20}deg) rotateX(${(0.5 - py) * 15}deg)`;
-      certPlate.style.setProperty("--glare-x", `${(px * 100).toFixed(1)}%`);
-      certPlate.style.setProperty("--glare-y", `${(py * 100).toFixed(1)}%`);
     });
     certPlate.addEventListener("pointerleave", () => {
       certPlate.style.transform = "rotateY(8deg) rotateX(3.5deg)";
@@ -2397,20 +2145,39 @@
 
     // Modal
     const modal = document.getElementById("modal-doc");
-    function showDoc(kind) {
-      const d = DATA[lang] || DATA.ru;
-      document.getElementById("modal-title").textContent = kind === "loi" ? d.loiTitle : d.pitchTitle;
-      document.getElementById("modal-pre").textContent = kind === "loi" ? d.loiBody : d.pitchBody;
+    const CHAT_EXPLANATION = `Коллеги, докрутили логику наших 5 социальных лифтов — как в настоящем небоскрёбе и в жизни, ни один лифт НЕ везёт всех подряд с земли сразу на верхний этаж! У каждой шахты своя функция, свой этаж посадки, свой потолок и переходы (пересадки) между шахтами:
+
+• Фундамент (Уровень 0): «Семья как команда, команда как семья» — базовая опора.
+• Шахта 1 · Экономика заботы (Этажи 0 → 2): снимает бытовую перегрузку семьи и даёт главный стартовый ресурс — свободное время. На 2-м этаже — переход в учёбу или своё дело.
+• Шахта 2 · Прикладное образование (Этажи 1 → 3): за 6–8 недель даёт специалисту (врачу, инженеру, учёному) актуальную квалификацию и сертификат вуза. Потолок самой учёбы — 3-й этаж (сильный профи).
+• Шахта 3 · Управление ИИ (Этажи 2 → 4, с 1-го этажа входа нет!): без профессии ИИ бесполезен. Посадка со 2-го этажа, умножает выработку специалиста или команды в 10 раз.
+• Шахта 4 · Предпринимательство (Этажи 1 → 4): превращает компетенцию в продукт, выручку и устойчивую компанию внутри страны (потолок на 4-м этаже).
+• Шахта 5 · Международность БРИКС+ (Этажи 3 → 5, высотный экспресс!): с земли в неё не садятся — посадка только с пересадки на 3–4 этаже через «Сито Сорокина», когда уже есть готовый продукт или научная разработка для выхода на 10+ стран БРИКС+.`;
+
+    const LOI_TEXT = `ПИСЬМО О НАМЕРЕНИЯХ (LOI)
+о вхождении университета в академический консорциум пилотной программы микроквалификаций BRICS+ Executive Micro-Credential (72 ак. часа, онлайн) к 100-летию теории социальной мобильности П. А. Сорокина (1927–2027).
+
+Формат участия вуза-партнёра:
+1. 1 авторский онлайн-модуль (4–6 ак. часов) профессора университета;
+2. 1 представитель в международной аттестационной комиссии («Сито Сорокина»);
+3. Совместный сертификат консорциума BRICS+ Executive Micro-Credential Certificate.`;
+
+    document.getElementById("btn-copy-leadership").addEventListener("click", () => {
+      document.getElementById("modal-title").textContent = "Ответ для чата: чем отличаются 5 лифтов и как работают пересадки";
+      document.getElementById("modal-pre").textContent = CHAT_EXPLANATION;
       document.getElementById("copy-msg").textContent = "";
       modal.showModal();
-    }
-    document.getElementById("btn-open-loi").addEventListener("click", () => showDoc("loi"));
-    document.getElementById("btn-copy-leadership").addEventListener("click", () => showDoc("pitch"));
+    });
+    document.getElementById("btn-open-loi").addEventListener("click", () => {
+      document.getElementById("modal-title").textContent = "Бланк Письма о намерениях для вуза (LOI)";
+      document.getElementById("modal-pre").textContent = LOI_TEXT;
+      document.getElementById("copy-msg").textContent = "";
+      modal.showModal();
+    });
     document.getElementById("btn-copy-modal").addEventListener("click", async () => {
-      const d = DATA[lang] || DATA.ru;
       try {
         await navigator.clipboard.writeText(document.getElementById("modal-pre").textContent);
-        document.getElementById("copy-msg").textContent = d.copied;
+        document.getElementById("copy-msg").textContent = "Скопировано ✓";
       } catch {
         document.getElementById("copy-msg").textContent = "Cmd+C / Ctrl+C";
       }
@@ -2424,37 +2191,32 @@
       requestAnimationFrame(tick);
       const t = clock.getElapsedTime();
 
-      if (autoSpin && !isDown) {
-        gTheta += 0.0024;
-      }
-
+      if (autoSpin && !isDown) gTheta += 0.0022;
       theta += (gTheta - theta) * 0.08;
       phi += (gPhi - phi) * 0.08;
       radius += (gRadius - radius) * 0.08;
       target.lerp(gTarget, 0.08);
 
-      // Animate all 5 Elevator Cabins, Counterweights, Hoisting Cables & Rooftop Sheave Wheels!
+      // Each cabin travels ONLY within its own shaft's floor range [yBottom .. yTop]!
       Object.entries(shafts).forEach(([k, sh]) => {
-        const speed = activeKey === k ? 1.25 : 0.78;
-        const u = (Math.sin(t * speed + sh.phase) + 1) * 0.5; // 0..1
-        const cabY = 0.08 + u * 4.95;
-        sh.cabinGroup.position.y = cabY;
+        const u = (Math.sin(t * 0.85 + sh.phase) + 1) * 0.5;
+        const cy = sh.yBottom + u * Math.max(0.2, sh.yTop - sh.yBottom);
+        sh.cabin.position.y = cy;
+        sh.sheave.rotation.x = cy * 1.6;
 
-        // Counterweight travels in opposite vertical direction
-        sh.counterweight.position.y = 0.4 + (1 - u) * 4.4;
-
-        // Sheave wheel rotates proportional to cabin height
-        sh.sheaveWheel.rotation.x = cabY * 1.65;
-
-        // Stretch hoisting cables live from sheave wheel (y=6.42) to cabin roof (cabY + 1.0)
-        const topY = 6.42;
-        const botY = cabY + 1.0;
-        const len = Math.max(0.15, topY - botY);
-        sh.cables.forEach((cMesh) => {
-          cMesh.scale.y = len;
-          cMesh.position.y = botY + len * 0.5;
+        const cabTop = cy + 0.92;
+        const len = Math.max(0.12, sh.sheaveY - cabTop);
+        sh.cables.forEach((cm) => {
+          cm.scale.y = len;
+          cm.position.y = cabTop + len * 0.5;
         });
       });
+
+      // Animate golden traveler sphere along selected multi-elevator transfer route!
+      if (routeMeshes[activeKey]) {
+        const u = (t * 0.18) % 1;
+        routeTraveler.position.copy(routeMeshes[activeKey].curve.getPointAt(u));
+      }
 
       camera.position.set(
         target.x + radius * Math.sin(phi) * Math.sin(theta),
@@ -2465,20 +2227,15 @@
 
       renderer.render(scene, camera);
 
-      // Project spatial callouts cleanly
       const rect = canvas.getBoundingClientRect();
-      PIN_DEFS.forEach((pd) => {
-        const el = pinNodes[pd.key];
-        const v = pd.pos.clone().project(camera);
-        if (v.z > 1) {
-          el.style.display = "none";
-          return;
-        }
+      pinEls.forEach(({ def, el }) => {
+        const v = def.pos.clone().project(camera);
+        if (v.z > 1) { el.style.display = "none"; return; }
         const rx = (v.x * 0.5 + 0.5) * rect.width;
         const ry = (-v.y * 0.5 + 0.5) * rect.height;
-        const visible = rx > 16 && rx < rect.width - 16 && ry > 68 && ry < rect.height - 46;
-        el.style.display = visible ? "block" : "none";
-        const cx = Math.max(138, Math.min(rect.width - 120, rx));
+        const vis = rx > 18 && rx < rect.width - 18 && ry > 86 && ry < rect.height - 46;
+        el.style.display = vis ? "block" : "none";
+        const cx = Math.max(120, Math.min(rect.width - 115, rx));
         el.style.left = `${cx.toFixed(1)}px`;
         el.style.top = `${ry.toFixed(1)}px`;
       });
