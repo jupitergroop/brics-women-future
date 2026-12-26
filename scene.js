@@ -131,7 +131,7 @@ for (let s = 0; s < 8; s++) {
 /* 4. FIVE SHAFTS. Care runs beside every stage. */
 const SHAFTS_DEF = [
   { key: "sh1", x: -3.4, startLvl: 0, endLvl: 3, color: 0xdb2777, glass: 0xfbcfe8 },
-  { key: "sh2", x: -1.1, startLvl: 1, endLvl: 2, color: 0x0284c7, glass: 0xbae6fd },
+  { key: "sh2", x: -1.1, startLvl: 1, endLvl: 3, color: 0x0284c7, glass: 0xbae6fd },
   { key: "sh3", x: 1.2, startLvl: 1, endLvl: 3, color: 0x7c3aed, glass: 0xddd6fe },
   { key: "sh4", x: 3.5, startLvl: 1, endLvl: 3, color: 0xd97706, glass: 0xfde68a },
   { key: "sh5", x: 6.1, startLvl: 2, endLvl: 3, color: 0x059669, glass: 0xa7f3d0 }
@@ -266,7 +266,7 @@ function buildTransferBridge(x1, x2, yFloor) {
 
 // The AI shaft is an accelerator: chevrons run up its front
 const chevrons = [0, 1, 2, 3].map((i) => {
-  const c = new THREE.Mesh(new THREE.ConeGeometry(0.2, 0.3, 4), new THREE.MeshBasicMaterial({ color: 0x7c3aed, transparent: true, opacity: 0.75 }));
+  const c = new THREE.Mesh(new THREE.ConeGeometry(0.2, 0.3, 4), new THREE.MeshBasicMaterial({ color: 0x0f766e, transparent: true, opacity: 0.65 }));
   c.position.set(1.2 + 0.52, 0, 0.92);
   world.add(c);
   return { c, i };
@@ -293,7 +293,7 @@ Object.entries(ROUTES).forEach(([rk, def]) => {
     if (q.p) legs.push({ type: "wait", step: q.p, dur: 1.4, key: q.k, pts: [[x, Y_LVL[q.a] + 0.1, 0]] });
     if (q.b !== q.a) {
       // The accelerator covers a floor about three times faster
-      const perFloor = q.k === "sh3" ? 0.8 : 2.3;
+      const perFloor = q.k === "sh3" ? 1.5 : 2.2;
       legs.push({ type: "ride", key: q.k, step: q.s, dur: (q.b - q.a) * perFloor, pts: [[x, Y_LVL[q.a] + 0.1, 0], [x, Y_LVL[q.b] + 0.1, 0]] });
       pts.push([x, Y_LVL[q.b]]);
     }
