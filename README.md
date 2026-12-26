@@ -1,4 +1,4 @@
-# BRICS WOMEN FUTURE · Team 1
+# BRICS WOMEN FUTURE
 
 Working draft for discussion (RU · EN · FA). Course content, partners, price, and dates are not approved.
 
