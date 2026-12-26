@@ -1,6 +1,7 @@
 import * as THREE from "./vendor/three.module.min.js";
 
-export function init(onPick) {
+export function init(onPick, ROUTES, shown, onStep) {
+const clock = new THREE.Clock();
 let activeKey = "all";
 let autoSpin = false;
 
@@ -69,7 +70,7 @@ function createPerson(colorHex = 0xd4942a, s = 1) {
 }
 
 // Base, then stages 1 to 3
-const Y_LVL = [0.0, 0.92, 3.0, 5.2];
+const Y_LVL = [0.0, 0.92, 3.3, 5.8];
 
 /* 1. SUNLIT PLAZA & LEVEL 0 FOUNDATION ("Family as a Team, Team as a Family") */
 const plaza = new THREE.Mesh(new THREE.CylinderGeometry(15.5, 16.0, 0.24, 72), matPlaza);
@@ -122,7 +123,7 @@ stairG.position.set(-5.8, Y_LVL[1], 0);
 world.add(stairG);
 for (let s = 0; s < 8; s++) {
   const st = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.13, 0.3), matTravertine);
-  st.position.set(0, 0.12 + s * 0.25, 1.2 - s * 0.28);
+  st.position.set(0, 0.12 + s * 0.29, 1.2 - s * 0.28);
   st.castShadow = true;
   stairG.add(st);
   reg(st, "oldStairs");
@@ -131,7 +132,7 @@ for (let s = 0; s < 8; s++) {
 const SHAFTS_DEF = [
   { key: "sh1", x: -3.4, startLvl: 0, endLvl: 3, color: 0xdb2777, glass: 0xfbcfe8 },
   { key: "sh2", x: -1.1, startLvl: 1, endLvl: 2, color: 0x0284c7, glass: 0xbae6fd },
-  { key: "sh3", x: 1.2, startLvl: 2, endLvl: 3, color: 0x7c3aed, glass: 0xddd6fe },
+  { key: "sh3", x: 1.2, startLvl: 1, endLvl: 3, color: 0x7c3aed, glass: 0xddd6fe },
   { key: "sh4", x: 3.5, startLvl: 1, endLvl: 3, color: 0xd97706, glass: 0xfde68a },
   { key: "sh5", x: 6.1, startLvl: 2, endLvl: 3, color: 0x059669, glass: 0xa7f3d0 }
 ];
@@ -173,8 +174,8 @@ SHAFTS_DEF.forEach((cfg, idx) => {
 
   // 4 Brass Corner Rails spanning [yBottom .. yTop + 0.55]
   [[-0.76, -0.82], [0.76, -0.82], [-0.76, 0.82], [0.76, 0.82]].forEach(([rx, rz]) => {
-    const post = new THREE.Mesh(new THREE.BoxGeometry(0.075, shaftH + 0.55, 0.075), matBrass);
-    post.position.set(cfg.x + rx, yBottom + (shaftH + 0.55) * 0.5, rz);
+    const post = new THREE.Mesh(new THREE.BoxGeometry(0.075, shaftH + 1.2, 0.075), matBrass);
+    post.position.set(cfg.x + rx, yBottom + (shaftH + 1.2) * 0.5, rz);
     post.castShadow = true;
     g.add(post);
   });
@@ -190,13 +191,13 @@ SHAFTS_DEF.forEach((cfg, idx) => {
 
   // Rooftop Machine Penthouse & Rotating Sheave at EACH shaft's OWN ceiling (yTop)!
   const roofCap = new THREE.Mesh(new THREE.BoxGeometry(1.66, 0.2, 1.74), matMarble);
-  roofCap.position.set(cfg.x, yTop + 0.52, 0);
+  roofCap.position.set(cfg.x, yTop + 1.24, 0);
   roofCap.castShadow = true;
   g.add(roofCap);
 
   const sheave = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.3, 0.14, 22), matGold);
   sheave.rotation.z = Math.PI / 2;
-  sheave.position.set(cfg.x, yTop + 0.86, 0);
+  sheave.position.set(cfg.x, yTop + 1.58, 0);
   sheave.add(new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.56, 0.05), matSteel));
   g.add(sheave);
 
@@ -236,18 +237,19 @@ SHAFTS_DEF.forEach((cfg, idx) => {
   shafts[cfg.key] = {
     x: cfg.x,
     yBottom: yBottom + 0.05,
-    yTop: yTop - 0.92,
-    sheaveY: yTop + 0.84,
+    yTop: yTop + 0.1,
+    sheaveY: yTop + 1.56,
     glassMat,
     cabin,
+    person,
     sheave,
     cables,
     phase: idx * 1.15
   };
 });
 
-/* 5. ILLUMINATED SKY-LOBBY TRANSFER BRIDGES BETWEEN SHAFTS (WITH WALKING FIGURES!) */
-function buildTransferBridge(x1, x2, yFloor, colorHex = 0xd4942a) {
+/* 5. ILLUMINATED SKY-LOBBY TRANSFER BRIDGES BETWEEN SHAFTS */
+function buildTransferBridge(x1, x2, yFloor) {
   const w = Math.abs(x2 - x1) - 1.48;
   const cx = (x1 + x2) * 0.5;
   const bridge = new THREE.Group();
@@ -255,51 +257,179 @@ function buildTransferBridge(x1, x2, yFloor, colorHex = 0xd4942a) {
   corridor.position.set(cx, yFloor + 0.36, 0.95);
   const rail = new THREE.Mesh(new THREE.BoxGeometry(w + 0.1, 0.07, 0.98), matGold);
   rail.position.set(cx, yFloor + 0.08, 0.95);
-  // Walking person transferring from one shaft to the next!
-  const walker = createPerson(colorHex, 0.76);
-  walker.position.set(cx, yFloor + 0.1, 0.95);
-  bridge.add(corridor, rail, walker);
+  bridge.add(corridor, rail);
   world.add(bridge);
 }
 
-[[-3.4, -1.1, 0xdb2777], [-1.1, 1.2, 0x0284c7], [1.2, 3.5, 0x0284c7], [3.5, 6.1, 0x059669]].forEach(([a, b, c]) => buildTransferBridge(a, b, Y_LVL[2], c));
-[[-3.4, 1.2, 0xdb2777], [1.2, 3.5, 0x7c3aed], [3.5, 6.1, 0x059669]].forEach(([a, b, c]) => buildTransferBridge(a, b, Y_LVL[3], c));
+[[-3.4, -1.1], [-1.1, 1.2], [1.2, 3.5], [3.5, 6.1]].forEach(([a, b]) => buildTransferBridge(a, b, Y_LVL[2]));
+[[-3.4, 1.2], [1.2, 3.5], [3.5, 6.1]].forEach(([a, b]) => buildTransferBridge(a, b, Y_LVL[3]));
 
-/* 6. ANIMATED 3D TRANSFER ROUTE TUBES (Light up when Route A / B / C is clicked!) */
-const P = (x, l) => new THREE.Vector3(x, Y_LVL[l] + 0.35, 1.15);
-const ROUTES_3D = {
-  routeSpec: [P(-1.1, 1), P(-1.1, 2), P(1.2, 2), P(1.2, 3)],
-  routeBiz: [P(-1.1, 1), P(-1.1, 2), P(3.5, 2), P(3.5, 3)],
-  routeBrics: [P(-1.1, 1), P(-1.1, 2), P(3.5, 2), P(3.5, 3), P(6.1, 3)]
-};
-
-const routeMeshes = {};
-const routeTraveler = new THREE.Mesh(
-  new THREE.SphereGeometry(0.24, 16, 16),
-  new THREE.MeshBasicMaterial({ color: 0xd97706 })
-);
-routeTraveler.visible = false;
-world.add(routeTraveler);
-
-Object.entries(ROUTES_3D).forEach(([rk, pts]) => {
-  const curve = new THREE.CatmullRomCurve3(pts, false, "catmullrom", 0.08);
-  const tube = new THREE.Mesh(
-    new THREE.TubeGeometry(curve, 90, 0.09, 12, false),
-    new THREE.MeshStandardMaterial({ color: 0xd97706, emissive: 0xf59e0b, emissiveIntensity: 0.65, roughness: 0.2 })
-  );
-  tube.visible = false;
-  world.add(tube);
-  routeMeshes[rk] = { tube, curve };
+// The AI shaft is an accelerator: chevrons run up its front
+const chevrons = [0, 1, 2, 3].map((i) => {
+  const c = new THREE.Mesh(new THREE.ConeGeometry(0.2, 0.3, 4), new THREE.MeshBasicMaterial({ color: 0x7c3aed, transparent: true, opacity: 0.75 }));
+  c.position.set(1.2 + 0.52, 0, 0.92);
+  world.add(c);
+  return { c, i };
 });
+
+/* 6. ROUTES: ride up, step out, transfer to another shaft */
+const X = Object.fromEntries(SHAFTS_DEF.map((d) => [d.key, d.x]));
+const runners = {};
+Object.entries(ROUTES).forEach(([rk, def]) => {
+  const g = new THREE.Group();
+  g.visible = false;
+  world.add(g);
+  const mat = new THREE.MeshStandardMaterial({ color: def.color, emissive: def.color, emissiveIntensity: 0.55, roughness: 0.3 });
+  const pts = [];
+  const legs = [];
+  def.rides.forEach((q, n) => {
+    const x = X[q.k];
+    if (n) {
+      const px = X[def.rides[n - 1].k];
+      const y = Y_LVL[q.a] + 0.1;
+      legs.push({ type: "walk", step: q.w, dur: 0.9 + Math.abs(x - px) * 0.42, pts: [[px, y, 0], [px, y, 1.2], [x, y, 1.2], [x, y, 0]] });
+    }
+    pts.push([x, Y_LVL[q.a]]);
+    if (q.p) legs.push({ type: "wait", step: q.p, dur: 1.4, key: q.k, pts: [[x, Y_LVL[q.a] + 0.1, 0]] });
+    if (q.b !== q.a) {
+      // The accelerator covers a floor about three times faster
+      const perFloor = q.k === "sh3" ? 0.8 : 2.3;
+      legs.push({ type: "ride", key: q.k, step: q.s, dur: (q.b - q.a) * perFloor, pts: [[x, Y_LVL[q.a] + 0.1, 0], [x, Y_LVL[q.b] + 0.1, 0]] });
+      pts.push([x, Y_LVL[q.b]]);
+    }
+  });
+  const last = legs[legs.length - 1];
+  legs.push({ type: "wait", step: last.step, dur: 2, key: def.rides[def.rides.length - 1].k, pts: [last.pts[last.pts.length - 1]] });
+
+  // Visible path with an arrow on every part
+  const v = pts.map(([x, y]) => new THREE.Vector3(x + (rk === "routeAi" ? 0.3 : -0.3), y + (rk === "routeAi" ? 0.85 : 0.45), 1.5));
+  v.forEach((p, i) => {
+    const joint = new THREE.Mesh(new THREE.SphereGeometry(i ? 0.09 : 0.2, 14, 14), mat);
+    joint.position.copy(p);
+    g.add(joint);
+    if (!i) return;
+    const a = v[i - 1];
+    const dir = p.clone().sub(a);
+    const len = dir.length();
+    const turn = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.normalize());
+    const bar = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, len, 10), mat);
+    bar.position.copy(a).add(p).multiplyScalar(0.5);
+    bar.quaternion.copy(turn);
+    const tip = new THREE.Mesh(new THREE.ConeGeometry(0.22, 0.46, 16), mat);
+    tip.position.copy(a).lerp(p, i === v.length - 1 ? 1 : 0.6);
+    tip.quaternion.copy(turn);
+    g.add(bar, tip);
+  });
+
+  const who = createPerson(def.color, 1.45);
+  who.visible = false;
+  world.add(who);
+  runners[rk] = { g, who, legs, rides: def.rides, total: legs.reduce((n, l) => n + l.dur, 0) };
+});
+
+let startAt = 0;
+let lastStep = 0;
+function pointOn(pts, u) {
+  if (pts.length === 1) return pts[0];
+  const d = pts.slice(1).map((p, i) => Math.hypot(...p.map((c, j) => c - pts[i][j])));
+  let left = u * d.reduce((a, c) => a + c, 0);
+  let i = 0;
+  while (i < d.length - 1 && left > d[i]) left -= d[i++];
+  const f = Math.min(1, left / d[i]);
+  return pts[i].map((c, j) => c + (pts[i + 1][j] - c) * f);
+}
+
+// Moves the traveller and returns the cabins this route controls
+function run(r, t) {
+  let left = t % r.total;
+  let n = 0;
+  while (n < r.legs.length - 1 && left > r.legs[n].dur) left -= r.legs[n++].dur;
+  const leg = r.legs[n];
+  const u = Math.min(1, left / leg.dur);
+  const [x, y, z] = pointOn(leg.pts, leg.type === "ride" ? u * u * (3 - 2 * u) : u);
+  r.who.position.set(x, y, z);
+  const cabins = {};
+  r.rides.forEach((q) => {
+    const rideAt = r.legs.findIndex((l) => l.type === "ride" && l.key === q.k);
+    cabins[q.k] = rideAt < 0 || n < rideAt ? Y_LVL[q.a] + 0.05 : n > rideAt ? Y_LVL[q.b] + 0.05 : y - 0.05;
+  });
+  return { cabins, step: leg.step };
+}
+
+/* 7. STAIRS BESIDE THE SHAFTS: when an elevator is out, the team helps on foot */
+const STAIR = [];
+[[Y_LVL[1], Y_LVL[2]], [Y_LVL[2], Y_LVL[3]]].forEach(([y0, y1]) => {
+  const mid = (y0 + y1) / 2;
+  [[8.1, y0, 10.5, mid, 1.5], [10.5, mid, 8.1, y1, 0.1]].forEach(([xa, ya, xb, yb, z]) => {
+    for (let i = 0; i < 8; i++) {
+      const f = (i + 0.5) / 8;
+      const st = new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.12, 1.15), matMarble);
+      st.position.set(xa + (xb - xa) * f, ya + (yb - ya) * ((i + 1) / 8) - 0.06, z);
+      st.castShadow = true;
+      world.add(st);
+      reg(st, "routeTeam");
+      const edge = new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.05, 1.17), matJade);
+      edge.position.copy(st.position).y -= 0.08;
+      world.add(edge);
+    }
+    STAIR.push([xa, ya + 0.02, z], [xb, yb + 0.02, z]);
+  });
+  [[10.95, mid, 0.95], [7.65, y1, 0.95]].forEach(([x, y, w]) => {
+    const pad = new THREE.Mesh(new THREE.BoxGeometry(w, 0.12, 2.6), matMarble);
+    pad.position.set(x, y - 0.06, 0.8);
+    pad.castShadow = true;
+    world.add(pad);
+  });
+});
+[[11.2, 1.9], [11.2, -0.3]].forEach(([x, z]) => {
+  const h = (Y_LVL[2] + Y_LVL[3]) / 2;
+  const pil = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.1, h, 12), matBrass);
+  pil.position.set(x, h / 2, z);
+  world.add(pil);
+});
+STAIR.push([7.0, Y_LVL[3] + 0.1, 0.1]);
+
+// One woman climbs, one person ahead and one behind, hand in hand
+const TEAM_TIME = 15;
+const team = new THREE.Group();
+const members = [[-0.035, 0x0d7a68, 1.6], [0, 0xd97706, 1.9], [0.035, 0x0d7a68, 1.6]].map(([off, c, size]) => {
+  const m = createPerson(c, size);
+  team.add(m);
+  return { m, off };
+});
+const arms = [0, 1].map(() => {
+  const a = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 1, 8), matJade);
+  team.add(a);
+  return a;
+});
+world.add(team);
+const UP = new THREE.Vector3(0, 1, 0);
+function climb(t) {
+  const u = Math.min(1, ((t % (TEAM_TIME + 2)) / TEAM_TIME)) * 0.92 + 0.04;
+  members.forEach(({ m, off }) => m.position.set(...pointOn(STAIR, u + off)));
+  arms.forEach((a, i) => {
+    const p = members[i].m.position.clone();
+    const q = members[i + 1].m.position.clone();
+    p.y += 0.6; q.y += 0.6;
+    const d = q.clone().sub(p);
+    a.scale.y = Math.max(0.01, d.length());
+    a.position.copy(p).add(q).multiplyScalar(0.5);
+    a.quaternion.setFromUnitVectors(UP, d.normalize());
+  });
+  return u < 0.2 ? 1 : u < 0.7 ? 2 : 3;
+}
 
 /* ==================== SPATIAL 3D CALLOUTS WITH FLOOR RANGES ==================== */
 const PIN_LIST = [
-  { key: "oldStairs", cls: "pin-danger", t: "stairs", pos: new THREE.Vector3(-5.8, 3.5, 1.1) },
-  { key: "sh1", cls: "", t: "n1", pos: new THREE.Vector3(-3.4, 6.5, 1.1) },
-  { key: "sh2", cls: "", t: "n2", pos: new THREE.Vector3(-1.1, 4.3, 1.1) },
-  { key: "sh3", cls: "", t: "n3", pos: new THREE.Vector3(1.2, 6.5, 1.1) },
-  { key: "sh4", cls: "", t: "n4", pos: new THREE.Vector3(3.5, 7.0, 1.1) },
-  { key: "sh5", cls: "", t: "n5", pos: new THREE.Vector3(6.1, 6.5, 1.1) },
+  { key: "oldStairs", cls: "pin-danger", t: "stairs", pos: new THREE.Vector3(-5.4, 2.1, 1.3) },
+  { key: "sh1", cls: "", t: "n1", pos: new THREE.Vector3(-3.4, 7.95, 0.6) },
+  { key: "sh2", cls: "", t: "n2", pos: new THREE.Vector3(-1.1, 5.35, 0.9) },
+  { key: "sh3", cls: "", t: "n3x", pos: new THREE.Vector3(0.9, 8.0, 0.6) },
+  { key: "sh4", cls: "", t: "n4", pos: new THREE.Vector3(3.5, 8.0, 0.6) },
+  { key: "sh5", cls: "", t: "n5", pos: new THREE.Vector3(6.3, 7.95, 0.6) },
+  ...[1, 2, 3].map((i) => ({ key: "bf" + i, floor: i, cls: "pin-step", t: "bf" + i, pos: new THREE.Vector3(4.75, Y_LVL[i] + 0.32, 1.7) })),
+  ...[1, 2, 3].map((i) => ({ key: "f" + i, cls: "pin-stage", t: "f" + i, pos: new THREE.Vector3([-7.3, -6.6, -4.9][i - 1], Y_LVL[i] + 0.35, 2.3) })),
+  { key: "routeTeam", cls: "", t: "tmPin", pos: new THREE.Vector3(9.5, 7.0, 0.8) },
   { key: "f0", cls: "pin-floor", t: "f0t", pos: new THREE.Vector3(0.5, 0.42, 3.1) }
 ];
 
@@ -309,7 +439,7 @@ PIN_LIST.forEach((p) => {
   const b = document.createElement("button");
   b.type = "button";
   b.className = `pin-3d ${p.cls}`.trim();
-  if (!p.cls.includes("pin-floor")) {
+  if (!/floor|step|stage/.test(p.cls)) {
     b.addEventListener("click", () => onPick(p.key));
   }
   pinsLayer.appendChild(b);
@@ -319,25 +449,30 @@ PIN_LIST.forEach((p) => {
 /* ==================== CAMERA & INTERACTION ==================== */
 let theta = 0.09;
 let phi = 1.24;
-let radius = 23.5;
-const target = new THREE.Vector3(0.5, 3.4, 0.2);
+let radius = 26.5;
+const target = new THREE.Vector3(1.9, 3.9, 0.2);
 
 let gTheta = theta, gPhi = phi, gRadius = radius;
 const gTarget = target.clone();
 
 function focus(key) {
   activeKey = key;
-  // Toggle 3D Transfer Route Tubes
-  Object.entries(routeMeshes).forEach(([rk, obj]) => {
-    obj.tube.visible = rk === key;
-  });
-  routeTraveler.visible = Boolean(routeMeshes[key]);
+  const on = shown(key);
+  Object.entries(runners).forEach(([rk, q]) => { q.g.visible = q.who.visible = on.includes(rk); });
+  team.visible = key === "all" || key === "routeTeam";
+  startAt = clock.getElapsedTime();
+  lastStep = 0;
 
-  if (key === "all" || routeMeshes[key]) {
-    gTarget.set(0.7, 3.4, 0.2);
-    gRadius = routeMeshes[key] ? 23.5 : 23.5;
+  if (key === "all" || runners[key]) {
+    gTarget.set(1.9, 3.9, 0.2);
+    gRadius = 26.5;
     gPhi = 1.23;
     gTheta = 0.1;
+  } else if (key === "routeTeam") {
+    gTarget.set(7.4, 3.5, 0.2);
+    gRadius = 17.5;
+    gTheta = 0.16;
+    gPhi = 1.25;
   } else if (key === "oldStairs") {
     gTarget.set(-5.5, 2.5, 0.2);
     gRadius = 12.5;
@@ -350,10 +485,13 @@ function focus(key) {
   }
 
   Object.entries(shafts).forEach(([k, sh]) => {
-    sh.glassMat.opacity = (key === "all" || routeMeshes[key] || k === key) ? 0.38 : 0.14;
+    sh.glassMat.opacity = (key === "all" || runners[key] || k === key) ? 0.38 : 0.14;
   });
 
-  pinEls.forEach(({ def, el }) => el.classList.toggle("active", def.key === key));
+  pinEls.forEach(({ def, el }) => {
+    el.classList.toggle("active", def.key === key);
+    el.classList.toggle("skip", Boolean(def.floor && ROUTES[key]?.floors && !ROUTES[key].floors.includes(def.floor)));
+  });
 }
 
 canvas.addEventListener("wheel", (e) => {
@@ -405,7 +543,6 @@ window.addEventListener("resize", onResize);
 onResize();
 
 /* ==================== ANIMATION LOOP ==================== */
-const clock = new THREE.Clock();
 
 function tick() {
   requestAnimationFrame(tick);
@@ -417,11 +554,28 @@ function tick() {
   radius += (gRadius - radius) * 0.08;
   target.lerp(gTarget, 0.08);
 
+  const led = {};
+  shown(activeKey).forEach((rk) => {
+    const { cabins, step } = run(runners[rk], t - startAt);
+    Object.assign(led, cabins);
+    if (rk === activeKey && step !== lastStep) onStep(lastStep = step);
+  });
+  if (team.visible) {
+    const step = climb(t - startAt);
+    if (activeKey === "routeTeam" && step !== lastStep) onStep(lastStep = step);
+  }
+  chevrons.forEach(({ c, i }) => {
+    const u = (t * 0.45 + i / 4) % 1;
+    c.position.y = Y_LVL[1] + 0.4 + u * (Y_LVL[3] - Y_LVL[1]);
+    c.material.opacity = 0.8 * Math.sin(Math.PI * u);
+  });
+
   // Each cabin travels ONLY within its own shaft's floor range [yBottom .. yTop]!
   Object.entries(shafts).forEach(([k, sh]) => {
     const u = (Math.sin(t * 0.85 + sh.phase) + 1) * 0.5;
-    const cy = sh.yBottom + u * Math.max(0.2, sh.yTop - sh.yBottom);
+    const cy = led[k] ?? sh.yBottom + u * Math.max(0.2, sh.yTop - sh.yBottom);
     sh.cabin.position.y = cy;
+    sh.person.visible = !(k in led);
     sh.sheave.rotation.x = cy * 1.6;
 
     const cabTop = cy + 0.92;
@@ -431,12 +585,6 @@ function tick() {
       cm.position.y = cabTop + len * 0.5;
     });
   });
-
-  // Animate golden traveler sphere along selected multi-elevator transfer route!
-  if (routeMeshes[activeKey]) {
-    const u = (t * 0.18) % 1;
-    routeTraveler.position.copy(routeMeshes[activeKey].curve.getPointAt(u));
-  }
 
   camera.position.set(
     target.x + radius * Math.sin(phi) * Math.sin(theta),
